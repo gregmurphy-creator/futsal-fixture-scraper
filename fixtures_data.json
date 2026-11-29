@@ -6440,8 +6440,7 @@
     "awayTeam": "DACC Girls Blacks",
     "match_id": "273142264",
     "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Greig Park Greens V DACC Girls Blacks",
-    "id": "liga5-42",
-    "updated": "10:30 AM -> 9:00 AM, Beath High School -> Caledonia High School, Rosyth"
+    "id": "liga5-42"
   },
   {
     "league": "Liga 5",
@@ -6454,8 +6453,7 @@
     "awayTeam": "Tiki Taka Negra",
     "match_id": "273142275",
     "raw_fixture": "Caledonia High School, Rosyth 9:45 AM Bayside Barcas V Tiki Taka Negra",
-    "id": "liga5-43",
-    "updated": "now Bayside Barcas v Tiki Taka Negra"
+    "id": "liga5-43"
   },
   {
     "league": "Liga 5",
@@ -6481,8 +6479,7 @@
     "awayTeam": "KSQ 2018 Galaxy",
     "match_id": "273142271",
     "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Tiki Taka Neranja V KSQ 2018 Galaxy",
-    "id": "liga5-45",
-    "updated": "Beath High School -> Caledonia High School, Rosyth"
+    "id": "liga5-45"
   },
   {
     "league": "Liga 5",
@@ -6495,8 +6492,7 @@
     "awayTeam": "Crossgates Primrose 2016s Blues",
     "match_id": "273142273",
     "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Tiki Taka Blanco V Crossgates Primrose 2016s Blues",
-    "id": "liga5-46",
-    "updated": "1:30 PM -> 11:15 AM, Beath High School -> Caledonia High School, Rosyth, now Tiki Taka Blanco v Crossgates Primrose 2016s Blues"
+    "id": "liga5-46"
   },
   {
     "league": "Liga 5",
@@ -9184,8 +9180,7 @@
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273141789",
     "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Swift Hurricanes 2019 V Tiki Taka Blanco",
-    "id": "liga6-44",
-    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
+    "id": "liga6-44"
   },
   {
     "league": "Liga 6",
@@ -9198,8 +9193,7 @@
     "awayTeam": "KSQ Lightning",
     "match_id": "273141796",
     "raw_fixture": "Beath High School Refurb 11:15 AM Tiki Taka Neranja V KSQ Lightning",
-    "id": "liga6-45",
-    "updated": "now Tiki Taka Neranja v KSQ Lightning"
+    "id": "liga6-45"
   },
   {
     "league": "Liga 6",
@@ -9212,8 +9206,7 @@
     "awayTeam": "Tiki Taka Gris",
     "match_id": "273141797",
     "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Glenrothes Strollers V Tiki Taka Gris",
-    "id": "liga6-46",
-    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
+    "id": "liga6-46"
   },
   {
     "league": "Liga 6",
@@ -9239,8 +9232,7 @@
     "awayTeam": "Greig Park Blues",
     "match_id": "273141794",
     "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Tiki Taka Gris V Greig Park Blues",
-    "id": "liga6-48",
-    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
+    "id": "liga6-48"
   },
   {
     "league": "Liga 6",
@@ -9292,8 +9284,7 @@
     "awayTeam": "Tiki Taka Negra",
     "match_id": "273141791",
     "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Duloch Juniors City V Tiki Taka Negra",
-    "id": "liga6-52",
-    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
+    "id": "liga6-52"
   },
   {
     "league": "Liga 6",
@@ -11709,8 +11700,7 @@
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "272349889",
     "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Kennoway Star Hearts 2019's B V Tiki Taka Blanco",
-    "id": "liga7-18",
-    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
+    "id": "liga7-18"
   },
   {
     "league": "Liga 7",
