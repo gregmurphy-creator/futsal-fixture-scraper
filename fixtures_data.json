@@ -944,10 +944,10 @@
     "iso_date": "2026-12-13",
     "venue": "Beath High School",
     "time": "3:00 PM",
-    "homeTeam": "KSQ Galaxy 2015",
-    "awayTeam": "DACC Whites United",
-    "match_id": "272354291",
-    "raw_fixture": "Beath High School 3:00 PM KSQ Galaxy 2015 V DACC Whites United",
+    "homeTeam": "SPARE",
+    "awayTeam": "Glenrothes Athletic (Oranges)",
+    "match_id": "272354282",
+    "raw_fixture": "Beath High School 3:00 PM SPARE V Glenrothes Athletic (Oranges)",
     "id": "liga3-73"
   },
   {
@@ -957,10 +957,10 @@
     "iso_date": "2026-12-13",
     "venue": "Dunfermline Learning Campus",
     "time": "3:00 PM",
-    "homeTeam": "SPARE",
-    "awayTeam": "Glenrothes Athletic (Oranges)",
-    "match_id": "272354282",
-    "raw_fixture": "Dunfermline Learning Campus 3:00 PM SPARE V Glenrothes Athletic (Oranges)",
+    "homeTeam": "KSQ Galaxy 2015",
+    "awayTeam": "DACC Whites United",
+    "match_id": "272354291",
+    "raw_fixture": "Dunfermline Learning Campus 3:00 PM KSQ Galaxy 2015 V DACC Whites United",
     "id": "liga3-74"
   },
   {
@@ -9326,10 +9326,11 @@
     "venue": "Beath High School",
     "time": "9:00 AM",
     "homeTeam": "Tiki Taka Negra",
-    "awayTeam": "Futsal Escocia White",
+    "awayTeam": "KSQ Astros",
     "match_id": "273141810",
-    "raw_fixture": "Beath High School 9:00 AM Tiki Taka Negra V Futsal Escocia White",
-    "id": "liga6-55"
+    "raw_fixture": "Beath High School 9:00 AM Tiki Taka Negra V KSQ Astros",
+    "id": "liga6-55",
+    "updated": "now Tiki Taka Negra v KSQ Astros"
   },
   {
     "league": "Liga 6",
@@ -9338,10 +9339,10 @@
     "iso_date": "2026-12-05",
     "venue": "Beath High School",
     "time": "9:45 AM",
-    "homeTeam": "KSQ Astros",
+    "homeTeam": "Futsal Escocia White",
     "awayTeam": "Rosyth Blacks 2017",
     "match_id": "273141802",
-    "raw_fixture": "Beath High School 9:45 AM KSQ Astros V Rosyth Blacks 2017",
+    "raw_fixture": "Beath High School 9:45 AM Futsal Escocia White V Rosyth Blacks 2017",
     "id": "liga6-56"
   },
   {
@@ -9736,9 +9737,9 @@
     "venue": "Beath High School",
     "time": "9:45 AM",
     "homeTeam": "Futsal Escocia White",
-    "awayTeam": "Duloch Juniors",
+    "awayTeam": "KSQ Astros",
     "match_id": "273141838",
-    "raw_fixture": "Beath High School 9:45 AM Futsal Escocia White V Duloch Juniors",
+    "raw_fixture": "Beath High School 9:45 AM Futsal Escocia White V KSQ Astros",
     "id": "liga6-86"
   },
   {
@@ -9749,11 +9750,11 @@
     "venue": "Auchmuty High School, Glenrothes",
     "time": "10:30 AM",
     "homeTeam": "Tiki Taka Negra",
-    "awayTeam": "KSQ Astros",
+    "awayTeam": "Glenrothes Strollers",
     "match_id": "273141846",
-    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Tiki Taka Negra V KSQ Astros",
+    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Tiki Taka Negra V Glenrothes Strollers",
     "id": "liga6-87",
-    "updated": "11:15 AM -> 10:30 AM"
+    "updated": "now Tiki Taka Negra v Glenrothes Strollers"
   },
   {
     "league": "Liga 6",
@@ -9842,10 +9843,10 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School Refurb",
     "time": "1:30 PM",
-    "homeTeam": "Glenrothes Strollers",
+    "homeTeam": "Duloch Juniors",
     "awayTeam": "KSQ 2018 Rapids",
     "match_id": "273141835",
-    "raw_fixture": "Beath High School Refurb 1:30 PM Glenrothes Strollers V KSQ 2018 Rapids",
+    "raw_fixture": "Beath High School Refurb 1:30 PM Duloch Juniors V KSQ 2018 Rapids",
     "id": "liga6-94"
   },
   {
@@ -10337,10 +10338,10 @@
     "iso_date": "2027-01-23",
     "venue": "Balwearie High School",
     "time": "10:30 AM",
-    "homeTeam": "Rosyth Blacks 2017",
+    "homeTeam": "Cairneyhill Ath Blues",
     "awayTeam": "Futsal Escocia White",
     "match_id": "273141877",
-    "raw_fixture": "Balwearie High School 10:30 AM Rosyth Blacks 2017 V Futsal Escocia White",
+    "raw_fixture": "Balwearie High School 10:30 AM Cairneyhill Ath Blues V Futsal Escocia White",
     "id": "liga6-132"
   },
   {
@@ -10351,9 +10352,9 @@
     "venue": "Beath High School Refurb",
     "time": "11:15 AM",
     "homeTeam": "ABC 2018",
-    "awayTeam": "Cairneyhill Ath Blues",
+    "awayTeam": "Rosyth Blacks 2017",
     "match_id": "273141878",
-    "raw_fixture": "Beath High School Refurb 11:15 AM ABC 2018 V Cairneyhill Ath Blues",
+    "raw_fixture": "Beath High School Refurb 11:15 AM ABC 2018 V Rosyth Blacks 2017",
     "id": "liga6-133"
   },
   {
