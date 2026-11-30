@@ -569,8 +569,7 @@
     "awayTeam": "Tiki Taka Negra",
     "match_id": "272354251",
     "raw_fixture": "Caledonia High School, Rosyth 1:30 PM Raith Rovers Reds V Tiki Taka Negra",
-    "id": "liga3-44",
-    "updated": "now Raith Rovers Reds v Tiki Taka Negra"
+    "id": "liga3-44"
   },
   {
     "league": "Liga 3",
@@ -583,8 +582,7 @@
     "awayTeam": "Swifts Chargers 2017",
     "match_id": "272354256",
     "raw_fixture": "Dunfermline Learning Campus 2:15 PM DACC Pars V Swifts Chargers 2017",
-    "id": "liga3-45",
-    "updated": "1:30 PM -> 2:15 PM, Caledonia High School, Rosyth -> Dunfermline Learning Campus"
+    "id": "liga3-45"
   },
   {
     "league": "Liga 3",
@@ -623,8 +621,7 @@
     "awayTeam": "Futsal Escocia",
     "match_id": "272354262",
     "raw_fixture": "Dunfermline Learning Campus 3:00 PM Tiki Taka Azul V Futsal Escocia",
-    "id": "liga3-48",
-    "updated": "9:45 AM -> 3:00 PM"
+    "id": "liga3-48"
   },
   {
     "league": "Liga 3",
@@ -3333,8 +3330,7 @@
     "awayTeam": "Letham Titans",
     "match_id": "272353904",
     "raw_fixture": "Beath High School Refurb 10:30 AM Tiki Taka Neranja V Letham Titans",
-    "id": "liga4-54",
-    "updated": "12:45 PM -> 10:30 AM, now Tiki Taka Neranja v Letham Titans"
+    "id": "liga4-54"
   },
   {
     "league": "Liga 4",
@@ -3386,8 +3382,7 @@
     "awayTeam": "Swifts Chargers 2017",
     "match_id": "272353915",
     "raw_fixture": "Beath High School Refurb 12:00 PM Tiki Taka Negra V Swifts Chargers 2017",
-    "id": "liga4-58",
-    "updated": "12:45 PM -> 12:00 PM, Beath High School -> Beath High School Refurb"
+    "id": "liga4-58"
   },
   {
     "league": "Liga 4",
@@ -3413,8 +3408,7 @@
     "awayTeam": "Swifts Sambas (A)",
     "match_id": "272353902",
     "raw_fixture": "Beath High School Refurb 12:45 PM Tiki Taka Blanco V Swifts Sambas (A)",
-    "id": "liga4-60",
-    "updated": "1:30 PM -> 12:45 PM"
+    "id": "liga4-60"
   },
   {
     "league": "Liga 4",
