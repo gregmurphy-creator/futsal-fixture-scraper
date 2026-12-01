@@ -3840,9 +3840,9 @@
     "venue": "Beath High School",
     "time": "1:30 PM",
     "homeTeam": "Rosyth Reds",
-    "awayTeam": "TBC",
+    "awayTeam": "Swifts Rams",
     "match_id": "272353948",
-    "raw_fixture": "Beath High School 1:30 PM Rosyth Reds V TBC",
+    "raw_fixture": "Beath High School 1:30 PM Rosyth Reds V Swifts Rams",
     "id": "liga4-93"
   },
   {
@@ -3878,10 +3878,10 @@
     "iso_date": "2026-12-13",
     "venue": "Beath High School Refurb",
     "time": "2:15 PM",
-    "homeTeam": "Swifts Rams",
+    "homeTeam": "Letham Titans",
     "awayTeam": "Swifts Chargers 2017",
     "match_id": "272353938",
-    "raw_fixture": "Beath High School Refurb 2:15 PM Swifts Rams V Swifts Chargers 2017",
+    "raw_fixture": "Beath High School Refurb 2:15 PM Letham Titans V Swifts Chargers 2017",
     "id": "liga4-96"
   },
   {
@@ -3982,10 +3982,10 @@
     "iso_date": "2026-12-20",
     "venue": "Beath High School",
     "time": "11:15 AM",
-    "homeTeam": "Swifts Rams",
-    "awayTeam": "Bayside Bullets",
+    "homeTeam": "Hutchison Vale FC 2016",
+    "awayTeam": "Swifts Hawks 2017",
     "match_id": "272353957",
-    "raw_fixture": "Beath High School 11:15 AM Swifts Rams V Bayside Bullets",
+    "raw_fixture": "Beath High School 11:15 AM Hutchison Vale FC 2016 V Swifts Hawks 2017",
     "id": "liga4-104"
   },
   {
@@ -3995,10 +3995,10 @@
     "iso_date": "2026-12-20",
     "venue": "Beath High School Refurb",
     "time": "11:15 AM",
-    "homeTeam": "Swifts Hawks 2017",
-    "awayTeam": "Duloch Juniors United",
+    "homeTeam": "Duloch Juniors United",
+    "awayTeam": "Bayside Bullets",
     "match_id": "272353960",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Swifts Hawks 2017 V Duloch Juniors United",
+    "raw_fixture": "Beath High School Refurb 11:15 AM Duloch Juniors United V Bayside Bullets",
     "id": "liga4-105"
   },
   {
@@ -4034,10 +4034,10 @@
     "iso_date": "2026-12-20",
     "venue": "Beath High School",
     "time": "12:45 PM",
-    "homeTeam": "Hutchison Vale FC 2016",
+    "homeTeam": "Rosyth Reds",
     "awayTeam": "Swifts Sirens",
     "match_id": "272353952",
-    "raw_fixture": "Beath High School 12:45 PM Hutchison Vale FC 2016 V Swifts Sirens",
+    "raw_fixture": "Beath High School 12:45 PM Rosyth Reds V Swifts Sirens",
     "id": "liga4-108"
   },
   {
@@ -4061,10 +4061,10 @@
     "iso_date": "2026-12-20",
     "venue": "Beath High School",
     "time": "1:30 PM",
-    "homeTeam": "Rosyth Reds",
-    "awayTeam": "DACC Girls 2015",
+    "homeTeam": "DACC Girls 2015",
+    "awayTeam": "Swifts Rams",
     "match_id": "272353965",
-    "raw_fixture": "Beath High School 1:30 PM Rosyth Reds V DACC Girls 2015",
+    "raw_fixture": "Beath High School 1:30 PM DACC Girls 2015 V Swifts Rams",
     "id": "liga4-110"
   },
   {
@@ -4889,9 +4889,9 @@
     "venue": "Beath High School Refurb",
     "time": "11:15 AM",
     "homeTeam": "Rosyth Reds",
-    "awayTeam": "Bayside Blitz",
+    "awayTeam": "Letham Titans",
     "match_id": "272354031",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Rosyth Reds V Bayside Blitz",
+    "raw_fixture": "Beath High School Refurb 11:15 AM Rosyth Reds V Letham Titans",
     "id": "liga4-173"
   },
   {
@@ -4902,9 +4902,9 @@
     "venue": "Beath High School",
     "time": "12:00 PM",
     "homeTeam": "Swifts Chargers 2017",
-    "awayTeam": "Letham Titans",
+    "awayTeam": "Bayside Blitz",
     "match_id": "272354024",
-    "raw_fixture": "Beath High School 12:00 PM Swifts Chargers 2017 V Letham Titans",
+    "raw_fixture": "Beath High School 12:00 PM Swifts Chargers 2017 V Bayside Blitz",
     "id": "liga4-174"
   },
   {
