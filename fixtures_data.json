@@ -9352,10 +9352,10 @@
     "iso_date": "2026-12-05",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "10:30 AM",
-    "homeTeam": "Tiki Taka Blanco",
+    "homeTeam": "Blue Brazil Blue 2019",
     "awayTeam": "Glenrothes Strollers",
     "match_id": "273141804",
-    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Tiki Taka Blanco V Glenrothes Strollers",
+    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Blue Brazil Blue 2019 V Glenrothes Strollers",
     "id": "liga6-57",
     "updated": "now Tiki Taka Blanco v Glenrothes Strollers"
   },
@@ -9380,10 +9380,11 @@
     "venue": "Auchmuty High School, Glenrothes",
     "time": "11:15 AM",
     "homeTeam": "Swifts Lightnings 2019",
-    "awayTeam": "Blue Brazil Blue 2019",
+    "awayTeam": "Tiki Taka Blanco",
     "match_id": "273141815",
-    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Swifts Lightnings 2019 V Blue Brazil Blue 2019",
-    "id": "liga6-59"
+    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Swifts Lightnings 2019 V Tiki Taka Blanco",
+    "id": "liga6-59",
+    "updated": "now Swifts Lightnings 2019 v Tiki Taka Blanco"
   },
   {
     "league": "Liga 6",
@@ -10367,10 +10368,11 @@
     "venue": "Balwearie High School",
     "time": "11:15 AM",
     "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "Futsal Escocia Turquoise",
+    "awayTeam": "Blue Brazil Blue 2019",
     "match_id": "273141888",
-    "raw_fixture": "Balwearie High School 11:15 AM Tiki Taka Blanco V Futsal Escocia Turquoise",
-    "id": "liga6-134"
+    "raw_fixture": "Balwearie High School 11:15 AM Tiki Taka Blanco V Blue Brazil Blue 2019",
+    "id": "liga6-134",
+    "updated": "now Tiki Taka Blanco v Blue Brazil Blue 2019"
   },
   {
     "league": "Liga 6",
@@ -10379,10 +10381,10 @@
     "iso_date": "2027-01-23",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Blue Brazil Blue 2019",
+    "homeTeam": "Futsal Escocia Turquoise",
     "awayTeam": "Glenrothes Strollers",
     "match_id": "273141890",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Blue Brazil Blue 2019 V Glenrothes Strollers",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Futsal Escocia Turquoise V Glenrothes Strollers",
     "id": "liga6-135"
   },
   {
@@ -10509,11 +10511,12 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School",
     "time": "9:00 AM",
-    "homeTeam": "Swifts Lightnings 2019",
+    "homeTeam": "Swifts Lightening 2018",
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273141903",
-    "raw_fixture": "Beath High School 9:00 AM Swifts Lightnings 2019 V Tiki Taka Blanco",
-    "id": "liga6-145"
+    "raw_fixture": "Beath High School 9:00 AM Swifts Lightening 2018 V Tiki Taka Blanco",
+    "id": "liga6-145",
+    "updated": "now Swifts Lightening 2018 v Tiki Taka Blanco"
   },
   {
     "league": "Liga 6",
@@ -10588,9 +10591,9 @@
     "venue": "Balwearie High School",
     "time": "12:00 PM",
     "homeTeam": "KSQ Lightning",
-    "awayTeam": "Kelty Hearts",
+    "awayTeam": "Swifts Lightnings 2019",
     "match_id": "273141894",
-    "raw_fixture": "Balwearie High School 12:00 PM KSQ Lightning V Kelty Hearts",
+    "raw_fixture": "Balwearie High School 12:00 PM KSQ Lightning V Swifts Lightnings 2019",
     "id": "liga6-151"
   },
   {
@@ -10601,9 +10604,9 @@
     "venue": "Beath High School Refurb",
     "time": "12:45 PM",
     "homeTeam": "Crossgates Yellow",
-    "awayTeam": "Swifts Lightening 2018",
+    "awayTeam": "Kelty Hearts",
     "match_id": "273141896",
-    "raw_fixture": "Beath High School Refurb 12:45 PM Crossgates Yellow V Swifts Lightening 2018",
+    "raw_fixture": "Beath High School Refurb 12:45 PM Crossgates Yellow V Kelty Hearts",
     "id": "liga6-152"
   },
   {
