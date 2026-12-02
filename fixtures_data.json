@@ -3471,9 +3471,9 @@
     "venue": "Beath High School Refurb",
     "time": "9:00 AM",
     "homeTeam": "Pitreavie Blacks 2017s",
-    "awayTeam": "Swifts Sambas (B)",
+    "awayTeam": "Greig Park Rangers",
     "match_id": "272353931",
-    "raw_fixture": "Beath High School Refurb 9:00 AM Pitreavie Blacks 2017s V Swifts Sambas (B)",
+    "raw_fixture": "Beath High School Refurb 9:00 AM Pitreavie Blacks 2017s V Greig Park Rangers",
     "id": "liga4-65"
   },
   {
@@ -3496,10 +3496,10 @@
     "iso_date": "2026-12-06",
     "venue": "Beath High School Refurb",
     "time": "9:45 AM",
-    "homeTeam": "GS - Zidane",
+    "homeTeam": "Swifts Sambas (B)",
     "awayTeam": "Pitreavie Reds 2017s",
     "match_id": "272353921",
-    "raw_fixture": "Beath High School Refurb 9:45 AM GS - Zidane V Pitreavie Reds 2017s",
+    "raw_fixture": "Beath High School Refurb 9:45 AM Swifts Sambas (B) V Pitreavie Reds 2017s",
     "id": "liga4-67"
   },
   {
@@ -3522,10 +3522,10 @@
     "iso_date": "2026-12-06",
     "venue": "Beath High School Refurb",
     "time": "10:30 AM",
-    "homeTeam": "Greig Park Rangers",
+    "homeTeam": "GS - Zidane",
     "awayTeam": "GS - Ronaldinho",
     "match_id": "272353922",
-    "raw_fixture": "Beath High School Refurb 10:30 AM Greig Park Rangers V GS - Ronaldinho",
+    "raw_fixture": "Beath High School Refurb 10:30 AM GS - Zidane V GS - Ronaldinho",
     "id": "liga4-69"
   },
   {
@@ -4352,9 +4352,9 @@
     "venue": "Beath High School",
     "time": "9:00 AM",
     "homeTeam": "Swifts Sambas (B)",
-    "awayTeam": "Pitreavie Reds 2017s",
+    "awayTeam": "DACC Girls 2015",
     "match_id": "272353994",
-    "raw_fixture": "Beath High School 9:00 AM Swifts Sambas (B) V Pitreavie Reds 2017s",
+    "raw_fixture": "Beath High School 9:00 AM Swifts Sambas (B) V DACC Girls 2015",
     "id": "liga4-132"
   },
   {
@@ -4430,9 +4430,9 @@
     "venue": "Beath High School",
     "time": "11:15 AM",
     "homeTeam": "Bayside Broncos 2017s",
-    "awayTeam": "DACC Girls 2015",
+    "awayTeam": "Pitreavie Reds 2017s",
     "match_id": "272353987",
-    "raw_fixture": "Beath High School 11:15 AM Bayside Broncos 2017s V DACC Girls 2015",
+    "raw_fixture": "Beath High School 11:15 AM Bayside Broncos 2017s V Pitreavie Reds 2017s",
     "id": "liga4-138"
   },
   {
