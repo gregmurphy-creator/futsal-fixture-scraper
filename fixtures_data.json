@@ -6638,10 +6638,11 @@
     "venue": "Beath High School",
     "time": "10:30 AM",
     "homeTeam": "Bayside Bullets 2017s",
-    "awayTeam": "Duloch City 2018s",
+    "awayTeam": "Tiki Taka Blanco",
     "match_id": "273142286",
-    "raw_fixture": "Beath High School 10:30 AM Bayside Bullets 2017s V Duloch City 2018s",
-    "id": "liga5-57"
+    "raw_fixture": "Beath High School 10:30 AM Bayside Bullets 2017s V Tiki Taka Blanco",
+    "id": "liga5-57",
+    "updated": "now Bayside Bullets 2017s v Tiki Taka Blanco"
   },
   {
     "league": "Liga 5",
@@ -6729,10 +6730,10 @@
     "iso_date": "2026-12-05",
     "venue": "Caledonia High School, Rosyth",
     "time": "12:45 PM",
-    "homeTeam": "Swifts Raiders 2018",
+    "homeTeam": "Inverkeithing United",
     "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "273142280",
-    "raw_fixture": "Caledonia High School, Rosyth 12:45 PM Swifts Raiders 2018 V Futsal Escocia Turquoise",
+    "raw_fixture": "Caledonia High School, Rosyth 12:45 PM Inverkeithing United V Futsal Escocia Turquoise",
     "id": "liga5-64"
   },
   {
@@ -6742,10 +6743,10 @@
     "iso_date": "2026-12-05",
     "venue": "Beath High School",
     "time": "1:30 PM",
-    "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "Inverkeithing United",
+    "homeTeam": "Duloch City 2018s",
+    "awayTeam": "Swifts Raiders 2018",
     "match_id": "273142279",
-    "raw_fixture": "Beath High School 1:30 PM Tiki Taka Blanco V Inverkeithing United",
+    "raw_fixture": "Beath High School 1:30 PM Duloch City 2018s V Swifts Raiders 2018",
     "id": "liga5-65",
     "updated": "3:45 PM -> 1:30 PM"
   },
@@ -6822,11 +6823,12 @@
     "iso_date": "2026-12-12",
     "venue": "Beath High School",
     "time": "10:30 AM",
-    "homeTeam": "Greig Park Greens",
-    "awayTeam": "Swifts Raiders 2018",
-    "match_id": "273142293",
-    "raw_fixture": "Beath High School 10:30 AM Greig Park Greens V Swifts Raiders 2018",
-    "id": "liga5-71"
+    "homeTeam": "Tiki Taka Blanco",
+    "awayTeam": "Bowhill United Blacks",
+    "match_id": "273142301",
+    "raw_fixture": "Beath High School 10:30 AM Tiki Taka Blanco V Bowhill United Blacks",
+    "id": "liga5-71",
+    "updated": "12:45 PM -> 10:30 AM"
   },
   {
     "league": "Liga 5",
@@ -6902,12 +6904,11 @@
     "iso_date": "2026-12-12",
     "venue": "Beath High School",
     "time": "12:45 PM",
-    "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "Bowhill United Blacks",
-    "match_id": "273142301",
-    "raw_fixture": "Beath High School 12:45 PM Tiki Taka Blanco V Bowhill United Blacks",
-    "id": "liga5-77",
-    "updated": "now Tiki Taka Blanco v Bowhill United Blacks"
+    "homeTeam": "Greig Park Greens",
+    "awayTeam": "Swifts Raiders 2018",
+    "match_id": "273142293",
+    "raw_fixture": "Beath High School 12:45 PM Greig Park Greens V Swifts Raiders 2018",
+    "id": "liga5-77"
   },
   {
     "league": "Liga 5",
@@ -7008,11 +7009,12 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School",
     "time": "10:30 AM",
-    "homeTeam": "Bowhill United Yellows",
-    "awayTeam": "Duloch City 2018s",
-    "match_id": "273142316",
-    "raw_fixture": "Beath High School 10:30 AM Bowhill United Yellows V Duloch City 2018s",
-    "id": "liga5-85"
+    "homeTeam": "Templehall United Yellows 2018",
+    "awayTeam": "Tiki Taka Blanco",
+    "match_id": "273142309",
+    "raw_fixture": "Beath High School 10:30 AM Templehall United Yellows 2018 V Tiki Taka Blanco",
+    "id": "liga5-85",
+    "updated": "1:30 PM -> 10:30 AM"
   },
   {
     "league": "Liga 5",
@@ -7112,10 +7114,10 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School",
     "time": "1:30 PM",
-    "homeTeam": "Templehall United Yellows 2018",
-    "awayTeam": "Tiki Taka Blanco",
-    "match_id": "273142309",
-    "raw_fixture": "Beath High School 1:30 PM Templehall United Yellows 2018 V Tiki Taka Blanco",
+    "homeTeam": "Bowhill United Yellows",
+    "awayTeam": "Duloch City 2018s",
+    "match_id": "273142316",
+    "raw_fixture": "Beath High School 1:30 PM Bowhill United Yellows V Duloch City 2018s",
     "id": "liga5-93"
   },
   {
@@ -7737,10 +7739,10 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School",
     "time": "10:30 AM",
-    "homeTeam": "Swifts Falcons 2017",
+    "homeTeam": "Bayside Bullets 2017s",
     "awayTeam": "Greig Park Greens",
     "match_id": "273142362",
-    "raw_fixture": "Beath High School 10:30 AM Swifts Falcons 2017 V Greig Park Greens",
+    "raw_fixture": "Beath High School 10:30 AM Bayside Bullets 2017s V Greig Park Greens",
     "id": "liga5-141"
   },
   {
@@ -7777,10 +7779,11 @@
     "venue": "Caledonia High School, Rosyth",
     "time": "11:15 AM",
     "homeTeam": "Tiki Taka Neranja",
-    "awayTeam": "Inverkeithing United",
+    "awayTeam": "Swifts Falcons 2017",
     "match_id": "273142370",
-    "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Tiki Taka Neranja V Inverkeithing United",
-    "id": "liga5-144"
+    "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Tiki Taka Neranja V Swifts Falcons 2017",
+    "id": "liga5-144",
+    "updated": "now Tiki Taka Neranja v Swifts Falcons 2017"
   },
   {
     "league": "Liga 5",
@@ -7802,11 +7805,12 @@
     "iso_date": "2027-01-30",
     "venue": "Caledonia High School, Rosyth",
     "time": "12:00 PM",
-    "homeTeam": "Bayside Bullets 2017s",
+    "homeTeam": "Inverkeithing United",
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273142369",
-    "raw_fixture": "Caledonia High School, Rosyth 12:00 PM Bayside Bullets 2017s V Tiki Taka Blanco",
-    "id": "liga5-146"
+    "raw_fixture": "Caledonia High School, Rosyth 12:00 PM Inverkeithing United V Tiki Taka Blanco",
+    "id": "liga5-146",
+    "updated": "now Inverkeithing United v Tiki Taka Blanco"
   },
   {
     "league": "Liga 5",
