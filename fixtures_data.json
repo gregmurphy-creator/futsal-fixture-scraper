@@ -6983,10 +6983,11 @@
     "venue": "Caledonia High School, Rosyth",
     "time": "9:00 AM",
     "homeTeam": "Futsal Escocia White",
-    "awayTeam": "Greig Park Greens",
+    "awayTeam": "Tiki Taka Negra",
     "match_id": "273142313",
-    "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Futsal Escocia White V Greig Park Greens",
-    "id": "liga5-83"
+    "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Futsal Escocia White V Tiki Taka Negra",
+    "id": "liga5-83",
+    "updated": "now Futsal Escocia White v Tiki Taka Negra"
   },
   {
     "league": "Liga 5",
@@ -6996,11 +6997,11 @@
     "venue": "Caledonia High School, Rosyth",
     "time": "9:45 AM",
     "homeTeam": "Duloch Juniors - Blacks",
-    "awayTeam": "Tiki Taka Negra",
+    "awayTeam": "Tiki Taka Neranja",
     "match_id": "273142311",
-    "raw_fixture": "Caledonia High School, Rosyth 9:45 AM Duloch Juniors - Blacks V Tiki Taka Negra",
+    "raw_fixture": "Caledonia High School, Rosyth 9:45 AM Duloch Juniors - Blacks V Tiki Taka Neranja",
     "id": "liga5-84",
-    "updated": "10:30 AM -> 9:45 AM, Beath High School -> Caledonia High School, Rosyth"
+    "updated": "now Duloch Juniors - Blacks v Tiki Taka Neranja"
   },
   {
     "league": "Liga 5",
@@ -7088,10 +7089,10 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School",
     "time": "12:45 PM",
-    "homeTeam": "Tiki Taka Neranja",
+    "homeTeam": "Greig Park Greens",
     "awayTeam": "Cairneyhill Ath Maroons",
     "match_id": "273142305",
-    "raw_fixture": "Beath High School 12:45 PM Tiki Taka Neranja V Cairneyhill Ath Maroons",
+    "raw_fixture": "Beath High School 12:45 PM Greig Park Greens V Cairneyhill Ath Maroons",
     "id": "liga5-91"
   },
   {
