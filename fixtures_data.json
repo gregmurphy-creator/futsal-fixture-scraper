@@ -11873,9 +11873,9 @@
     "venue": "Beath High School Refurb",
     "time": "9:00 AM",
     "homeTeam": "Futsal Escocia",
-    "awayTeam": "Bayside Girls 2018s",
+    "awayTeam": "Duloch Juniors United",
     "match_id": "272349904",
-    "raw_fixture": "Beath High School Refurb 9:00 AM Futsal Escocia V Bayside Girls 2018s",
+    "raw_fixture": "Beath High School Refurb 9:00 AM Futsal Escocia V Duloch Juniors United",
     "id": "liga7-30"
   },
   {
@@ -11898,10 +11898,10 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School Refurb",
     "time": "9:45 AM",
-    "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "KSQ Knights",
+    "homeTeam": "Bayside Girls 2018s",
+    "awayTeam": "Swifts Typhoons",
     "match_id": "272349903",
-    "raw_fixture": "Beath High School Refurb 9:45 AM Tiki Taka Blanco V KSQ Knights",
+    "raw_fixture": "Beath High School Refurb 9:45 AM Bayside Girls 2018s V Swifts Typhoons",
     "id": "liga7-32"
   },
   {
@@ -11911,11 +11911,12 @@
     "iso_date": "2026-12-19",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:45 AM",
-    "homeTeam": "Kennoway Star Hearts 2019's A",
-    "awayTeam": "Swifts Typhoons",
+    "homeTeam": "Swifts Tornadoes",
+    "awayTeam": "Tiki Taka Blanco",
     "match_id": "272349905",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Kennoway Star Hearts 2019's A V Swifts Typhoons",
-    "id": "liga7-33"
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Swifts Tornadoes V Tiki Taka Blanco",
+    "id": "liga7-33",
+    "updated": "now Swifts Tornadoes v Tiki Taka Blanco"
   },
   {
     "league": "Liga 7",
@@ -11924,10 +11925,10 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School Refurb",
     "time": "10:30 AM",
-    "homeTeam": "Swifts Tornadoes",
-    "awayTeam": "Duloch Juniors United",
+    "homeTeam": "Kennoway Star Hearts 2019's A",
+    "awayTeam": "KSQ Knights",
     "match_id": "272349902",
-    "raw_fixture": "Beath High School Refurb 10:30 AM Swifts Tornadoes V Duloch Juniors United",
+    "raw_fixture": "Beath High School Refurb 10:30 AM Kennoway Star Hearts 2019's A V KSQ Knights",
     "id": "liga7-34"
   },
   {
@@ -12081,9 +12082,9 @@
     "venue": "Balwearie High School",
     "time": "9:00 AM",
     "homeTeam": "Raith Rovers CC",
-    "awayTeam": "Tiki Taka Blanco",
+    "awayTeam": "Swifts Tornadoes",
     "match_id": "272349917",
-    "raw_fixture": "Balwearie High School 9:00 AM Raith Rovers CC V Tiki Taka Blanco",
+    "raw_fixture": "Balwearie High School 9:00 AM Raith Rovers CC V Swifts Tornadoes",
     "id": "liga7-46",
     "updated": "now Raith Rovers CC v Tiki Taka Blanco"
   },
@@ -12095,10 +12096,11 @@
     "venue": "Beath High School Refurb",
     "time": "9:45 AM",
     "homeTeam": "Futsal Escocia",
-    "awayTeam": "Swifts Tornadoes",
+    "awayTeam": "Tiki Taka Blanco",
     "match_id": "272349920",
-    "raw_fixture": "Beath High School Refurb 9:45 AM Futsal Escocia V Swifts Tornadoes",
-    "id": "liga7-47"
+    "raw_fixture": "Beath High School Refurb 9:45 AM Futsal Escocia V Tiki Taka Blanco",
+    "id": "liga7-47",
+    "updated": "now Futsal Escocia v Tiki Taka Blanco"
   },
   {
     "league": "Liga 7",
