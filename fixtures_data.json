@@ -9597,11 +9597,12 @@
     "iso_date": "2026-12-12",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Rosyth Reds 2018",
-    "awayTeam": "Swifts Lightnings 2019",
-    "match_id": "273141831",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Rosyth Reds 2018 V Swifts Lightnings 2019",
-    "id": "liga6-75"
+    "homeTeam": "Duloch Juniors",
+    "awayTeam": "Tiki Taka Negra",
+    "match_id": "273141830",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Duloch Juniors V Tiki Taka Negra",
+    "id": "liga6-75",
+    "updated": "Auchmuty High School, Glenrothes -> Beath High School Refurb"
   },
   {
     "league": "Liga 6",
@@ -9610,12 +9611,11 @@
     "iso_date": "2026-12-12",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "12:00 PM",
-    "homeTeam": "Duloch Juniors",
-    "awayTeam": "Tiki Taka Negra",
-    "match_id": "273141830",
-    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Duloch Juniors V Tiki Taka Negra",
-    "id": "liga6-76",
-    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
+    "homeTeam": "Rosyth Reds 2018",
+    "awayTeam": "Swifts Lightnings 2019",
+    "match_id": "273141831",
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Rosyth Reds 2018 V Swifts Lightnings 2019",
+    "id": "liga6-76"
   },
   {
     "league": "Liga 6",
