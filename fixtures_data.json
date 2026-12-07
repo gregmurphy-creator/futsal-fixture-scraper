@@ -877,10 +877,10 @@
     "iso_date": "2026-12-13",
     "venue": "Dunfermline Learning Campus",
     "time": "12:45 PM",
-    "homeTeam": "Kelty Hearts Blacks",
-    "awayTeam": "Templehall Utd",
-    "match_id": "272354285",
-    "raw_fixture": "Dunfermline Learning Campus 12:45 PM Kelty Hearts Blacks V Templehall Utd",
+    "homeTeam": "United Edinburgh",
+    "awayTeam": "DACC Athletic",
+    "match_id": "272354291",
+    "raw_fixture": "Dunfermline Learning Campus 12:45 PM United Edinburgh V DACC Athletic",
     "id": "liga3-68"
   },
   {
@@ -890,10 +890,10 @@
     "iso_date": "2026-12-13",
     "venue": "Dunfermline Learning Campus",
     "time": "1:30 PM",
-    "homeTeam": "Kelty Heart Maroons",
-    "awayTeam": "Swifts Chargers 2017",
-    "match_id": "272354292",
-    "raw_fixture": "Dunfermline Learning Campus 1:30 PM Kelty Heart Maroons V Swifts Chargers 2017",
+    "homeTeam": "Kelty Hearts Blacks",
+    "awayTeam": "Templehall Utd",
+    "match_id": "272354285",
+    "raw_fixture": "Dunfermline Learning Campus 1:30 PM Kelty Hearts Blacks V Templehall Utd",
     "id": "liga3-69"
   },
   {
@@ -917,10 +917,10 @@
     "iso_date": "2026-12-13",
     "venue": "Dunfermline Learning Campus",
     "time": "2:15 PM",
-    "homeTeam": "Swifts Bulls",
-    "awayTeam": "United Edinburgh",
-    "match_id": "272354290",
-    "raw_fixture": "Dunfermline Learning Campus 2:15 PM Swifts Bulls V United Edinburgh",
+    "homeTeam": "Rapid Fire",
+    "awayTeam": "Blue Brazil White",
+    "match_id": "272354281",
+    "raw_fixture": "Dunfermline Learning Campus 2:15 PM Rapid Fire V Blue Brazil White",
     "id": "liga3-71"
   },
   {
@@ -930,10 +930,10 @@
     "iso_date": "2026-12-13",
     "venue": "Caledonia High School, Rosyth",
     "time": "2:15 PM",
-    "homeTeam": "Rapid Fire",
-    "awayTeam": "Blue Brazil White",
-    "match_id": "272354281",
-    "raw_fixture": "Caledonia High School, Rosyth 2:15 PM Rapid Fire V Blue Brazil White",
+    "homeTeam": "Swifts Bulls",
+    "awayTeam": "Swifts Chargers 2017",
+    "match_id": "272354290",
+    "raw_fixture": "Caledonia High School, Rosyth 2:15 PM Swifts Bulls V Swifts Chargers 2017",
     "id": "liga3-72"
   },
   {
@@ -944,9 +944,9 @@
     "venue": "Beath High School",
     "time": "3:00 PM",
     "homeTeam": "KSQ Rapids 2015",
-    "awayTeam": "Glenrothes Athletic (Oranges)",
+    "awayTeam": "KSQ Galaxy 2015",
     "match_id": "272354282",
-    "raw_fixture": "Beath High School 3:00 PM KSQ Rapids 2015 V Glenrothes Athletic (Oranges)",
+    "raw_fixture": "Beath High School 3:00 PM KSQ Rapids 2015 V KSQ Galaxy 2015",
     "id": "liga3-73"
   },
   {
@@ -956,10 +956,10 @@
     "iso_date": "2026-12-13",
     "venue": "Dunfermline Learning Campus",
     "time": "3:00 PM",
-    "homeTeam": "KSQ Galaxy 2015",
-    "awayTeam": "DACC Whites United",
-    "match_id": "272354291",
-    "raw_fixture": "Dunfermline Learning Campus 3:00 PM KSQ Galaxy 2015 V DACC Whites United",
+    "homeTeam": "Kelty Heart Maroons",
+    "awayTeam": "Glenrothes Athletic (Oranges)",
+    "match_id": "272354292",
+    "raw_fixture": "Dunfermline Learning Campus 3:00 PM Kelty Heart Maroons V Glenrothes Athletic (Oranges)",
     "id": "liga3-74"
   },
   {
@@ -1048,9 +1048,9 @@
     "venue": "Dunfermline Learning Campus",
     "time": "12:45 PM",
     "homeTeam": "Letham Tangies",
-    "awayTeam": "Futsal South 2016s",
+    "awayTeam": "Rapid Fire",
     "match_id": "272354301",
-    "raw_fixture": "Dunfermline Learning Campus 12:45 PM Letham Tangies V Futsal South 2016s",
+    "raw_fixture": "Dunfermline Learning Campus 12:45 PM Letham Tangies V Rapid Fire",
     "id": "liga3-81"
   },
   {
@@ -1140,9 +1140,9 @@
     "venue": "Beath High School",
     "time": "3:45 PM",
     "homeTeam": "DACC Pars",
-    "awayTeam": "Rapid Fire",
+    "awayTeam": "Futsal South 2016s",
     "match_id": "272354305",
-    "raw_fixture": "Beath High School 3:45 PM DACC Pars V Rapid Fire",
+    "raw_fixture": "Beath High School 3:45 PM DACC Pars V Futsal South 2016s",
     "id": "liga3-88"
   },
   {
@@ -6847,12 +6847,11 @@
     "iso_date": "2026-12-12",
     "venue": "Caledonia High School, Rosyth",
     "time": "11:15 AM",
-    "homeTeam": "Dunipace Ballerz Black",
-    "awayTeam": "Tiki Taka Negra",
-    "match_id": "273142291",
-    "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Dunipace Ballerz Black V Tiki Taka Negra",
-    "id": "liga5-74",
-    "updated": "Beath High School -> Caledonia High School, Rosyth, now Dunipace Ballerz Black v Tiki Taka Negra"
+    "homeTeam": "WLFA",
+    "awayTeam": "Dunipace Ballerz White",
+    "match_id": "273142304",
+    "raw_fixture": "Caledonia High School, Rosyth 11:15 AM WLFA V Dunipace Ballerz White",
+    "id": "liga5-74"
   },
   {
     "league": "Liga 5",
@@ -6927,11 +6926,12 @@
     "iso_date": "2026-12-12",
     "venue": "Beath High School",
     "time": "2:15 PM",
-    "homeTeam": "WLFA",
-    "awayTeam": "Dunipace Ballerz White",
-    "match_id": "273142304",
-    "raw_fixture": "Beath High School 2:15 PM WLFA V Dunipace Ballerz White",
-    "id": "liga5-80"
+    "homeTeam": "Dunipace Ballerz Black",
+    "awayTeam": "Tiki Taka Negra",
+    "match_id": "273142291",
+    "raw_fixture": "Beath High School 2:15 PM Dunipace Ballerz Black V Tiki Taka Negra",
+    "id": "liga5-80",
+    "updated": "11:15 AM -> 2:15 PM, Caledonia High School, Rosyth -> Beath High School"
   },
   {
     "league": "Liga 5",
@@ -9712,10 +9712,10 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School",
     "time": "9:00 AM",
-    "homeTeam": "Futsal Escocia Turquoise",
-    "awayTeam": "KSQ Lightning",
-    "match_id": "273141841",
-    "raw_fixture": "Beath High School 9:00 AM Futsal Escocia Turquoise V KSQ Lightning",
+    "homeTeam": "Futsal Escocia White",
+    "awayTeam": "KSQ Astros",
+    "match_id": "273141838",
+    "raw_fixture": "Beath High School 9:00 AM Futsal Escocia White V KSQ Astros",
     "id": "liga6-85"
   },
   {
@@ -9725,10 +9725,10 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School",
     "time": "9:45 AM",
-    "homeTeam": "Futsal Escocia White",
-    "awayTeam": "KSQ Astros",
-    "match_id": "273141838",
-    "raw_fixture": "Beath High School 9:45 AM Futsal Escocia White V KSQ Astros",
+    "homeTeam": "Futsal Escocia Turquoise",
+    "awayTeam": "KSQ Lightning",
+    "match_id": "273141841",
+    "raw_fixture": "Beath High School 9:45 AM Futsal Escocia Turquoise V KSQ Lightning",
     "id": "liga6-86"
   },
   {
