@@ -3691,11 +3691,12 @@
     "iso_date": "2026-12-13",
     "venue": "Beath High School",
     "time": "9:45 AM",
-    "homeTeam": "Pitreavie Reds 2017s",
-    "awayTeam": "Pitreavie Blacks 2017s",
-    "match_id": "272353950",
-    "raw_fixture": "Beath High School 9:45 AM Pitreavie Reds 2017s V Pitreavie Blacks 2017s",
-    "id": "liga4-83"
+    "homeTeam": "Tiki Taka Negra",
+    "awayTeam": "Bayside Bullets",
+    "match_id": "272353949",
+    "raw_fixture": "Beath High School 9:45 AM Tiki Taka Negra V Bayside Bullets",
+    "id": "liga4-83",
+    "updated": "12:00 PM -> 9:45 AM"
   },
   {
     "league": "Liga 4",
@@ -3770,12 +3771,11 @@
     "iso_date": "2026-12-13",
     "venue": "Beath High School",
     "time": "12:00 PM",
-    "homeTeam": "Tiki Taka Negra",
-    "awayTeam": "Bayside Bullets",
-    "match_id": "272353949",
-    "raw_fixture": "Beath High School 12:00 PM Tiki Taka Negra V Bayside Bullets",
-    "id": "liga4-89",
-    "updated": "now Tiki Taka Negra v Bayside Bullets"
+    "homeTeam": "Pitreavie Reds 2017s",
+    "awayTeam": "Pitreavie Blacks 2017s",
+    "match_id": "272353950",
+    "raw_fixture": "Beath High School 12:00 PM Pitreavie Reds 2017s V Pitreavie Blacks 2017s",
+    "id": "liga4-89"
   },
   {
     "league": "Liga 4",
