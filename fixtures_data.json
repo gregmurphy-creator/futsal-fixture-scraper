@@ -3811,12 +3811,11 @@
     "iso_date": "2026-12-13",
     "venue": "Beath High School Refurb",
     "time": "12:45 PM",
-    "homeTeam": "Swifts Sambas (B)",
-    "awayTeam": "Swifts Sambas (A)",
-    "match_id": "272353935",
-    "raw_fixture": "Beath High School Refurb 12:45 PM Swifts Sambas (B) V Swifts Sambas (A)",
-    "id": "liga4-92",
-    "updated": "11:15 AM -> 12:45 PM"
+    "homeTeam": "Letham Titans",
+    "awayTeam": "Bayside Blitz",
+    "match_id": "272353942",
+    "raw_fixture": "Beath High School Refurb 12:45 PM Letham Titans V Bayside Blitz",
+    "id": "liga4-92"
   },
   {
     "league": "Liga 4",
@@ -3839,11 +3838,12 @@
     "iso_date": "2026-12-13",
     "venue": "Beath High School Refurb",
     "time": "1:30 PM",
-    "homeTeam": "Letham Titans",
-    "awayTeam": "Swifts Hawks 2017",
-    "match_id": "272353942",
-    "raw_fixture": "Beath High School Refurb 1:30 PM Letham Titans V Swifts Hawks 2017",
-    "id": "liga4-94"
+    "homeTeam": "Swifts Sambas (B)",
+    "awayTeam": "Swifts Sambas (A)",
+    "match_id": "272353935",
+    "raw_fixture": "Beath High School Refurb 1:30 PM Swifts Sambas (B) V Swifts Sambas (A)",
+    "id": "liga4-94",
+    "updated": "11:15 AM -> 12:45 PM"
   },
   {
     "league": "Liga 4",
@@ -3865,10 +3865,10 @@
     "iso_date": "2026-12-13",
     "venue": "Beath High School Refurb",
     "time": "2:15 PM",
-    "homeTeam": "Letham Titans",
-    "awayTeam": "Swifts Chargers 2017",
-    "match_id": "272353938",
-    "raw_fixture": "Beath High School Refurb 2:15 PM Letham Titans V Swifts Chargers 2017",
+    "homeTeam": "Swifts Sirens",
+    "awayTeam": "DACC Girls 2015",
+    "match_id": "272353940",
+    "raw_fixture": "Beath High School Refurb 2:15 PM Swifts Sirens V DACC Girls 2015",
     "id": "liga4-96"
   },
   {
@@ -3878,10 +3878,10 @@
     "iso_date": "2026-12-13",
     "venue": "Beath High School Refurb",
     "time": "3:00 PM",
-    "homeTeam": "Swifts Sirens",
-    "awayTeam": "DACC Girls 2015",
-    "match_id": "272353940",
-    "raw_fixture": "Beath High School Refurb 3:00 PM Swifts Sirens V DACC Girls 2015",
+    "homeTeam": "Swifts Hawks 2017",
+    "awayTeam": "Swifts Chargers 2017",
+    "match_id": "272353938",
+    "raw_fixture": "Beath High School Refurb 3:00 PM Swifts Hawks 2017 V Swifts Chargers 2017",
     "id": "liga4-97"
   },
   {
@@ -9539,10 +9539,10 @@
     "iso_date": "2026-12-12",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "10:30 AM",
-    "homeTeam": "Rosyth Blacks 2018",
-    "awayTeam": "KSQ Astros",
-    "match_id": "273141822",
-    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Rosyth Blacks 2018 V KSQ Astros",
+    "homeTeam": "Swifts Lightening 2018",
+    "awayTeam": "KSQ Lightning",
+    "match_id": "273141821",
+    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Swifts Lightening 2018 V KSQ Lightning",
     "id": "liga6-72"
   },
   {
@@ -9552,11 +9552,12 @@
     "iso_date": "2026-12-12",
     "venue": "Beath High School Refurb",
     "time": "11:15 AM",
-    "homeTeam": "Swifts Lightening 2018",
-    "awayTeam": "KSQ Lightning",
-    "match_id": "273141821",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Swifts Lightening 2018 V KSQ Lightning",
-    "id": "liga6-73"
+    "homeTeam": "Rosyth Blacks 2017",
+    "awayTeam": "Tiki Taka Blanco",
+    "match_id": "273141817",
+    "raw_fixture": "Beath High School Refurb 11:15 AM Rosyth Blacks 2017 V Tiki Taka Blanco",
+    "id": "liga6-73",
+    "updated": "12:00 PM -> 11:15 AM"
   },
   {
     "league": "Liga 6",
@@ -9578,10 +9579,10 @@
     "iso_date": "2026-12-12",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Rosyth Blacks 2017",
-    "awayTeam": "Tiki Taka Blanco",
-    "match_id": "273141817",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Rosyth Blacks 2017 V Tiki Taka Blanco",
+    "homeTeam": "Tiki Taka Neranja",
+    "awayTeam": "Blue Brazil 2018",
+    "match_id": "273141820",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Tiki Taka Neranja V Blue Brazil 2018",
     "id": "liga6-75",
     "updated": "12:45 PM -> 12:00 PM, Auchmuty High School, Glenrothes -> Beath High School Refurb"
   },
@@ -9618,12 +9619,11 @@
     "iso_date": "2026-12-12",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "12:45 PM",
-    "homeTeam": "Tiki Taka Neranja",
-    "awayTeam": "Blue Brazil 2018",
-    "match_id": "273141820",
-    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Tiki Taka Neranja V Blue Brazil 2018",
-    "id": "liga6-78",
-    "updated": "9:00 AM -> 12:45 PM, Beath High School -> Auchmuty High School, Glenrothes"
+    "homeTeam": "Rosyth Blacks 2018",
+    "awayTeam": "KSQ Astros",
+    "match_id": "273141822",
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Rosyth Blacks 2018 V KSQ Astros",
+    "id": "liga6-78"
   },
   {
     "league": "Liga 6",
