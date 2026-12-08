@@ -864,10 +864,10 @@
     "iso_date": "2026-12-13",
     "venue": "Dunfermline Learning Campus",
     "time": "12:00 PM",
-    "homeTeam": "Blue Brazil Blue",
-    "awayTeam": "DACC Pars",
-    "match_id": "272354286",
-    "raw_fixture": "Dunfermline Learning Campus 12:00 PM Blue Brazil Blue V DACC Pars",
+    "homeTeam": "United Edinburgh",
+    "awayTeam": "DACC Athletic",
+    "match_id": "272354291",
+    "raw_fixture": "Dunfermline Learning Campus 12:00 PM United Edinburgh V DACC Athletic",
     "id": "liga3-67"
   },
   {
@@ -877,10 +877,10 @@
     "iso_date": "2026-12-13",
     "venue": "Dunfermline Learning Campus",
     "time": "12:45 PM",
-    "homeTeam": "United Edinburgh",
-    "awayTeam": "DACC Athletic",
-    "match_id": "272354291",
-    "raw_fixture": "Dunfermline Learning Campus 12:45 PM United Edinburgh V DACC Athletic",
+    "homeTeam": "Blue Brazil Blue",
+    "awayTeam": "DACC Pars",
+    "match_id": "272354286",
+    "raw_fixture": "Dunfermline Learning Campus 12:45 PM Blue Brazil Blue V DACC Pars",
     "id": "liga3-68"
   },
   {
