@@ -825,10 +825,10 @@
     "iso_date": "2026-12-13",
     "venue": "Dunfermline Learning Campus",
     "time": "9:45 AM",
-    "homeTeam": "Raith Rovers Reds",
+    "homeTeam": "Templehall Utd",
     "awayTeam": "Futsal Escocia Navy",
     "match_id": "272354289",
-    "raw_fixture": "Dunfermline Learning Campus 9:45 AM Raith Rovers Reds V Futsal Escocia Navy",
+    "raw_fixture": "Dunfermline Learning Campus 9:45 AM Templehall Utd V Futsal Escocia Navy",
     "id": "liga3-64"
   },
   {
@@ -891,9 +891,9 @@
     "venue": "Dunfermline Learning Campus",
     "time": "1:30 PM",
     "homeTeam": "Kelty Hearts Blacks",
-    "awayTeam": "Templehall Utd",
+    "awayTeam": "Raith Rovers Reds",
     "match_id": "272354285",
-    "raw_fixture": "Dunfermline Learning Campus 1:30 PM Kelty Hearts Blacks V Templehall Utd",
+    "raw_fixture": "Dunfermline Learning Campus 1:30 PM Kelty Hearts Blacks V Raith Rovers Reds",
     "id": "liga3-69"
   },
   {
@@ -1949,9 +1949,9 @@
     "venue": "Dunfermline Learning Campus",
     "time": "12:00 PM",
     "homeTeam": "KSQ Galaxy 2015",
-    "awayTeam": "DACC Pars",
+    "awayTeam": "Glenrothes Athletic (Blues)",
     "match_id": "272354366",
-    "raw_fixture": "Dunfermline Learning Campus 12:00 PM KSQ Galaxy 2015 V DACC Pars",
+    "raw_fixture": "Dunfermline Learning Campus 12:00 PM KSQ Galaxy 2015 V Glenrothes Athletic (Blues)",
     "id": "liga3-150"
   },
   {
@@ -1962,9 +1962,9 @@
     "venue": "Dunfermline Learning Campus",
     "time": "12:45 PM",
     "homeTeam": "Blue Brazil Blue",
-    "awayTeam": "Glenrothes Athletic (Blues)",
+    "awayTeam": "Kelty Heart Maroons",
     "match_id": "272354365",
-    "raw_fixture": "Dunfermline Learning Campus 12:45 PM Blue Brazil Blue V Glenrothes Athletic (Blues)",
+    "raw_fixture": "Dunfermline Learning Campus 12:45 PM Blue Brazil Blue V Kelty Heart Maroons",
     "id": "liga3-151"
   },
   {
@@ -1975,9 +1975,9 @@
     "venue": "Dunfermline Learning Campus",
     "time": "1:30 PM",
     "homeTeam": "Letham Tangies",
-    "awayTeam": "Futsal Escocia Navy",
+    "awayTeam": "DACC Athletic",
     "match_id": "272354370",
-    "raw_fixture": "Dunfermline Learning Campus 1:30 PM Letham Tangies V Futsal Escocia Navy",
+    "raw_fixture": "Dunfermline Learning Campus 1:30 PM Letham Tangies V DACC Athletic",
     "id": "liga3-152"
   },
   {
@@ -1987,10 +1987,10 @@
     "iso_date": "2027-02-07",
     "venue": "Caledonia High School, Rosyth",
     "time": "1:30 PM",
-    "homeTeam": "DACC Athletic",
+    "homeTeam": "DACC Pars",
     "awayTeam": "Glenrothes Athletic (Oranges)",
     "match_id": "272354375",
-    "raw_fixture": "Caledonia High School, Rosyth 1:30 PM DACC Athletic V Glenrothes Athletic (Oranges)",
+    "raw_fixture": "Caledonia High School, Rosyth 1:30 PM DACC Pars V Glenrothes Athletic (Oranges)",
     "id": "liga3-153"
   },
   {
@@ -2001,9 +2001,9 @@
     "venue": "Dunfermline Learning Campus",
     "time": "2:15 PM",
     "homeTeam": "Raith Rovers Reds",
-    "awayTeam": "Swifts Bulls",
+    "awayTeam": "Futsal Escocia Navy",
     "match_id": "272354369",
-    "raw_fixture": "Dunfermline Learning Campus 2:15 PM Raith Rovers Reds V Swifts Bulls",
+    "raw_fixture": "Dunfermline Learning Campus 2:15 PM Raith Rovers Reds V Futsal Escocia Navy",
     "id": "liga3-154"
   },
   {
@@ -2014,9 +2014,9 @@
     "venue": "Caledonia High School, Rosyth",
     "time": "2:15 PM",
     "homeTeam": "United Edinburgh",
-    "awayTeam": "Kelty Heart Maroons",
+    "awayTeam": "Swifts Bulls",
     "match_id": "272354373",
-    "raw_fixture": "Caledonia High School, Rosyth 2:15 PM United Edinburgh V Kelty Heart Maroons",
+    "raw_fixture": "Caledonia High School, Rosyth 2:15 PM United Edinburgh V Swifts Bulls",
     "id": "liga3-155"
   },
   {
@@ -2040,9 +2040,9 @@
     "venue": "Dunfermline Learning Campus",
     "time": "3:00 PM",
     "homeTeam": "Bayside Athletics",
-    "awayTeam": "Templehall Utd",
+    "awayTeam": "Futsal Escocia",
     "match_id": "272354367",
-    "raw_fixture": "Dunfermline Learning Campus 3:00 PM Bayside Athletics V Templehall Utd",
+    "raw_fixture": "Dunfermline Learning Campus 3:00 PM Bayside Athletics V Futsal Escocia",
     "id": "liga3-157"
   },
   {
@@ -2053,9 +2053,9 @@
     "venue": "Beath High School",
     "time": "3:45 PM",
     "homeTeam": "DACC Whites United",
-    "awayTeam": "KSQ Rapids 2015",
+    "awayTeam": "Templehall Utd",
     "match_id": "272354372",
-    "raw_fixture": "Beath High School 3:45 PM DACC Whites United V KSQ Rapids 2015",
+    "raw_fixture": "Beath High School 3:45 PM DACC Whites United V Templehall Utd",
     "id": "liga3-158"
   },
   {
@@ -2065,10 +2065,10 @@
     "iso_date": "2027-02-07",
     "venue": "Beath High School Refurb",
     "time": "3:45 PM",
-    "homeTeam": "Futsal Escocia",
-    "awayTeam": "Futsal Escocia Turquoise",
+    "homeTeam": "Futsal Escocia Turquoise",
+    "awayTeam": "KSQ Rapids 2015",
     "match_id": "272354368",
-    "raw_fixture": "Beath High School Refurb 3:45 PM Futsal Escocia V Futsal Escocia Turquoise",
+    "raw_fixture": "Beath High School Refurb 3:45 PM Futsal Escocia Turquoise V KSQ Rapids 2015",
     "id": "liga3-159"
   },
   {
@@ -2156,10 +2156,10 @@
     "iso_date": "2027-02-14",
     "venue": "Dunfermline Learning Campus",
     "time": "1:30 PM",
-    "homeTeam": "Futsal Escocia Turquoise",
+    "homeTeam": "Raith Rovers Reds",
     "awayTeam": "DACC 2016s",
     "match_id": "272354383",
-    "raw_fixture": "Dunfermline Learning Campus 1:30 PM Futsal Escocia Turquoise V DACC 2016s",
+    "raw_fixture": "Dunfermline Learning Campus 1:30 PM Raith Rovers Reds V DACC 2016s",
     "id": "liga3-166"
   },
   {
@@ -2183,9 +2183,9 @@
     "venue": "Dunfermline Learning Campus",
     "time": "2:15 PM",
     "homeTeam": "Glenrothes Athletic (Oranges)",
-    "awayTeam": "DACC Whites United",
+    "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "272354388",
-    "raw_fixture": "Dunfermline Learning Campus 2:15 PM Glenrothes Athletic (Oranges) V DACC Whites United",
+    "raw_fixture": "Dunfermline Learning Campus 2:15 PM Glenrothes Athletic (Oranges) V Futsal Escocia Turquoise",
     "id": "liga3-168"
   },
   {
@@ -2196,9 +2196,9 @@
     "venue": "Caledonia High School, Rosyth",
     "time": "2:15 PM",
     "homeTeam": "Blue Brazil White",
-    "awayTeam": "Bayside Bulls",
+    "awayTeam": "DACC Whites United",
     "match_id": "272354379",
-    "raw_fixture": "Caledonia High School, Rosyth 2:15 PM Blue Brazil White V Bayside Bulls",
+    "raw_fixture": "Caledonia High School, Rosyth 2:15 PM Blue Brazil White V DACC Whites United",
     "id": "liga3-169"
   },
   {
@@ -2209,9 +2209,9 @@
     "venue": "Beath High School",
     "time": "3:00 PM",
     "homeTeam": "Kelty Heart Maroons",
-    "awayTeam": "Tiki Taka Negra",
+    "awayTeam": "Bayside Bulls",
     "match_id": "272354378",
-    "raw_fixture": "Beath High School 3:00 PM Kelty Heart Maroons V Tiki Taka Negra",
+    "raw_fixture": "Beath High School 3:00 PM Kelty Heart Maroons V Bayside Bulls",
     "id": "liga3-170"
   },
   {
@@ -2235,10 +2235,11 @@
     "venue": "Beath High School",
     "time": "3:45 PM",
     "homeTeam": "DACC Whites Athletic",
-    "awayTeam": "Bayside Athletics",
+    "awayTeam": "Tiki Taka Negra",
     "match_id": "272354390",
-    "raw_fixture": "Beath High School 3:45 PM DACC Whites Athletic V Bayside Athletics",
-    "id": "liga3-172"
+    "raw_fixture": "Beath High School 3:45 PM DACC Whites Athletic V Tiki Taka Negra",
+    "id": "liga3-172",
+    "updated": "now DACC Whites Athletic v Tiki Taka Negra"
   },
   {
     "league": "Liga 3",
@@ -2248,9 +2249,9 @@
     "venue": "Beath High School Refurb",
     "time": "3:45 PM",
     "homeTeam": "Kelty Hearts Blacks",
-    "awayTeam": "Raith Rovers Reds",
+    "awayTeam": "Bayside Athletics",
     "match_id": "272354382",
-    "raw_fixture": "Beath High School Refurb 3:45 PM Kelty Hearts Blacks V Raith Rovers Reds",
+    "raw_fixture": "Beath High School Refurb 3:45 PM Kelty Hearts Blacks V Bayside Athletics",
     "id": "liga3-173"
   },
   {
@@ -9620,9 +9621,9 @@
     "venue": "Auchmuty High School, Glenrothes",
     "time": "12:45 PM",
     "homeTeam": "Rosyth Blacks 2018",
-    "awayTeam": "KSQ Astros",
+    "awayTeam": "Greig Park Blues",
     "match_id": "273141822",
-    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Rosyth Blacks 2018 V KSQ Astros",
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Rosyth Blacks 2018 V Greig Park Blues",
     "id": "liga6-78"
   },
   {
@@ -9673,9 +9674,9 @@
     "venue": "Auchmuty High School, Glenrothes",
     "time": "2:15 PM",
     "homeTeam": "Swifts Thunder 2018",
-    "awayTeam": "Greig Park Blues",
+    "awayTeam": "KSQ Astros",
     "match_id": "273141825",
-    "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Swifts Thunder 2018 V Greig Park Blues",
+    "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Swifts Thunder 2018 V KSQ Astros",
     "id": "liga6-82"
   },
   {
