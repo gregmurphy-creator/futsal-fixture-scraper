@@ -3945,10 +3945,11 @@
     "venue": "Beath High School",
     "time": "10:30 AM",
     "homeTeam": "Futsal Escocia Turquoise",
-    "awayTeam": "Letham Titans",
+    "awayTeam": "Tiki Taka Negra",
     "match_id": "272353955",
-    "raw_fixture": "Beath High School 10:30 AM Futsal Escocia Turquoise V Letham Titans",
-    "id": "liga4-102"
+    "raw_fixture": "Beath High School 10:30 AM Futsal Escocia Turquoise V Tiki Taka Negra",
+    "id": "liga4-102",
+    "updated": "now Futsal Escocia Turquoise v Tiki Taka Negra"
   },
   {
     "league": "Liga 4",
@@ -3996,10 +3997,10 @@
     "iso_date": "2026-12-20",
     "venue": "Beath High School",
     "time": "12:00 PM",
-    "homeTeam": "TBC",
+    "homeTeam": "Letham Titans",
     "awayTeam": "Bowhill Retros",
     "match_id": "272353961",
-    "raw_fixture": "Beath High School 12:00 PM TBC V Bowhill Retros",
+    "raw_fixture": "Beath High School 12:00 PM Letham Titans V Bowhill Retros",
     "id": "liga4-106"
   },
   {
@@ -4062,12 +4063,12 @@
     "iso_date": "2026-12-20",
     "venue": "Beath High School Refurb",
     "time": "1:30 PM",
-    "homeTeam": "Bayside Broncos 2017s",
-    "awayTeam": "Tiki Taka Negra",
-    "match_id": "272353966",
-    "raw_fixture": "Beath High School Refurb 1:30 PM Bayside Broncos 2017s V Tiki Taka Negra",
+    "homeTeam": "Crossgates Primrose 2016s Yellows",
+    "awayTeam": "Tiki Taka Blanco",
+    "match_id": "272353967",
+    "raw_fixture": "Beath High School Refurb 1:30 PM Crossgates Primrose 2016s Yellows V Tiki Taka Blanco",
     "id": "liga4-111",
-    "updated": "12:45 PM -> 1:30 PM"
+    "updated": "2:15 PM -> 1:30 PM"
   },
   {
     "league": "Liga 4",
@@ -4089,12 +4090,12 @@
     "iso_date": "2026-12-20",
     "venue": "Beath High School Refurb",
     "time": "2:15 PM",
-    "homeTeam": "Crossgates Primrose 2016s Yellows",
-    "awayTeam": "Tiki Taka Blanco",
-    "match_id": "272353967",
-    "raw_fixture": "Beath High School Refurb 2:15 PM Crossgates Primrose 2016s Yellows V Tiki Taka Blanco",
+    "homeTeam": "Tiki Taka Neranja",
+    "awayTeam": "Pitreavie Reds 2017s",
+    "match_id": "272353962",
+    "raw_fixture": "Beath High School Refurb 2:15 PM Tiki Taka Neranja V Pitreavie Reds 2017s",
     "id": "liga4-113",
-    "updated": "Beath High School -> Beath High School Refurb"
+    "updated": "3:00 PM -> 2:15 PM"
   },
   {
     "league": "Liga 4",
@@ -4103,11 +4104,12 @@
     "iso_date": "2026-12-20",
     "venue": "Beath High School Refurb",
     "time": "3:00 PM",
-    "homeTeam": "Tiki Taka Neranja",
-    "awayTeam": "Pitreavie Reds 2017s",
-    "match_id": "272353962",
-    "raw_fixture": "Beath High School Refurb 3:00 PM Tiki Taka Neranja V Pitreavie Reds 2017s",
-    "id": "liga4-114"
+    "homeTeam": "Bayside Broncos 2017s",
+    "awayTeam": "TBC",
+    "match_id": "272353966",
+    "raw_fixture": "Beath High School Refurb 3:00 PM Bayside Broncos 2017s V TBC",
+    "id": "liga4-114",
+    "updated": "12:45 PM -> 1:30 PM"
   },
   {
     "league": "Liga 4",
@@ -9527,10 +9529,10 @@
     "iso_date": "2026-12-12",
     "venue": "Beath High School",
     "time": "9:45 AM",
-    "homeTeam": "Blue Brazil Blue 2019",
+    "homeTeam": "Glenrothes Strollers",
     "awayTeam": "KSQ Thunder",
     "match_id": "273141826",
-    "raw_fixture": "Beath High School 9:45 AM Blue Brazil Blue 2019 V KSQ Thunder",
+    "raw_fixture": "Beath High School 9:45 AM Glenrothes Strollers V KSQ Thunder",
     "id": "liga6-71"
   },
   {
@@ -11867,10 +11869,10 @@
     "iso_date": "2026-12-19",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:00 AM",
-    "homeTeam": "Raith Rovers CC",
-    "awayTeam": "Kennoway Star Hearts 2019's B",
-    "match_id": "272349901",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Raith Rovers CC V Kennoway Star Hearts 2019's B",
+    "homeTeam": "Kennoway Star Hearts 2019's A",
+    "awayTeam": "KSQ Knights",
+    "match_id": "272349902",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Kennoway Star Hearts 2019's A V KSQ Knights",
     "id": "liga7-31"
   },
   {
@@ -11880,11 +11882,12 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School Refurb",
     "time": "9:45 AM",
-    "homeTeam": "Bayside Girls 2018s",
-    "awayTeam": "Swifts Typhoons",
+    "homeTeam": "Swifts Typhoons",
+    "awayTeam": "Tiki Taka Blanco",
     "match_id": "272349903",
-    "raw_fixture": "Beath High School Refurb 9:45 AM Bayside Girls 2018s V Swifts Typhoons",
-    "id": "liga7-32"
+    "raw_fixture": "Beath High School Refurb 9:45 AM Swifts Typhoons V Tiki Taka Blanco",
+    "id": "liga7-32",
+    "updated": "now Swifts Typhoons v Tiki Taka Blanco"
   },
   {
     "league": "Liga 7",
@@ -11893,10 +11896,10 @@
     "iso_date": "2026-12-19",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:45 AM",
-    "homeTeam": "Swifts Tornadoes",
-    "awayTeam": "Tiki Taka Blanco",
+    "homeTeam": "Kennoway Star Hearts 2019's B",
+    "awayTeam": "Bayside Girls 2018s",
     "match_id": "272349905",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Swifts Tornadoes V Tiki Taka Blanco",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Kennoway Star Hearts 2019's B V Bayside Girls 2018s",
     "id": "liga7-33",
     "updated": "now Swifts Tornadoes v Tiki Taka Blanco"
   },
@@ -11907,10 +11910,10 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School Refurb",
     "time": "10:30 AM",
-    "homeTeam": "Kennoway Star Hearts 2019's A",
-    "awayTeam": "KSQ Knights",
-    "match_id": "272349902",
-    "raw_fixture": "Beath High School Refurb 10:30 AM Kennoway Star Hearts 2019's A V KSQ Knights",
+    "homeTeam": "Raith Rovers CC",
+    "awayTeam": "Swifts Tornadoes",
+    "match_id": "272349901",
+    "raw_fixture": "Beath High School Refurb 10:30 AM Raith Rovers CC V Swifts Tornadoes",
     "id": "liga7-34"
   },
   {
