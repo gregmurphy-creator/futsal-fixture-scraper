@@ -4077,11 +4077,12 @@
     "iso_date": "2026-12-20",
     "venue": "Beath High School",
     "time": "2:15 PM",
-    "homeTeam": "Swifts Chargers 2017",
-    "awayTeam": "Swifts Bears",
-    "match_id": "272353964",
-    "raw_fixture": "Beath High School 2:15 PM Swifts Chargers 2017 V Swifts Bears",
-    "id": "liga4-112"
+    "homeTeam": "Bayside Broncos 2017s",
+    "awayTeam": "TBC",
+    "match_id": "272353966",
+    "raw_fixture": "Beath High School 2:15 PM Bayside Broncos 2017s V TBC",
+    "id": "liga4-112",
+    "updated": "12:45 PM -> 1:30 PM"
   },
   {
     "league": "Liga 4",
@@ -4104,12 +4105,11 @@
     "iso_date": "2026-12-20",
     "venue": "Beath High School Refurb",
     "time": "3:00 PM",
-    "homeTeam": "Bayside Broncos 2017s",
-    "awayTeam": "TBC",
-    "match_id": "272353966",
-    "raw_fixture": "Beath High School Refurb 3:00 PM Bayside Broncos 2017s V TBC",
-    "id": "liga4-114",
-    "updated": "12:45 PM -> 1:30 PM"
+    "homeTeam": "Swifts Chargers 2017",
+    "awayTeam": "Swifts Bears",
+    "match_id": "272353964",
+    "raw_fixture": "Beath High School Refurb 3:00 PM Swifts Chargers 2017 V Swifts Bears",
+    "id": "liga4-114"
   },
   {
     "league": "Liga 4",
