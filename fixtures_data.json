@@ -907,8 +907,7 @@
     "awayTeam": "Letham Tangies",
     "match_id": "272354287",
     "raw_fixture": "Caledonia High School, Rosyth 1:30 PM Tiki Taka Negra V Letham Tangies",
-    "id": "liga3-70",
-    "updated": "12:00 PM -> 1:30 PM, Dunfermline Learning Campus -> Caledonia High School, Rosyth"
+    "id": "liga3-70"
   },
   {
     "league": "Liga 3",
@@ -3669,8 +3668,7 @@
     "awayTeam": "Tiki Taka Azul",
     "match_id": "272353943",
     "raw_fixture": "Beath High School 9:00 AM Futsal Escocia Navy V Tiki Taka Azul",
-    "id": "liga4-81",
-    "updated": "now Futsal Escocia Navy v Tiki Taka Azul"
+    "id": "liga4-81"
   },
   {
     "league": "Liga 4",
@@ -3696,8 +3694,7 @@
     "awayTeam": "Bayside Bullets",
     "match_id": "272353949",
     "raw_fixture": "Beath High School 9:45 AM Tiki Taka Negra V Bayside Bullets",
-    "id": "liga4-83",
-    "updated": "12:00 PM -> 9:45 AM"
+    "id": "liga4-83"
   },
   {
     "league": "Liga 4",
@@ -3749,8 +3746,7 @@
     "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "272353937",
     "raw_fixture": "Beath High School 11:15 AM Tiki Taka Blanco V Futsal Escocia Turquoise",
-    "id": "liga4-87",
-    "updated": "9:45 AM -> 11:15 AM"
+    "id": "liga4-87"
   },
   {
     "league": "Liga 4",
@@ -3802,8 +3798,7 @@
     "awayTeam": "Greig Park Rangers",
     "match_id": "272353936",
     "raw_fixture": "Beath High School 12:45 PM Tiki Taka Neranja V Greig Park Rangers",
-    "id": "liga4-91",
-    "updated": "Beath High School Refurb -> Beath High School, now Tiki Taka Neranja v Greig Park Rangers"
+    "id": "liga4-91"
   },
   {
     "league": "Liga 4",
@@ -3829,8 +3824,7 @@
     "awayTeam": "Swifts Rams",
     "match_id": "272353948",
     "raw_fixture": "Beath High School 1:30 PM Tiki Taka Neranja V Swifts Rams",
-    "id": "liga4-93",
-    "updated": "now Tiki Taka Neranja v Swifts Rams"
+    "id": "liga4-93"
   },
   {
     "league": "Liga 4",
@@ -3843,8 +3837,7 @@
     "awayTeam": "Swifts Sambas (A)",
     "match_id": "272353935",
     "raw_fixture": "Beath High School Refurb 1:30 PM Swifts Sambas (B) V Swifts Sambas (A)",
-    "id": "liga4-94",
-    "updated": "11:15 AM -> 12:45 PM"
+    "id": "liga4-94"
   },
   {
     "league": "Liga 4",
