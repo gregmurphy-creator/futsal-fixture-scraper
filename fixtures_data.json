@@ -6985,12 +6985,11 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School",
     "time": "10:30 AM",
-    "homeTeam": "Templehall United Yellows 2018",
-    "awayTeam": "Tiki Taka Blanco",
-    "match_id": "273142309",
-    "raw_fixture": "Beath High School 10:30 AM Templehall United Yellows 2018 V Tiki Taka Blanco",
-    "id": "liga5-85",
-    "updated": "1:30 PM -> 10:30 AM"
+    "homeTeam": "Dunipace Ballerz White",
+    "awayTeam": "Cairneyhill Ath Maroons",
+    "match_id": "273142308",
+    "raw_fixture": "Beath High School 10:30 AM Dunipace Ballerz White V Cairneyhill Ath Maroons",
+    "id": "liga5-85"
   },
   {
     "league": "Liga 5",
@@ -6999,11 +6998,12 @@
     "iso_date": "2026-12-19",
     "venue": "Caledonia High School, Rosyth",
     "time": "10:30 AM",
-    "homeTeam": "Dunipace Ballerz White",
-    "awayTeam": "Cairneyhill Ath Maroons",
-    "match_id": "273142308",
-    "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Dunipace Ballerz White V Cairneyhill Ath Maroons",
-    "id": "liga5-86"
+    "homeTeam": "Templehall United Yellows 2018",
+    "awayTeam": "Tiki Taka Blanco",
+    "match_id": "273142309",
+    "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Templehall United Yellows 2018 V Tiki Taka Blanco",
+    "id": "liga5-86",
+    "updated": "Beath High School -> Caledonia High School, Rosyth"
   },
   {
     "league": "Liga 5",
