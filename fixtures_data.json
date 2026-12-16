@@ -9739,11 +9739,12 @@
     "iso_date": "2026-12-19",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "11:15 AM",
-    "homeTeam": "Crossgates Yellow",
+    "homeTeam": "Tiki Taka Blanco",
     "awayTeam": "ABC 2018",
     "match_id": "273141836",
-    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Crossgates Yellow V ABC 2018",
-    "id": "liga6-89"
+    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Tiki Taka Blanco V ABC 2018",
+    "id": "liga6-89",
+    "updated": "now Tiki Taka Blanco v ABC 2018"
   },
   {
     "league": "Liga 6",
@@ -9766,9 +9767,9 @@
     "venue": "Auchmuty High School, Glenrothes",
     "time": "12:00 PM",
     "homeTeam": "Kelty Hearts",
-    "awayTeam": "Tiki Taka Blanco",
+    "awayTeam": "Crossgates Yellow",
     "match_id": "273141839",
-    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Kelty Hearts V Tiki Taka Blanco",
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Kelty Hearts V Crossgates Yellow",
     "id": "liga6-91",
     "updated": "now Kelty Hearts v Tiki Taka Blanco"
   },
