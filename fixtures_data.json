@@ -7038,10 +7038,10 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School",
     "time": "12:00 PM",
-    "homeTeam": "DACC Girls Blacks",
-    "awayTeam": "KSQ Galaxy",
-    "match_id": "273142315",
-    "raw_fixture": "Beath High School 12:00 PM DACC Girls Blacks V KSQ Galaxy",
+    "homeTeam": "Dunipace Ballerz Black",
+    "awayTeam": "Inverkeithing United",
+    "match_id": "273142317",
+    "raw_fixture": "Beath High School 12:00 PM Dunipace Ballerz Black V Inverkeithing United",
     "id": "liga5-89"
   },
   {
@@ -7051,10 +7051,10 @@
     "iso_date": "2026-12-19",
     "venue": "Caledonia High School, Rosyth",
     "time": "12:00 PM",
-    "homeTeam": "Dunipace Ballerz Black",
-    "awayTeam": "Inverkeithing United",
-    "match_id": "273142317",
-    "raw_fixture": "Caledonia High School, Rosyth 12:00 PM Dunipace Ballerz Black V Inverkeithing United",
+    "homeTeam": "DACC Girls Blacks",
+    "awayTeam": "KSQ Galaxy",
+    "match_id": "273142315",
+    "raw_fixture": "Caledonia High School, Rosyth 12:00 PM DACC Girls Blacks V KSQ Galaxy",
     "id": "liga5-90"
   },
   {
