@@ -5899,10 +5899,10 @@
     "iso_date": "2026-11-07",
     "venue": "Beath High School",
     "time": "10:30 AM",
-    "homeTeam": "Spare A",
+    "homeTeam": "Blue Brazil 2019s",
     "awayTeam": "DACC Boys 17",
     "match_id": "273142233",
-    "raw_fixture": "Beath High School 10:30 AM Spare A V DACC Boys 17",
+    "raw_fixture": "Beath High School 10:30 AM Blue Brazil 2019s V DACC Boys 17",
     "id": "liga5-3"
   },
   {
@@ -6225,9 +6225,9 @@
     "venue": "Beath High School",
     "time": "3:00 PM",
     "homeTeam": "WLFA",
-    "awayTeam": "Spare A",
+    "awayTeam": "Blue Brazil 2019s",
     "match_id": "273142247",
-    "raw_fixture": "Beath High School 3:00 PM WLFA V Spare A",
+    "raw_fixture": "Beath High School 3:00 PM WLFA V Blue Brazil 2019s",
     "id": "liga5-28"
   },
   {
@@ -6237,10 +6237,10 @@
     "iso_date": "2026-11-21",
     "venue": "Caledonia High School, Rosyth",
     "time": "9:00 AM",
-    "homeTeam": "Spare A",
+    "homeTeam": "Blue Brazil 2019s",
     "awayTeam": "Crossgates Primrose 2016s Blues",
     "match_id": "273142252",
-    "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Spare A V Crossgates Primrose 2016s Blues",
+    "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Blue Brazil 2019s V Crossgates Primrose 2016s Blues",
     "id": "liga5-29"
   },
   {
@@ -6511,9 +6511,9 @@
     "venue": "Beath High School Refurb",
     "time": "12:45 PM",
     "homeTeam": "Liga 6 Team",
-    "awayTeam": "Spare A",
+    "awayTeam": "Blue Brazil 2019s",
     "match_id": "273142263",
-    "raw_fixture": "Beath High School Refurb 12:45 PM Liga 6 Team V Spare A",
+    "raw_fixture": "Beath High School Refurb 12:45 PM Liga 6 Team V Blue Brazil 2019s",
     "id": "liga5-50"
   },
   {
@@ -6745,9 +6745,9 @@
     "venue": "Beath High School",
     "time": "3:45 PM",
     "homeTeam": "DACC Girls Blacks",
-    "awayTeam": "Spare A",
+    "awayTeam": "Blue Brazil 2019s",
     "match_id": "273142283",
-    "raw_fixture": "Beath High School 3:45 PM DACC Girls Blacks V Spare A",
+    "raw_fixture": "Beath High School 3:45 PM DACC Girls Blacks V Blue Brazil 2019s",
     "id": "liga5-68"
   },
   {
@@ -6926,10 +6926,10 @@
     "iso_date": "2026-12-12",
     "venue": "Beath High School",
     "time": "3:45 PM",
-    "homeTeam": "Spare A",
+    "homeTeam": "Blue Brazil 2019s",
     "awayTeam": "Spare C",
     "match_id": "273142302",
-    "raw_fixture": "Beath High School 3:45 PM Spare A V Spare C",
+    "raw_fixture": "Beath High School 3:45 PM Blue Brazil 2019s V Spare C",
     "id": "liga5-82"
   },
   {
@@ -6952,10 +6952,10 @@
     "iso_date": "2026-12-19",
     "venue": "Caledonia High School, Rosyth",
     "time": "9:45 AM",
-    "homeTeam": "Spare A",
+    "homeTeam": "Blue Brazil 2019s",
     "awayTeam": "Spare B",
     "match_id": "273142305",
-    "raw_fixture": "Caledonia High School, Rosyth 9:45 AM Spare A V Spare B",
+    "raw_fixture": "Caledonia High School, Rosyth 9:45 AM Blue Brazil 2019s V Spare B",
     "id": "liga5-84"
   },
   {
@@ -7253,11 +7253,11 @@
     "venue": "Beath High School",
     "time": "2:15 PM",
     "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "Spare A",
+    "awayTeam": "Blue Brazil 2019s",
     "match_id": "273142326",
-    "raw_fixture": "Beath High School 2:15 PM Tiki Taka Blanco V Spare A",
+    "raw_fixture": "Beath High School 2:15 PM Tiki Taka Blanco V Blue Brazil 2019s",
     "id": "liga5-107",
-    "updated": "3:00 PM -> 2:15 PM, now Tiki Taka Blanco v Spare A"
+    "updated": "now Tiki Taka Blanco v Blue Brazil 2019s"
   },
   {
     "league": "Liga 5",
@@ -7274,19 +7274,6 @@
   },
   {
     "league": "Liga 5",
-    "round": 8,
-    "date": "Sat 9th Jan 2027",
-    "iso_date": "2027-01-09",
-    "venue": "Beath High School",
-    "time": "3:45 PM",
-    "homeTeam": "Spare B",
-    "awayTeam": "Spare C",
-    "match_id": "273142331",
-    "raw_fixture": "Beath High School 3:45 PM Spare B V Spare C",
-    "id": "liga5-109"
-  },
-  {
-    "league": "Liga 5",
     "round": 9,
     "date": "Sat 16th Jan 2027",
     "iso_date": "2027-01-16",
@@ -7296,7 +7283,7 @@
     "awayTeam": "Futsal Escocia White",
     "match_id": "273142338",
     "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Templehall United Yellows 2018 V Futsal Escocia White",
-    "id": "liga5-110"
+    "id": "liga5-109"
   },
   {
     "league": "Liga 5",
@@ -7309,7 +7296,7 @@
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273142339",
     "raw_fixture": "Caledonia High School, Rosyth 9:45 AM DACC Blacks V Tiki Taka Blanco",
-    "id": "liga5-111"
+    "id": "liga5-110"
   },
   {
     "league": "Liga 5",
@@ -7322,7 +7309,7 @@
     "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "273142335",
     "raw_fixture": "Beath High School 10:30 AM Dunipace Ballerz White V Futsal Escocia Turquoise",
-    "id": "liga5-112"
+    "id": "liga5-111"
   },
   {
     "league": "Liga 5",
@@ -7335,7 +7322,7 @@
     "awayTeam": "Swifts Raiders 2018",
     "match_id": "273142333",
     "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Tiki Taka Negra V Swifts Raiders 2018",
-    "id": "liga5-113",
+    "id": "liga5-112",
     "updated": "now Tiki Taka Negra v Swifts Raiders 2018"
   },
   {
@@ -7349,7 +7336,7 @@
     "awayTeam": "KSQ Galaxy",
     "match_id": "273142336",
     "raw_fixture": "Beath High School 11:15 AM Cairneyhill Ath Maroons V KSQ Galaxy",
-    "id": "liga5-114"
+    "id": "liga5-113"
   },
   {
     "league": "Liga 5",
@@ -7362,7 +7349,7 @@
     "awayTeam": "DACC Boys 17",
     "match_id": "273142334",
     "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Tiki Taka Neranja V DACC Boys 17",
-    "id": "liga5-115"
+    "id": "liga5-114"
   },
   {
     "league": "Liga 5",
@@ -7375,7 +7362,7 @@
     "awayTeam": "Bowhill United Blacks",
     "match_id": "273142343",
     "raw_fixture": "Beath High School 12:00 PM Bowhill United Yellows V Bowhill United Blacks",
-    "id": "liga5-116"
+    "id": "liga5-115"
   },
   {
     "league": "Liga 5",
@@ -7388,7 +7375,7 @@
     "awayTeam": "WLFA",
     "match_id": "273142337",
     "raw_fixture": "Caledonia High School, Rosyth 12:00 PM Bayside Bullets 2017s V WLFA",
-    "id": "liga5-117"
+    "id": "liga5-116"
   },
   {
     "league": "Liga 5",
@@ -7401,7 +7388,7 @@
     "awayTeam": "Swifts Hurricanes 2019s",
     "match_id": "273142344",
     "raw_fixture": "Beath High School 12:45 PM DACC Girls 2017 Whites V Swifts Hurricanes 2019s",
-    "id": "liga5-118"
+    "id": "liga5-117"
   },
   {
     "league": "Liga 5",
@@ -7414,7 +7401,7 @@
     "awayTeam": "Greig Park Greens",
     "match_id": "273142342",
     "raw_fixture": "Caledonia High School, Rosyth 12:45 PM Crossgates Primrose 2016s Blues V Greig Park Greens",
-    "id": "liga5-119"
+    "id": "liga5-118"
   },
   {
     "league": "Liga 5",
@@ -7427,7 +7414,7 @@
     "awayTeam": "Inverkeithing United",
     "match_id": "273142340",
     "raw_fixture": "Beath High School 1:30 PM KSQ 2018 Galaxy V Inverkeithing United",
-    "id": "liga5-120"
+    "id": "liga5-119"
   },
   {
     "league": "Liga 5",
@@ -7437,10 +7424,10 @@
     "venue": "Beath High School",
     "time": "2:15 PM",
     "homeTeam": "Dunipace Ballerz Black",
-    "awayTeam": "Spare A",
+    "awayTeam": "Blue Brazil 2019s",
     "match_id": "273142345",
-    "raw_fixture": "Beath High School 2:15 PM Dunipace Ballerz Black V Spare A",
-    "id": "liga5-121"
+    "raw_fixture": "Beath High School 2:15 PM Dunipace Ballerz Black V Blue Brazil 2019s",
+    "id": "liga5-120"
   },
   {
     "league": "Liga 5",
@@ -7453,20 +7440,7 @@
     "awayTeam": "Duloch City 2018s",
     "match_id": "273142341",
     "raw_fixture": "Beath High School 3:00 PM DACC Girls Blacks V Duloch City 2018s",
-    "id": "liga5-122"
-  },
-  {
-    "league": "Liga 5",
-    "round": 9,
-    "date": "Sat 16th Jan 2027",
-    "iso_date": "2027-01-16",
-    "venue": "Beath High School",
-    "time": "3:45 PM",
-    "homeTeam": "Spare C",
-    "awayTeam": "Spare B",
-    "match_id": "273142346",
-    "raw_fixture": "Beath High School 3:45 PM Spare C V Spare B",
-    "id": "liga5-123"
+    "id": "liga5-121"
   },
   {
     "league": "Liga 5",
@@ -7479,7 +7453,7 @@
     "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "273142347",
     "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Greig Park Greens V Futsal Escocia Turquoise",
-    "id": "liga5-124"
+    "id": "liga5-122"
   },
   {
     "league": "Liga 5",
@@ -7492,7 +7466,7 @@
     "awayTeam": "DACC Blacks",
     "match_id": "273142354",
     "raw_fixture": "Caledonia High School, Rosyth 9:45 AM Swifts Raiders 2018 V DACC Blacks",
-    "id": "liga5-125"
+    "id": "liga5-123"
   },
   {
     "league": "Liga 5",
@@ -7505,7 +7479,7 @@
     "awayTeam": "KSQ Galaxy",
     "match_id": "273142355",
     "raw_fixture": "Beath High School 10:30 AM WLFA V KSQ Galaxy",
-    "id": "liga5-126"
+    "id": "liga5-124"
   },
   {
     "league": "Liga 5",
@@ -7515,10 +7489,10 @@
     "venue": "Caledonia High School, Rosyth",
     "time": "10:30 AM",
     "homeTeam": "Futsal Escocia White",
-    "awayTeam": "Spare A",
+    "awayTeam": "Blue Brazil 2019s",
     "match_id": "273142356",
-    "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Futsal Escocia White V Spare A",
-    "id": "liga5-127"
+    "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Futsal Escocia White V Blue Brazil 2019s",
+    "id": "liga5-125"
   },
   {
     "league": "Liga 5",
@@ -7531,7 +7505,7 @@
     "awayTeam": "Bayside Bullets 2017s",
     "match_id": "273142349",
     "raw_fixture": "Beath High School 11:15 AM DACC Boys 17 V Bayside Bullets 2017s",
-    "id": "liga5-128"
+    "id": "liga5-126"
   },
   {
     "league": "Liga 5",
@@ -7544,7 +7518,7 @@
     "awayTeam": "Crossgates Primrose 2016s Blues",
     "match_id": "273142358",
     "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Swifts Hurricanes 2019s V Crossgates Primrose 2016s Blues",
-    "id": "liga5-129"
+    "id": "liga5-127"
   },
   {
     "league": "Liga 5",
@@ -7557,7 +7531,7 @@
     "awayTeam": "Bowhill United Yellows",
     "match_id": "273142360",
     "raw_fixture": "Beath High School 12:00 PM Cairneyhill Ath Maroons V Bowhill United Yellows",
-    "id": "liga5-130"
+    "id": "liga5-128"
   },
   {
     "league": "Liga 5",
@@ -7570,7 +7544,7 @@
     "awayTeam": "Duloch City 2018s",
     "match_id": "273142357",
     "raw_fixture": "Caledonia High School, Rosyth 12:00 PM Dunipace Ballerz White V Duloch City 2018s",
-    "id": "liga5-131"
+    "id": "liga5-129"
   },
   {
     "league": "Liga 5",
@@ -7583,7 +7557,7 @@
     "awayTeam": "Templehall United Yellows 2018",
     "match_id": "273142350",
     "raw_fixture": "Beath High School 12:45 PM Tiki Taka Neranja V Templehall United Yellows 2018",
-    "id": "liga5-132",
+    "id": "liga5-130",
     "updated": "now Tiki Taka Neranja v Templehall United Yellows 2018"
   },
   {
@@ -7597,7 +7571,7 @@
     "awayTeam": "DACC Girls 2017 Whites",
     "match_id": "273142359",
     "raw_fixture": "Caledonia High School, Rosyth 12:45 PM Bowhill United Blacks V DACC Girls 2017 Whites",
-    "id": "liga5-133"
+    "id": "liga5-131"
   },
   {
     "league": "Liga 5",
@@ -7610,7 +7584,7 @@
     "awayTeam": "DACC Girls Blacks",
     "match_id": "273142351",
     "raw_fixture": "Beath High School 1:30 PM Dunipace Ballerz Black V DACC Girls Blacks",
-    "id": "liga5-134"
+    "id": "liga5-132"
   },
   {
     "league": "Liga 5",
@@ -7623,7 +7597,7 @@
     "awayTeam": "KSQ 2018 Galaxy",
     "match_id": "273142348",
     "raw_fixture": "Beath High School 2:15 PM Tiki Taka Blanco V KSQ 2018 Galaxy",
-    "id": "liga5-135",
+    "id": "liga5-133",
     "updated": "now Tiki Taka Blanco v KSQ 2018 Galaxy"
   },
   {
@@ -7637,21 +7611,8 @@
     "awayTeam": "Inverkeithing United",
     "match_id": "273142352",
     "raw_fixture": "Beath High School 3:00 PM Tiki Taka Negra V Inverkeithing United",
-    "id": "liga5-136",
+    "id": "liga5-134",
     "updated": "now Tiki Taka Negra v Inverkeithing United"
-  },
-  {
-    "league": "Liga 5",
-    "round": 10,
-    "date": "Sat 23rd Jan 2027",
-    "iso_date": "2027-01-23",
-    "venue": "Beath High School",
-    "time": "3:45 PM",
-    "homeTeam": "Spare B",
-    "awayTeam": "Spare C",
-    "match_id": "273142353",
-    "raw_fixture": "Beath High School 3:45 PM Spare B V Spare C",
-    "id": "liga5-137"
   },
   {
     "league": "Liga 5",
@@ -7664,7 +7625,7 @@
     "awayTeam": "Swifts Hurricanes 2019s",
     "match_id": "273142374",
     "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Futsal Escocia Turquoise V Swifts Hurricanes 2019s",
-    "id": "liga5-138"
+    "id": "liga5-135"
   },
   {
     "league": "Liga 5",
@@ -7677,7 +7638,7 @@
     "awayTeam": "Futsal Escocia White",
     "match_id": "273142366",
     "raw_fixture": "Caledonia High School, Rosyth 9:45 AM Cairneyhill Ath Maroons V Futsal Escocia White",
-    "id": "liga5-139"
+    "id": "liga5-136"
   },
   {
     "league": "Liga 5",
@@ -7690,7 +7651,7 @@
     "awayTeam": "Greig Park Greens",
     "match_id": "273142362",
     "raw_fixture": "Beath High School 10:30 AM Bayside Bullets 2017s V Greig Park Greens",
-    "id": "liga5-140"
+    "id": "liga5-137"
   },
   {
     "league": "Liga 5",
@@ -7703,7 +7664,7 @@
     "awayTeam": "KSQ 2018 Galaxy",
     "match_id": "273142371",
     "raw_fixture": "Caledonia High School, Rosyth 10:30 AM DACC Blacks V KSQ 2018 Galaxy",
-    "id": "liga5-141"
+    "id": "liga5-138"
   },
   {
     "league": "Liga 5",
@@ -7712,11 +7673,11 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School",
     "time": "11:15 AM",
-    "homeTeam": "Spare A",
+    "homeTeam": "Blue Brazil 2019s",
     "awayTeam": "DACC Girls 2017 Whites",
     "match_id": "273142363",
-    "raw_fixture": "Beath High School 11:15 AM Spare A V DACC Girls 2017 Whites",
-    "id": "liga5-142"
+    "raw_fixture": "Beath High School 11:15 AM Blue Brazil 2019s V DACC Girls 2017 Whites",
+    "id": "liga5-139"
   },
   {
     "league": "Liga 5",
@@ -7729,7 +7690,7 @@
     "awayTeam": "Duloch City 2018s",
     "match_id": "273142370",
     "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Tiki Taka Neranja V Duloch City 2018s",
-    "id": "liga5-143",
+    "id": "liga5-140",
     "updated": "now Tiki Taka Neranja v Duloch City 2018s"
   },
   {
@@ -7743,7 +7704,7 @@
     "awayTeam": "DACC Boys 17",
     "match_id": "273142361",
     "raw_fixture": "Beath High School 12:00 PM KSQ Galaxy V DACC Boys 17",
-    "id": "liga5-144"
+    "id": "liga5-141"
   },
   {
     "league": "Liga 5",
@@ -7756,7 +7717,7 @@
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273142369",
     "raw_fixture": "Caledonia High School, Rosyth 12:00 PM Inverkeithing United V Tiki Taka Blanco",
-    "id": "liga5-145",
+    "id": "liga5-142",
     "updated": "now Inverkeithing United v Tiki Taka Blanco"
   },
   {
@@ -7770,7 +7731,7 @@
     "awayTeam": "Crossgates Primrose 2016s Blues",
     "match_id": "273142373",
     "raw_fixture": "Beath High School 12:45 PM Templehall United Yellows 2018 V Crossgates Primrose 2016s Blues",
-    "id": "liga5-146"
+    "id": "liga5-143"
   },
   {
     "league": "Liga 5",
@@ -7783,7 +7744,7 @@
     "awayTeam": "Swifts Raiders 2018",
     "match_id": "273142364",
     "raw_fixture": "Caledonia High School, Rosyth 12:45 PM Dunipace Ballerz Black V Swifts Raiders 2018",
-    "id": "liga5-147"
+    "id": "liga5-144"
   },
   {
     "league": "Liga 5",
@@ -7796,7 +7757,7 @@
     "awayTeam": "Tiki Taka Negra",
     "match_id": "273142367",
     "raw_fixture": "Beath High School 1:30 PM Dunipace Ballerz White V Tiki Taka Negra",
-    "id": "liga5-148"
+    "id": "liga5-145"
   },
   {
     "league": "Liga 5",
@@ -7809,7 +7770,7 @@
     "awayTeam": "WLFA",
     "match_id": "273142365",
     "raw_fixture": "Beath High School 2:15 PM Bowhill United Blacks V WLFA",
-    "id": "liga5-149"
+    "id": "liga5-146"
   },
   {
     "league": "Liga 5",
@@ -7822,20 +7783,7 @@
     "awayTeam": "Bowhill United Yellows",
     "match_id": "273142372",
     "raw_fixture": "Beath High School 3:00 PM DACC Girls Blacks V Bowhill United Yellows",
-    "id": "liga5-150"
-  },
-  {
-    "league": "Liga 5",
-    "round": 11,
-    "date": "Sat 30th Jan 2027",
-    "iso_date": "2027-01-30",
-    "venue": "Beath High School",
-    "time": "3:45 PM",
-    "homeTeam": "Spare C",
-    "awayTeam": "Spare B",
-    "match_id": "273142368",
-    "raw_fixture": "Beath High School 3:45 PM Spare C V Spare B",
-    "id": "liga5-151"
+    "id": "liga5-147"
   },
   {
     "league": "Liga 5",
@@ -7848,7 +7796,7 @@
     "awayTeam": "Bowhill United Yellows",
     "match_id": "273142379",
     "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Tiki Taka Negra V Bowhill United Yellows",
-    "id": "liga5-152"
+    "id": "liga5-148"
   },
   {
     "league": "Liga 5",
@@ -7861,7 +7809,7 @@
     "awayTeam": "DACC Blacks",
     "match_id": "273142382",
     "raw_fixture": "Caledonia High School, Rosyth 9:45 AM DACC Boys 17 V DACC Blacks",
-    "id": "liga5-153"
+    "id": "liga5-149"
   },
   {
     "league": "Liga 5",
@@ -7874,7 +7822,7 @@
     "awayTeam": "Greig Park Greens",
     "match_id": "273142387",
     "raw_fixture": "Beath High School 10:30 AM DACC Girls 2017 Whites V Greig Park Greens",
-    "id": "liga5-154"
+    "id": "liga5-150"
   },
   {
     "league": "Liga 5",
@@ -7887,7 +7835,7 @@
     "awayTeam": "Dunipace Ballerz Black",
     "match_id": "273142386",
     "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Futsal Escocia White V Dunipace Ballerz Black",
-    "id": "liga5-155"
+    "id": "liga5-151"
   },
   {
     "league": "Liga 5",
@@ -7900,7 +7848,7 @@
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273142375",
     "raw_fixture": "Beath High School 11:15 AM KSQ Galaxy V Tiki Taka Blanco",
-    "id": "liga5-156",
+    "id": "liga5-152",
     "updated": "now KSQ Galaxy v Tiki Taka Blanco"
   },
   {
@@ -7914,7 +7862,7 @@
     "awayTeam": "Swifts Hurricanes 2019s",
     "match_id": "273142377",
     "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Templehall United Yellows 2018 V Swifts Hurricanes 2019s",
-    "id": "liga5-157"
+    "id": "liga5-153"
   },
   {
     "league": "Liga 5",
@@ -7927,7 +7875,7 @@
     "awayTeam": "Inverkeithing United",
     "match_id": "273142385",
     "raw_fixture": "Beath High School 12:00 PM Crossgates Primrose 2016s Blues V Inverkeithing United",
-    "id": "liga5-158"
+    "id": "liga5-154"
   },
   {
     "league": "Liga 5",
@@ -7940,7 +7888,7 @@
     "awayTeam": "Cairneyhill Ath Maroons",
     "match_id": "273142384",
     "raw_fixture": "Caledonia High School, Rosyth 12:00 PM Futsal Escocia Turquoise V Cairneyhill Ath Maroons",
-    "id": "liga5-159"
+    "id": "liga5-155"
   },
   {
     "league": "Liga 5",
@@ -7953,7 +7901,7 @@
     "awayTeam": "Swifts Raiders 2018",
     "match_id": "273142383",
     "raw_fixture": "Beath High School 12:45 PM DACC Girls Blacks V Swifts Raiders 2018",
-    "id": "liga5-160"
+    "id": "liga5-156"
   },
   {
     "league": "Liga 5",
@@ -7966,7 +7914,7 @@
     "awayTeam": "Bayside Bullets 2017s",
     "match_id": "273142380",
     "raw_fixture": "Caledonia High School, Rosyth 12:45 PM Dunipace Ballerz White V Bayside Bullets 2017s",
-    "id": "liga5-161"
+    "id": "liga5-157"
   },
   {
     "league": "Liga 5",
@@ -7979,7 +7927,7 @@
     "awayTeam": "KSQ 2018 Galaxy",
     "match_id": "273142376",
     "raw_fixture": "Beath High School 1:30 PM WLFA V KSQ 2018 Galaxy",
-    "id": "liga5-162"
+    "id": "liga5-158"
   },
   {
     "league": "Liga 5",
@@ -7992,7 +7940,7 @@
     "awayTeam": "Tiki Taka Neranja",
     "match_id": "273142388",
     "raw_fixture": "Beath High School 2:15 PM Bowhill United Blacks V Tiki Taka Neranja",
-    "id": "liga5-163"
+    "id": "liga5-159"
   },
   {
     "league": "Liga 5",
@@ -8002,23 +7950,10 @@
     "venue": "Beath High School",
     "time": "3:00 PM",
     "homeTeam": "TBC",
-    "awayTeam": "Spare A",
+    "awayTeam": "Blue Brazil 2019s",
     "match_id": "273142378",
-    "raw_fixture": "Beath High School 3:00 PM TBC V Spare A",
-    "id": "liga5-164"
-  },
-  {
-    "league": "Liga 5",
-    "round": 12,
-    "date": "Sat 6th Feb 2027",
-    "iso_date": "2027-02-06",
-    "venue": "Beath High School",
-    "time": "3:45 PM",
-    "homeTeam": "Spare B",
-    "awayTeam": "Spare C",
-    "match_id": "273142381",
-    "raw_fixture": "Beath High School 3:45 PM Spare B V Spare C",
-    "id": "liga5-165"
+    "raw_fixture": "Beath High School 3:00 PM TBC V Blue Brazil 2019s",
+    "id": "liga5-160"
   },
   {
     "league": "Liga 5",
@@ -8031,7 +7966,7 @@
     "awayTeam": "Futsal Escocia White",
     "match_id": "273142401",
     "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Bayside Bullets 2017s V Futsal Escocia White",
-    "id": "liga5-166"
+    "id": "liga5-161"
   },
   {
     "league": "Liga 5",
@@ -8044,7 +7979,7 @@
     "awayTeam": "Greig Park Greens",
     "match_id": "273142400",
     "raw_fixture": "Caledonia High School, Rosyth 9:45 AM Templehall United Yellows 2018 V Greig Park Greens",
-    "id": "liga5-167"
+    "id": "liga5-162"
   },
   {
     "league": "Liga 5",
@@ -8057,7 +7992,7 @@
     "awayTeam": "DACC Girls 2017 Whites",
     "match_id": "273142391",
     "raw_fixture": "Beath High School 10:30 AM Dunipace Ballerz Black V DACC Girls 2017 Whites",
-    "id": "liga5-168"
+    "id": "liga5-163"
   },
   {
     "league": "Liga 5",
@@ -8070,7 +8005,7 @@
     "awayTeam": "Swifts Hurricanes 2019s",
     "match_id": "273142389",
     "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Tiki Taka Neranja V Swifts Hurricanes 2019s",
-    "id": "liga5-169",
+    "id": "liga5-164",
     "updated": "now Tiki Taka Neranja v Swifts Hurricanes 2019s"
   },
   {
@@ -8084,7 +8019,7 @@
     "awayTeam": "WLFA",
     "match_id": "273142402",
     "raw_fixture": "Beath High School 11:15 AM DACC Girls Blacks V WLFA",
-    "id": "liga5-170"
+    "id": "liga5-165"
   },
   {
     "league": "Liga 5",
@@ -8097,7 +8032,7 @@
     "awayTeam": "Swifts Raiders 2018",
     "match_id": "273142399",
     "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Dunipace Ballerz White V Swifts Raiders 2018",
-    "id": "liga5-171"
+    "id": "liga5-166"
   },
   {
     "league": "Liga 5",
@@ -8110,7 +8045,7 @@
     "awayTeam": "Inverkeithing United",
     "match_id": "273142394",
     "raw_fixture": "Beath High School 12:00 PM KSQ Galaxy V Inverkeithing United",
-    "id": "liga5-172"
+    "id": "liga5-167"
   },
   {
     "league": "Liga 5",
@@ -8123,7 +8058,7 @@
     "awayTeam": "Crossgates Primrose 2016s Blues",
     "match_id": "273142390",
     "raw_fixture": "Caledonia High School, Rosyth 12:00 PM DACC Blacks V Crossgates Primrose 2016s Blues",
-    "id": "liga5-173"
+    "id": "liga5-168"
   },
   {
     "league": "Liga 5",
@@ -8136,7 +8071,7 @@
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273142396",
     "raw_fixture": "Beath High School 12:45 PM Bowhill United Yellows V Tiki Taka Blanco",
-    "id": "liga5-174"
+    "id": "liga5-169"
   },
   {
     "league": "Liga 5",
@@ -8149,7 +8084,7 @@
     "awayTeam": "Bowhill United Blacks",
     "match_id": "273142395",
     "raw_fixture": "Caledonia High School, Rosyth 12:45 PM Cairneyhill Ath Maroons V Bowhill United Blacks",
-    "id": "liga5-175"
+    "id": "liga5-170"
   },
   {
     "league": "Liga 5",
@@ -8162,7 +8097,7 @@
     "awayTeam": "Tiki Taka Negra",
     "match_id": "273142393",
     "raw_fixture": "Beath High School 1:30 PM KSQ 2018 Galaxy V Tiki Taka Negra",
-    "id": "liga5-176"
+    "id": "liga5-171"
   },
   {
     "league": "Liga 5",
@@ -8175,7 +8110,7 @@
     "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "273142392",
     "raw_fixture": "Beath High School 2:15 PM DACC Boys 17 V Futsal Escocia Turquoise",
-    "id": "liga5-177"
+    "id": "liga5-172"
   },
   {
     "league": "Liga 5",
@@ -8184,24 +8119,11 @@
     "iso_date": "2027-02-13",
     "venue": "Beath High School",
     "time": "3:00 PM",
-    "homeTeam": "Spare C",
-    "awayTeam": "Spare B",
-    "match_id": "273142397",
-    "raw_fixture": "Beath High School 3:00 PM Spare C V Spare B",
-    "id": "liga5-178"
-  },
-  {
-    "league": "Liga 5",
-    "round": 13,
-    "date": "Sat 13th Feb 2027",
-    "iso_date": "2027-02-13",
-    "venue": "Beath High School",
-    "time": "3:45 PM",
-    "homeTeam": "Spare A",
+    "homeTeam": "Blue Brazil 2019s",
     "awayTeam": "TBC",
     "match_id": "273142398",
-    "raw_fixture": "Beath High School 3:45 PM Spare A V TBC",
-    "id": "liga5-179"
+    "raw_fixture": "Beath High School 3:00 PM Blue Brazil 2019s V TBC",
+    "id": "liga5-173"
   },
   {
     "league": "Liga 5",
@@ -8214,7 +8136,7 @@
     "awayTeam": "Tiki Taka Neranja",
     "match_id": "273142416",
     "raw_fixture": "Caledonia High School, Rosyth 9:00 AM WLFA V Tiki Taka Neranja",
-    "id": "liga5-180"
+    "id": "liga5-174"
   },
   {
     "league": "Liga 5",
@@ -8227,7 +8149,7 @@
     "awayTeam": "DACC Girls Blacks",
     "match_id": "273142408",
     "raw_fixture": "Caledonia High School, Rosyth 9:45 AM Tiki Taka Negra V DACC Girls Blacks",
-    "id": "liga5-181"
+    "id": "liga5-175"
   },
   {
     "league": "Liga 5",
@@ -8240,7 +8162,7 @@
     "awayTeam": "Dunipace Ballerz Black",
     "match_id": "273142409",
     "raw_fixture": "Beath High School 10:30 AM Crossgates Primrose 2016s Blues V Dunipace Ballerz Black",
-    "id": "liga5-182"
+    "id": "liga5-176"
   },
   {
     "league": "Liga 5",
@@ -8253,7 +8175,7 @@
     "awayTeam": "Dunipace Ballerz White",
     "match_id": "273142404",
     "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Futsal Escocia White V Dunipace Ballerz White",
-    "id": "liga5-183"
+    "id": "liga5-177"
   },
   {
     "league": "Liga 5",
@@ -8266,7 +8188,7 @@
     "awayTeam": "Templehall United Yellows 2018",
     "match_id": "273142406",
     "raw_fixture": "Beath High School 11:15 AM Cairneyhill Ath Maroons V Templehall United Yellows 2018",
-    "id": "liga5-184"
+    "id": "liga5-178"
   },
   {
     "league": "Liga 5",
@@ -8279,7 +8201,7 @@
     "awayTeam": "KSQ 2018 Galaxy",
     "match_id": "273142411",
     "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Swifts Hurricanes 2019s V KSQ 2018 Galaxy",
-    "id": "liga5-185"
+    "id": "liga5-179"
   },
   {
     "league": "Liga 5",
@@ -8292,7 +8214,7 @@
     "awayTeam": "Duloch City 2018s",
     "match_id": "273142407",
     "raw_fixture": "Beath High School 12:00 PM Tiki Taka Blanco V Duloch City 2018s",
-    "id": "liga5-186",
+    "id": "liga5-180",
     "updated": "now Tiki Taka Blanco v Duloch City 2018s"
   },
   {
@@ -8306,7 +8228,7 @@
     "awayTeam": "KSQ Galaxy",
     "match_id": "273142403",
     "raw_fixture": "Caledonia High School, Rosyth 12:00 PM Bowhill United Blacks V KSQ Galaxy",
-    "id": "liga5-187"
+    "id": "liga5-181"
   },
   {
     "league": "Liga 5",
@@ -8316,10 +8238,10 @@
     "venue": "Beath High School",
     "time": "12:45 PM",
     "homeTeam": "Greig Park Greens",
-    "awayTeam": "Spare A",
+    "awayTeam": "Blue Brazil 2019s",
     "match_id": "273142415",
-    "raw_fixture": "Beath High School 12:45 PM Greig Park Greens V Spare A",
-    "id": "liga5-188"
+    "raw_fixture": "Beath High School 12:45 PM Greig Park Greens V Blue Brazil 2019s",
+    "id": "liga5-182"
   },
   {
     "league": "Liga 5",
@@ -8332,7 +8254,7 @@
     "awayTeam": "DACC Blacks",
     "match_id": "273142410",
     "raw_fixture": "Caledonia High School, Rosyth 12:45 PM Futsal Escocia Turquoise V DACC Blacks",
-    "id": "liga5-189"
+    "id": "liga5-183"
   },
   {
     "league": "Liga 5",
@@ -8345,7 +8267,7 @@
     "awayTeam": "Bowhill United Yellows",
     "match_id": "273142414",
     "raw_fixture": "Beath High School 1:30 PM Swifts Raiders 2018 V Bowhill United Yellows",
-    "id": "liga5-190"
+    "id": "liga5-184"
   },
   {
     "league": "Liga 5",
@@ -8358,7 +8280,7 @@
     "awayTeam": "Bayside Bullets 2017s",
     "match_id": "273142412",
     "raw_fixture": "Beath High School 2:15 PM DACC Girls 2017 Whites V Bayside Bullets 2017s",
-    "id": "liga5-191"
+    "id": "liga5-185"
   },
   {
     "league": "Liga 5",
@@ -8371,20 +8293,7 @@
     "awayTeam": "DACC Boys 17",
     "match_id": "273142413",
     "raw_fixture": "Beath High School 3:00 PM Inverkeithing United V DACC Boys 17",
-    "id": "liga5-192"
-  },
-  {
-    "league": "Liga 5",
-    "round": 14,
-    "date": "Sat 20th Feb 2027",
-    "iso_date": "2027-02-20",
-    "venue": "Beath High School",
-    "time": "3:45 PM",
-    "homeTeam": "Spare B",
-    "awayTeam": "Spare C",
-    "match_id": "273142405",
-    "raw_fixture": "Beath High School 3:45 PM Spare B V Spare C",
-    "id": "liga5-193"
+    "id": "liga5-186"
   },
   {
     "league": "Liga 5",
@@ -8397,7 +8306,7 @@
     "awayTeam": "Futsal Escocia White",
     "match_id": "273142420",
     "raw_fixture": "Caledonia High School, Rosyth 9:00 AM Bowhill United Yellows V Futsal Escocia White",
-    "id": "liga5-194"
+    "id": "liga5-187"
   },
   {
     "league": "Liga 5",
@@ -8410,7 +8319,7 @@
     "awayTeam": "Greig Park Greens",
     "match_id": "273142423",
     "raw_fixture": "Caledonia High School, Rosyth 9:45 AM DACC Blacks V Greig Park Greens",
-    "id": "liga5-195"
+    "id": "liga5-188"
   },
   {
     "league": "Liga 5",
@@ -8423,7 +8332,7 @@
     "awayTeam": "KSQ Galaxy",
     "match_id": "273142425",
     "raw_fixture": "Beath High School 10:30 AM Dunipace Ballerz White V KSQ Galaxy",
-    "id": "liga5-196"
+    "id": "liga5-189"
   },
   {
     "league": "Liga 5",
@@ -8432,11 +8341,11 @@
     "iso_date": "2027-02-27",
     "venue": "Caledonia High School, Rosyth",
     "time": "10:30 AM",
-    "homeTeam": "Spare A",
+    "homeTeam": "Blue Brazil 2019s",
     "awayTeam": "Swifts Hurricanes 2019s",
     "match_id": "273142430",
-    "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Spare A V Swifts Hurricanes 2019s",
-    "id": "liga5-197"
+    "raw_fixture": "Caledonia High School, Rosyth 10:30 AM Blue Brazil 2019s V Swifts Hurricanes 2019s",
+    "id": "liga5-190"
   },
   {
     "league": "Liga 5",
@@ -8449,7 +8358,7 @@
     "awayTeam": "DACC Boys 17",
     "match_id": "273142421",
     "raw_fixture": "Beath High School 11:15 AM Cairneyhill Ath Maroons V DACC Boys 17",
-    "id": "liga5-198"
+    "id": "liga5-191"
   },
   {
     "league": "Liga 5",
@@ -8462,7 +8371,7 @@
     "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "273142422",
     "raw_fixture": "Caledonia High School, Rosyth 11:15 AM Dunipace Ballerz Black V Futsal Escocia Turquoise",
-    "id": "liga5-199"
+    "id": "liga5-192"
   },
   {
     "league": "Liga 5",
@@ -8475,7 +8384,7 @@
     "awayTeam": "Templehall United Yellows 2018",
     "match_id": "273142419",
     "raw_fixture": "Beath High School 12:00 PM DACC Girls 2017 Whites V Templehall United Yellows 2018",
-    "id": "liga5-200"
+    "id": "liga5-193"
   },
   {
     "league": "Liga 5",
@@ -8488,7 +8397,7 @@
     "awayTeam": "Inverkeithing United",
     "match_id": "273142418",
     "raw_fixture": "Caledonia High School, Rosyth 12:00 PM Duloch City 2018s V Inverkeithing United",
-    "id": "liga5-201"
+    "id": "liga5-194"
   },
   {
     "league": "Liga 5",
@@ -8501,7 +8410,7 @@
     "awayTeam": "Tiki Taka Negra",
     "match_id": "273142429",
     "raw_fixture": "Beath High School 12:45 PM Tiki Taka Neranja V Tiki Taka Negra",
-    "id": "liga5-202"
+    "id": "liga5-195"
   },
   {
     "league": "Liga 5",
@@ -8514,7 +8423,7 @@
     "awayTeam": "Bayside Bullets 2017s",
     "match_id": "273142417",
     "raw_fixture": "Caledonia High School, Rosyth 12:45 PM DACC Girls Blacks V Bayside Bullets 2017s",
-    "id": "liga5-203"
+    "id": "liga5-196"
   },
   {
     "league": "Liga 5",
@@ -8527,7 +8436,7 @@
     "awayTeam": "WLFA",
     "match_id": "273142426",
     "raw_fixture": "Beath High School 1:30 PM Tiki Taka Blanco V WLFA",
-    "id": "liga5-204",
+    "id": "liga5-197",
     "updated": "now Tiki Taka Blanco v WLFA"
   },
   {
@@ -8541,7 +8450,7 @@
     "awayTeam": "Crossgates Primrose 2016s Blues",
     "match_id": "273142428",
     "raw_fixture": "Beath High School 2:15 PM Bowhill United Blacks V Crossgates Primrose 2016s Blues",
-    "id": "liga5-205"
+    "id": "liga5-198"
   },
   {
     "league": "Liga 5",
@@ -8554,20 +8463,7 @@
     "awayTeam": "Swifts Raiders 2018",
     "match_id": "273142427",
     "raw_fixture": "Beath High School 3:00 PM KSQ 2018 Galaxy V Swifts Raiders 2018",
-    "id": "liga5-206"
-  },
-  {
-    "league": "Liga 5",
-    "round": 15,
-    "date": "Sat 27th Feb 2027",
-    "iso_date": "2027-02-27",
-    "venue": "Beath High School",
-    "time": "3:45 PM",
-    "homeTeam": "Spare B",
-    "awayTeam": "Spare C",
-    "match_id": "273142424",
-    "raw_fixture": "Beath High School 3:45 PM Spare B V Spare C",
-    "id": "liga5-207"
+    "id": "liga5-199"
   },
   {
     "league": "Liga 6",
@@ -8668,9 +8564,9 @@
     "venue": "Beath High School Refurb",
     "time": "12:45 PM",
     "homeTeam": "Liga 5 Team",
-    "awayTeam": "Blue Brazil Blue 2019",
+    "awayTeam": "Liga 7 Team",
     "match_id": "273141742",
-    "raw_fixture": "Beath High School Refurb 12:45 PM Liga 5 Team V Blue Brazil Blue 2019",
+    "raw_fixture": "Beath High School Refurb 12:45 PM Liga 5 Team V Liga 7 Team",
     "id": "liga6-8"
   },
   {
@@ -8704,26 +8600,13 @@
     "round": 1,
     "date": "Sat 7th Nov 2026",
     "iso_date": "2026-11-07",
-    "venue": "Balwearie High School",
-    "time": "1:30 PM",
-    "homeTeam": "Blue Brazil 2018",
-    "awayTeam": "ABC 2018",
-    "match_id": "273141744",
-    "raw_fixture": "Balwearie High School 1:30 PM Blue Brazil 2018 V ABC 2018",
-    "id": "liga6-11"
-  },
-  {
-    "league": "Liga 6",
-    "round": 1,
-    "date": "Sat 7th Nov 2026",
-    "iso_date": "2026-11-07",
     "venue": "Beath High School Refurb",
     "time": "2:15 PM",
     "homeTeam": "Rosyth Blacks 2018",
     "awayTeam": "Crossgates Yellow",
     "match_id": "273141749",
     "raw_fixture": "Beath High School Refurb 2:15 PM Rosyth Blacks 2018 V Crossgates Yellow",
-    "id": "liga6-12"
+    "id": "liga6-11"
   },
   {
     "league": "Liga 6",
@@ -8736,7 +8619,7 @@
     "awayTeam": "Tiki Taka Gris",
     "match_id": "273141751",
     "raw_fixture": "Balwearie High School 2:15 PM KSQ Astros V Tiki Taka Gris",
-    "id": "liga6-13"
+    "id": "liga6-12"
   },
   {
     "league": "Liga 6",
@@ -8749,7 +8632,7 @@
     "awayTeam": "Rosyth Blacks 2017",
     "match_id": "273141754",
     "raw_fixture": "Beath High School Refurb 3:00 PM Swifts Falcons 2017s V Rosyth Blacks 2017",
-    "id": "liga6-14"
+    "id": "liga6-13"
   },
   {
     "league": "Liga 6",
@@ -8762,7 +8645,7 @@
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273141771",
     "raw_fixture": "Beath High School 9:00 AM Futsal Escocia White V Tiki Taka Blanco",
-    "id": "liga6-15"
+    "id": "liga6-14"
   },
   {
     "league": "Liga 6",
@@ -8775,7 +8658,7 @@
     "awayTeam": "Tiki Taka Neranja",
     "match_id": "273141761",
     "raw_fixture": "Balwearie High School 9:00 AM Greig Park Blues V Tiki Taka Neranja",
-    "id": "liga6-16"
+    "id": "liga6-15"
   },
   {
     "league": "Liga 6",
@@ -8788,20 +8671,7 @@
     "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "273141757",
     "raw_fixture": "Beath High School 9:45 AM Crossgates Blue V Futsal Escocia Turquoise",
-    "id": "liga6-17"
-  },
-  {
-    "league": "Liga 6",
-    "round": 2,
-    "date": "Sat 14th Nov 2026",
-    "iso_date": "2026-11-14",
-    "venue": "Beath High School Refurb",
-    "time": "11:15 AM",
-    "homeTeam": "ABC 2018",
-    "awayTeam": "KSQ Lightning",
-    "match_id": "273141766",
-    "raw_fixture": "Beath High School Refurb 11:15 AM ABC 2018 V KSQ Lightning",
-    "id": "liga6-18"
+    "id": "liga6-16"
   },
   {
     "league": "Liga 6",
@@ -8814,7 +8684,7 @@
     "awayTeam": "Kennoway Star Hearts",
     "match_id": "273141765",
     "raw_fixture": "Balwearie High School 11:15 AM Bayside Barcas 2017s V Kennoway Star Hearts",
-    "id": "liga6-19"
+    "id": "liga6-17"
   },
   {
     "league": "Liga 6",
@@ -8827,7 +8697,7 @@
     "awayTeam": "Swifts Lightnings 2019",
     "match_id": "273141769",
     "raw_fixture": "Beath High School Refurb 12:00 PM Duloch Juniors Blacks V Swifts Lightnings 2019",
-    "id": "liga6-20"
+    "id": "liga6-18"
   },
   {
     "league": "Liga 6",
@@ -8836,11 +8706,11 @@
     "iso_date": "2026-11-14",
     "venue": "Balwearie High School",
     "time": "12:00 PM",
-    "homeTeam": "Blue Brazil Blue 2019",
+    "homeTeam": "Liga 7 Team",
     "awayTeam": "Duloch Juniors Reds",
     "match_id": "273141758",
-    "raw_fixture": "Balwearie High School 12:00 PM Blue Brazil Blue 2019 V Duloch Juniors Reds",
-    "id": "liga6-21"
+    "raw_fixture": "Balwearie High School 12:00 PM Liga 7 Team V Duloch Juniors Reds",
+    "id": "liga6-19"
   },
   {
     "league": "Liga 6",
@@ -8853,7 +8723,7 @@
     "awayTeam": "Liga 5 Team",
     "match_id": "273141759",
     "raw_fixture": "Beath High School Refurb 12:45 PM Swifts Falcons 2017s V Liga 5 Team",
-    "id": "liga6-22"
+    "id": "liga6-20"
   },
   {
     "league": "Liga 6",
@@ -8866,7 +8736,7 @@
     "awayTeam": "Crossgates Yellow",
     "match_id": "273141764",
     "raw_fixture": "Balwearie High School 12:45 PM Tiki Taka Gris V Crossgates Yellow",
-    "id": "liga6-23"
+    "id": "liga6-21"
   },
   {
     "league": "Liga 6",
@@ -8879,7 +8749,7 @@
     "awayTeam": "Rosyth Blacks 2018",
     "match_id": "273141760",
     "raw_fixture": "Beath High School Refurb 1:30 PM Kelty Hearts V Rosyth Blacks 2018",
-    "id": "liga6-24"
+    "id": "liga6-22"
   },
   {
     "league": "Liga 6",
@@ -8892,7 +8762,7 @@
     "awayTeam": "KSQ Astros",
     "match_id": "273141763",
     "raw_fixture": "Balwearie High School 1:30 PM Glenrothes Strollers V KSQ Astros",
-    "id": "liga6-25"
+    "id": "liga6-23"
   },
   {
     "league": "Liga 6",
@@ -8905,7 +8775,7 @@
     "awayTeam": "Blue Brazil 2018",
     "match_id": "273141768",
     "raw_fixture": "Beath High School Refurb 2:15 PM Rosyth Blacks 2017 V Blue Brazil 2018",
-    "id": "liga6-26"
+    "id": "liga6-24"
   },
   {
     "league": "Liga 6",
@@ -8918,7 +8788,7 @@
     "awayTeam": "Templehall Utd Blacks",
     "match_id": "273141767",
     "raw_fixture": "Balwearie High School 2:15 PM Duloch Juniors V Templehall Utd Blacks",
-    "id": "liga6-27"
+    "id": "liga6-25"
   },
   {
     "league": "Liga 6",
@@ -8931,20 +8801,7 @@
     "awayTeam": "KSQ Thunder",
     "match_id": "273141770",
     "raw_fixture": "Beath High School Refurb 3:00 PM Cairneyhill Ath Blues V KSQ Thunder",
-    "id": "liga6-28"
-  },
-  {
-    "league": "Liga 6",
-    "round": 3,
-    "date": "Sat 21st Nov 2026",
-    "iso_date": "2026-11-21",
-    "venue": "Beath High School",
-    "time": "9:00 AM",
-    "homeTeam": "Futsal Escocia Turquoise",
-    "awayTeam": "ABC 2018",
-    "match_id": "273141773",
-    "raw_fixture": "Beath High School 9:00 AM Futsal Escocia Turquoise V ABC 2018",
-    "id": "liga6-29"
+    "id": "liga6-26"
   },
   {
     "league": "Liga 6",
@@ -8957,7 +8814,7 @@
     "awayTeam": "Duloch Juniors",
     "match_id": "273141783",
     "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Tiki Taka Blanco V Duloch Juniors",
-    "id": "liga6-30"
+    "id": "liga6-27"
   },
   {
     "league": "Liga 6",
@@ -8970,7 +8827,7 @@
     "awayTeam": "Tiki Taka Gris",
     "match_id": "273141786",
     "raw_fixture": "Beath High School 9:45 AM Cairneyhill Ath Blues V Tiki Taka Gris",
-    "id": "liga6-31"
+    "id": "liga6-28"
   },
   {
     "league": "Liga 6",
@@ -8983,7 +8840,7 @@
     "awayTeam": "Futsal Escocia White",
     "match_id": "273141775",
     "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Rosyth Blacks 2018 V Futsal Escocia White",
-    "id": "liga6-32"
+    "id": "liga6-29"
   },
   {
     "league": "Liga 6",
@@ -8996,7 +8853,7 @@
     "awayTeam": "Swifts Falcons 2017s",
     "match_id": "273141776",
     "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Blue Brazil 2018 V Swifts Falcons 2017s",
-    "id": "liga6-33"
+    "id": "liga6-30"
   },
   {
     "league": "Liga 6",
@@ -9006,10 +8863,10 @@
     "venue": "Beath High School Refurb",
     "time": "11:15 AM",
     "homeTeam": "KSQ Lightning",
-    "awayTeam": "Blue Brazil Blue 2019",
+    "awayTeam": "Liga 7 Team",
     "match_id": "273141779",
-    "raw_fixture": "Beath High School Refurb 11:15 AM KSQ Lightning V Blue Brazil Blue 2019",
-    "id": "liga6-34"
+    "raw_fixture": "Beath High School Refurb 11:15 AM KSQ Lightning V Liga 7 Team",
+    "id": "liga6-31"
   },
   {
     "league": "Liga 6",
@@ -9022,7 +8879,7 @@
     "awayTeam": "Kennoway Star Hearts",
     "match_id": "273141785",
     "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Templehall Utd Blacks V Kennoway Star Hearts",
-    "id": "liga6-35"
+    "id": "liga6-32"
   },
   {
     "league": "Liga 6",
@@ -9035,7 +8892,7 @@
     "awayTeam": "Duloch Juniors Blacks",
     "match_id": "273141782",
     "raw_fixture": "Beath High School Refurb 12:00 PM KSQ Thunder V Duloch Juniors Blacks",
-    "id": "liga6-36"
+    "id": "liga6-33"
   },
   {
     "league": "Liga 6",
@@ -9048,7 +8905,7 @@
     "awayTeam": "Greig Park Blues",
     "match_id": "273141781",
     "raw_fixture": "Beath High School Refurb 12:45 PM Swifts Lightnings 2019 V Greig Park Blues",
-    "id": "liga6-37"
+    "id": "liga6-34"
   },
   {
     "league": "Liga 6",
@@ -9061,7 +8918,7 @@
     "awayTeam": "Duloch Juniors Reds",
     "match_id": "273141772",
     "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Glenrothes Strollers V Duloch Juniors Reds",
-    "id": "liga6-38"
+    "id": "liga6-35"
   },
   {
     "league": "Liga 6",
@@ -9074,7 +8931,7 @@
     "awayTeam": "Rosyth Blacks 2017",
     "match_id": "273141784",
     "raw_fixture": "Beath High School Refurb 1:30 PM Tiki Taka Neranja V Rosyth Blacks 2017",
-    "id": "liga6-39"
+    "id": "liga6-36"
   },
   {
     "league": "Liga 6",
@@ -9087,7 +8944,7 @@
     "awayTeam": "Glenrothes Strollers",
     "match_id": "273141774",
     "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Crossgates Yellow V Glenrothes Strollers",
-    "id": "liga6-40"
+    "id": "liga6-37"
   },
   {
     "league": "Liga 6",
@@ -9100,7 +8957,7 @@
     "awayTeam": "Bayside Barcas 2017s",
     "match_id": "273141777",
     "raw_fixture": "Beath High School Refurb 2:15 PM Kelty Hearts V Bayside Barcas 2017s",
-    "id": "liga6-41"
+    "id": "liga6-38"
   },
   {
     "league": "Liga 6",
@@ -9113,7 +8970,7 @@
     "awayTeam": "Crossgates Blue",
     "match_id": "273141778",
     "raw_fixture": "Beath High School Refurb 3:00 PM KSQ Astros V Crossgates Blue",
-    "id": "liga6-42"
+    "id": "liga6-39"
   },
   {
     "league": "Liga 6",
@@ -9126,7 +8983,7 @@
     "awayTeam": "Kelty Hearts",
     "match_id": "273141799",
     "raw_fixture": "Beath High School 9:00 AM Futsal Escocia White V Kelty Hearts",
-    "id": "liga6-43"
+    "id": "liga6-40"
   },
   {
     "league": "Liga 6",
@@ -9139,7 +8996,7 @@
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273141789",
     "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Kennoway Star Hearts V Tiki Taka Blanco",
-    "id": "liga6-44"
+    "id": "liga6-41"
   },
   {
     "league": "Liga 6",
@@ -9152,7 +9009,7 @@
     "awayTeam": "KSQ Lightning",
     "match_id": "273141796",
     "raw_fixture": "Beath High School Refurb 11:15 AM Tiki Taka Neranja V KSQ Lightning",
-    "id": "liga6-45"
+    "id": "liga6-42"
   },
   {
     "league": "Liga 6",
@@ -9165,20 +9022,7 @@
     "awayTeam": "Tiki Taka Gris",
     "match_id": "273141797",
     "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Glenrothes Strollers V Tiki Taka Gris",
-    "id": "liga6-46"
-  },
-  {
-    "league": "Liga 6",
-    "round": 4,
-    "date": "Sat 28th Nov 2026",
-    "iso_date": "2026-11-28",
-    "venue": "Beath High School Refurb",
-    "time": "12:00 PM",
-    "homeTeam": "ABC 2018",
-    "awayTeam": "Swifts Lightnings 2019",
-    "match_id": "273141793",
-    "raw_fixture": "Beath High School Refurb 12:00 PM ABC 2018 V Swifts Lightnings 2019",
-    "id": "liga6-47"
+    "id": "liga6-43"
   },
   {
     "league": "Liga 6",
@@ -9191,7 +9035,7 @@
     "awayTeam": "Greig Park Blues",
     "match_id": "273141794",
     "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Tiki Taka Gris V Greig Park Blues",
-    "id": "liga6-48"
+    "id": "liga6-44"
   },
   {
     "league": "Liga 6",
@@ -9204,7 +9048,7 @@
     "awayTeam": "Crossgates Yellow",
     "match_id": "273141800",
     "raw_fixture": "Beath High School Refurb 12:45 PM Liga 5 Team V Crossgates Yellow",
-    "id": "liga6-49"
+    "id": "liga6-45"
   },
   {
     "league": "Liga 6",
@@ -9217,7 +9061,7 @@
     "awayTeam": "Templehall Utd Blacks",
     "match_id": "273141795",
     "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Duloch Juniors Blacks V Templehall Utd Blacks",
-    "id": "liga6-50"
+    "id": "liga6-46"
   },
   {
     "league": "Liga 6",
@@ -9230,7 +9074,7 @@
     "awayTeam": "KSQ Thunder",
     "match_id": "273141787",
     "raw_fixture": "Beath High School Refurb 1:30 PM Rosyth Blacks 2017 V KSQ Thunder",
-    "id": "liga6-51"
+    "id": "liga6-47"
   },
   {
     "league": "Liga 6",
@@ -9243,7 +9087,7 @@
     "awayTeam": "Bayside Barcas 2017s",
     "match_id": "273141791",
     "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Duloch Juniors Reds V Bayside Barcas 2017s",
-    "id": "liga6-52"
+    "id": "liga6-48"
   },
   {
     "league": "Liga 6",
@@ -9256,7 +9100,7 @@
     "awayTeam": "Blue Brazil 2018",
     "match_id": "273141798",
     "raw_fixture": "Beath High School Refurb 2:15 PM Crossgates Blue V Blue Brazil 2018",
-    "id": "liga6-53"
+    "id": "liga6-49"
   },
   {
     "league": "Liga 6",
@@ -9269,7 +9113,7 @@
     "awayTeam": "KSQ Astros",
     "match_id": "273141792",
     "raw_fixture": "Beath High School Refurb 3:00 PM Duloch Juniors V KSQ Astros",
-    "id": "liga6-54"
+    "id": "liga6-50"
   },
   {
     "league": "Liga 6",
@@ -9282,7 +9126,7 @@
     "awayTeam": "KSQ Astros",
     "match_id": "273141810",
     "raw_fixture": "Beath High School 9:00 AM Bayside Barcas 2017s V KSQ Astros",
-    "id": "liga6-55"
+    "id": "liga6-51"
   },
   {
     "league": "Liga 6",
@@ -9295,7 +9139,7 @@
     "awayTeam": "Rosyth Blacks 2017",
     "match_id": "273141802",
     "raw_fixture": "Beath High School 9:45 AM Futsal Escocia White V Rosyth Blacks 2017",
-    "id": "liga6-56"
+    "id": "liga6-52"
   },
   {
     "league": "Liga 6",
@@ -9308,7 +9152,7 @@
     "awayTeam": "Glenrothes Strollers",
     "match_id": "273141804",
     "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Tiki Taka Blanco V Glenrothes Strollers",
-    "id": "liga6-57"
+    "id": "liga6-53"
   },
   {
     "league": "Liga 6",
@@ -9321,7 +9165,7 @@
     "awayTeam": "DACC Whites",
     "match_id": "273141813",
     "raw_fixture": "Beath High School Refurb 11:15 AM KSQ Lightning V DACC Whites",
-    "id": "liga6-58"
+    "id": "liga6-54"
   },
   {
     "league": "Liga 6",
@@ -9331,10 +9175,10 @@
     "venue": "Auchmuty High School, Glenrothes",
     "time": "11:15 AM",
     "homeTeam": "Swifts Lightnings 2019",
-    "awayTeam": "Blue Brazil Blue 2019",
+    "awayTeam": "Liga 7 Team",
     "match_id": "273141815",
-    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Swifts Lightnings 2019 V Blue Brazil Blue 2019",
-    "id": "liga6-59"
+    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Swifts Lightnings 2019 V Liga 7 Team",
+    "id": "liga6-55"
   },
   {
     "league": "Liga 6",
@@ -9347,7 +9191,7 @@
     "awayTeam": "Greig Park Blues",
     "match_id": "273141811",
     "raw_fixture": "Beath High School Refurb 12:00 PM KSQ Thunder V Greig Park Blues",
-    "id": "liga6-60"
+    "id": "liga6-56"
   },
   {
     "league": "Liga 6",
@@ -9360,7 +9204,7 @@
     "awayTeam": "Tiki Taka Gris",
     "match_id": "273141814",
     "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Kennoway Star Hearts V Tiki Taka Gris",
-    "id": "liga6-61"
+    "id": "liga6-57"
   },
   {
     "league": "Liga 6",
@@ -9373,7 +9217,7 @@
     "awayTeam": "Duloch Juniors Reds",
     "match_id": "273141809",
     "raw_fixture": "Beath High School Refurb 12:45 PM Rosyth Blacks 2018 V Duloch Juniors Reds",
-    "id": "liga6-62"
+    "id": "liga6-58"
   },
   {
     "league": "Liga 6",
@@ -9386,7 +9230,7 @@
     "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "273141803",
     "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Tiki Taka Neranja V Futsal Escocia Turquoise",
-    "id": "liga6-63"
+    "id": "liga6-59"
   },
   {
     "league": "Liga 6",
@@ -9399,7 +9243,7 @@
     "awayTeam": "Swifts Falcons 2017s",
     "match_id": "273141812",
     "raw_fixture": "Beath High School Refurb 1:30 PM Kelty Hearts V Swifts Falcons 2017s",
-    "id": "liga6-64"
+    "id": "liga6-60"
   },
   {
     "league": "Liga 6",
@@ -9412,7 +9256,7 @@
     "awayTeam": "Crossgates Blue",
     "match_id": "273141816",
     "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Templehall Utd Blacks V Crossgates Blue",
-    "id": "liga6-65"
+    "id": "liga6-61"
   },
   {
     "league": "Liga 6",
@@ -9425,20 +9269,7 @@
     "awayTeam": "Swifts Falcons 2017s",
     "match_id": "273141806",
     "raw_fixture": "Beath High School Refurb 2:15 PM Duloch Juniors V Swifts Falcons 2017s",
-    "id": "liga6-66"
-  },
-  {
-    "league": "Liga 6",
-    "round": 5,
-    "date": "Sat 5th Dec 2026",
-    "iso_date": "2026-12-05",
-    "venue": "Auchmuty High School, Glenrothes",
-    "time": "2:15 PM",
-    "homeTeam": "Cairneyhill Ath Blues",
-    "awayTeam": "ABC 2018",
-    "match_id": "273141805",
-    "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Cairneyhill Ath Blues V ABC 2018",
-    "id": "liga6-67"
+    "id": "liga6-62"
   },
   {
     "league": "Liga 6",
@@ -9451,7 +9282,7 @@
     "awayTeam": "Swifts Lightening 2018",
     "match_id": "273141808",
     "raw_fixture": "Beath High School Refurb 3:00 PM Blue Brazil 2018 V Swifts Lightening 2018",
-    "id": "liga6-68"
+    "id": "liga6-63"
   },
   {
     "league": "Liga 6",
@@ -9464,7 +9295,7 @@
     "awayTeam": "Duloch Juniors Blacks",
     "match_id": "273141807",
     "raw_fixture": "Beath High School Refurb 3:45 PM Crossgates Yellow V Duloch Juniors Blacks",
-    "id": "liga6-69"
+    "id": "liga6-64"
   },
   {
     "league": "Liga 6",
@@ -9477,7 +9308,7 @@
     "awayTeam": "Glenrothes Strollers",
     "match_id": "273141823",
     "raw_fixture": "Beath High School 9:00 AM Cairneyhill Ath Blues V Glenrothes Strollers",
-    "id": "liga6-70"
+    "id": "liga6-65"
   },
   {
     "league": "Liga 6",
@@ -9490,7 +9321,7 @@
     "awayTeam": "KSQ Thunder",
     "match_id": "273141826",
     "raw_fixture": "Beath High School 9:45 AM Glenrothes Strollers V KSQ Thunder",
-    "id": "liga6-71"
+    "id": "liga6-66"
   },
   {
     "league": "Liga 6",
@@ -9503,7 +9334,7 @@
     "awayTeam": "KSQ Lightning",
     "match_id": "273141821",
     "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Swifts Lightening 2018 V KSQ Lightning",
-    "id": "liga6-72"
+    "id": "liga6-67"
   },
   {
     "league": "Liga 6",
@@ -9516,20 +9347,7 @@
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273141817",
     "raw_fixture": "Beath High School Refurb 11:15 AM Rosyth Blacks 2017 V Tiki Taka Blanco",
-    "id": "liga6-73"
-  },
-  {
-    "league": "Liga 6",
-    "round": 6,
-    "date": "Sat 12th Dec 2026",
-    "iso_date": "2026-12-12",
-    "venue": "Auchmuty High School, Glenrothes",
-    "time": "11:15 AM",
-    "homeTeam": "Futsal Escocia White",
-    "awayTeam": "ABC 2018",
-    "match_id": "273141827",
-    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Futsal Escocia White V ABC 2018",
-    "id": "liga6-74"
+    "id": "liga6-68"
   },
   {
     "league": "Liga 6",
@@ -9542,7 +9360,7 @@
     "awayTeam": "Blue Brazil 2018",
     "match_id": "273141820",
     "raw_fixture": "Beath High School Refurb 12:00 PM Tiki Taka Neranja V Blue Brazil 2018",
-    "id": "liga6-75"
+    "id": "liga6-69"
   },
   {
     "league": "Liga 6",
@@ -9555,7 +9373,7 @@
     "awayTeam": "Swifts Lightnings 2019",
     "match_id": "273141831",
     "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Swifts Falcons 2017s V Swifts Lightnings 2019",
-    "id": "liga6-76"
+    "id": "liga6-70"
   },
   {
     "league": "Liga 6",
@@ -9568,7 +9386,7 @@
     "awayTeam": "Kelty Hearts",
     "match_id": "273141818",
     "raw_fixture": "Beath High School Refurb 12:45 PM Kennoway Star Hearts V Kelty Hearts",
-    "id": "liga6-77"
+    "id": "liga6-71"
   },
   {
     "league": "Liga 6",
@@ -9581,7 +9399,7 @@
     "awayTeam": "Greig Park Blues",
     "match_id": "273141822",
     "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Rosyth Blacks 2018 V Greig Park Blues",
-    "id": "liga6-78"
+    "id": "liga6-72"
   },
   {
     "league": "Liga 6",
@@ -9594,7 +9412,7 @@
     "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "273141819",
     "raw_fixture": "Beath High School Refurb 1:30 PM Duloch Juniors Reds V Futsal Escocia Turquoise",
-    "id": "liga6-79"
+    "id": "liga6-73"
   },
   {
     "league": "Liga 6",
@@ -9607,7 +9425,7 @@
     "awayTeam": "Templehall Utd Blacks",
     "match_id": "273141829",
     "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM DACC Whites V Templehall Utd Blacks",
-    "id": "liga6-80"
+    "id": "liga6-74"
   },
   {
     "league": "Liga 6",
@@ -9620,7 +9438,7 @@
     "awayTeam": "Tiki Taka Gris",
     "match_id": "273141824",
     "raw_fixture": "Beath High School Refurb 2:15 PM Duloch Juniors Blacks V Tiki Taka Gris",
-    "id": "liga6-81"
+    "id": "liga6-75"
   },
   {
     "league": "Liga 6",
@@ -9633,7 +9451,7 @@
     "awayTeam": "KSQ Astros",
     "match_id": "273141825",
     "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Swifts Thunder 2018 V KSQ Astros",
-    "id": "liga6-82"
+    "id": "liga6-76"
   },
   {
     "league": "Liga 6",
@@ -9646,7 +9464,7 @@
     "awayTeam": "Bayside Barcas 2017s",
     "match_id": "273141830",
     "raw_fixture": "Beath High School Refurb 3:00 PM Duloch Juniors V Bayside Barcas 2017s",
-    "id": "liga6-83"
+    "id": "liga6-77"
   },
   {
     "league": "Liga 6",
@@ -9659,7 +9477,7 @@
     "awayTeam": "Crossgates Yellow",
     "match_id": "273141828",
     "raw_fixture": "Beath High School Refurb 3:45 PM Crossgates Blue V Crossgates Yellow",
-    "id": "liga6-84"
+    "id": "liga6-78"
   },
   {
     "league": "Liga 6",
@@ -9672,7 +9490,7 @@
     "awayTeam": "KSQ Astros",
     "match_id": "273141838",
     "raw_fixture": "Beath High School 9:00 AM Futsal Escocia White V KSQ Astros",
-    "id": "liga6-85"
+    "id": "liga6-79"
   },
   {
     "league": "Liga 6",
@@ -9685,7 +9503,7 @@
     "awayTeam": "KSQ Lightning",
     "match_id": "273141841",
     "raw_fixture": "Beath High School 9:45 AM Futsal Escocia Turquoise V KSQ Lightning",
-    "id": "liga6-86"
+    "id": "liga6-80"
   },
   {
     "league": "Liga 6",
@@ -9698,7 +9516,7 @@
     "awayTeam": "Rosyth Blacks 2017",
     "match_id": "273141844",
     "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Greig Park Blues V Rosyth Blacks 2017",
-    "id": "liga6-87"
+    "id": "liga6-81"
   },
   {
     "league": "Liga 6",
@@ -9711,20 +9529,7 @@
     "awayTeam": "Cairneyhill Ath Blues",
     "match_id": "273141834",
     "raw_fixture": "Beath High School Refurb 11:15 AM Rosyth Blacks 2018 V Cairneyhill Ath Blues",
-    "id": "liga6-88"
-  },
-  {
-    "league": "Liga 6",
-    "round": 7,
-    "date": "Sat 19th Dec 2026",
-    "iso_date": "2026-12-19",
-    "venue": "Auchmuty High School, Glenrothes",
-    "time": "11:15 AM",
-    "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "ABC 2018",
-    "match_id": "273141836",
-    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Tiki Taka Blanco V ABC 2018",
-    "id": "liga6-89"
+    "id": "liga6-82"
   },
   {
     "league": "Liga 6",
@@ -9737,7 +9542,7 @@
     "awayTeam": "Duloch Juniors Blacks",
     "match_id": "273141842",
     "raw_fixture": "Beath High School Refurb 12:00 PM Swifts Falcons 2017s V Duloch Juniors Blacks",
-    "id": "liga6-90"
+    "id": "liga6-83"
   },
   {
     "league": "Liga 6",
@@ -9750,7 +9555,7 @@
     "awayTeam": "Crossgates Yellow",
     "match_id": "273141839",
     "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Kelty Hearts V Crossgates Yellow",
-    "id": "liga6-91"
+    "id": "liga6-84"
   },
   {
     "league": "Liga 6",
@@ -9763,7 +9568,7 @@
     "awayTeam": "Kennoway Star Hearts",
     "match_id": "273141835",
     "raw_fixture": "Beath High School Refurb 12:45 PM Duloch Juniors V Kennoway Star Hearts",
-    "id": "liga6-92"
+    "id": "liga6-85"
   },
   {
     "league": "Liga 6",
@@ -9776,7 +9581,7 @@
     "awayTeam": "Templehall Utd Blacks",
     "match_id": "273141843",
     "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Blue Brazil 2018 V Templehall Utd Blacks",
-    "id": "liga6-93"
+    "id": "liga6-86"
   },
   {
     "league": "Liga 6",
@@ -9789,7 +9594,7 @@
     "awayTeam": "DACC Whites",
     "match_id": "273141833",
     "raw_fixture": "Beath High School Refurb 1:30 PM KSQ Thunder V DACC Whites",
-    "id": "liga6-94"
+    "id": "liga6-87"
   },
   {
     "league": "Liga 6",
@@ -9802,7 +9607,7 @@
     "awayTeam": "Glenrothes Strollers",
     "match_id": "273141846",
     "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Bayside Barcas 2017s V Glenrothes Strollers",
-    "id": "liga6-95"
+    "id": "liga6-88"
   },
   {
     "league": "Liga 6",
@@ -9815,7 +9620,7 @@
     "awayTeam": "Duloch Juniors Reds",
     "match_id": "273141840",
     "raw_fixture": "Beath High School Refurb 2:15 PM Swifts Lightnings 2019 V Duloch Juniors Reds",
-    "id": "liga6-96"
+    "id": "liga6-89"
   },
   {
     "league": "Liga 6",
@@ -9828,7 +9633,7 @@
     "awayTeam": "Crossgates Blue",
     "match_id": "273141832",
     "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Tiki Taka Gris V Crossgates Blue",
-    "id": "liga6-97"
+    "id": "liga6-90"
   },
   {
     "league": "Liga 6",
@@ -9837,11 +9642,11 @@
     "iso_date": "2026-12-19",
     "venue": "Beath High School Refurb",
     "time": "3:00 PM",
-    "homeTeam": "Blue Brazil Blue 2019",
+    "homeTeam": "Liga 7 Team",
     "awayTeam": "Tiki Taka Neranja",
     "match_id": "273141837",
-    "raw_fixture": "Beath High School Refurb 3:00 PM Blue Brazil Blue 2019 V Tiki Taka Neranja",
-    "id": "liga6-98"
+    "raw_fixture": "Beath High School Refurb 3:00 PM Liga 7 Team V Tiki Taka Neranja",
+    "id": "liga6-91"
   },
   {
     "league": "Liga 6",
@@ -9854,7 +9659,7 @@
     "awayTeam": "Blue Brazil 2018",
     "match_id": "273141860",
     "raw_fixture": "Beath High School 9:00 AM Tiki Taka Blanco V Blue Brazil 2018",
-    "id": "liga6-99"
+    "id": "liga6-92"
   },
   {
     "league": "Liga 6",
@@ -9867,47 +9672,21 @@
     "awayTeam": "Futsal Escocia Turquoise",
     "match_id": "273141851",
     "raw_fixture": "Beath High School 9:45 AM KSQ Astros V Futsal Escocia Turquoise",
-    "id": "liga6-100"
+    "id": "liga6-93"
   },
   {
     "league": "Liga 6",
     "round": 8,
     "date": "Sat 9th Jan 2027",
     "iso_date": "2027-01-09",
-    "venue": "Balwearie High School",
-    "time": "10:30 AM",
-    "homeTeam": "ABC 2018",
-    "awayTeam": "Tiki Taka Gris",
-    "match_id": "273141847",
-    "raw_fixture": "Balwearie High School 10:30 AM ABC 2018 V Tiki Taka Gris",
-    "id": "liga6-101"
-  },
-  {
-    "league": "Liga 6",
-    "round": 8,
-    "date": "Sat 9th Jan 2027",
-    "iso_date": "2027-01-09",
-    "venue": "Beath High School Refurb",
-    "time": "11:15 AM",
-    "homeTeam": "Crossgates Blue",
-    "awayTeam": "Glenrothes Strollers",
-    "match_id": "273141855",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Crossgates Blue V Glenrothes Strollers",
-    "id": "liga6-102"
-  },
-  {
-    "league": "Liga 6",
-    "round": 8,
-    "date": "Sat 9th Jan 2027",
-    "iso_date": "2027-01-09",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "11:15 AM",
     "homeTeam": "Swifts Falcons 2017s",
     "awayTeam": "Tiki Taka Neranja",
     "match_id": "273141859",
-    "raw_fixture": "Balwearie High School 11:15 AM Swifts Falcons 2017s V Tiki Taka Neranja",
-    "id": "liga6-103",
-    "updated": "now Swifts Falcons 2017s v Tiki Taka Neranja"
+    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Swifts Falcons 2017s V Tiki Taka Neranja",
+    "id": "liga6-94",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -9916,24 +9695,24 @@
     "iso_date": "2027-01-09",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Blue Brazil Blue 2019",
+    "homeTeam": "Liga 7 Team",
     "awayTeam": "Crossgates Yellow",
     "match_id": "273141853",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Blue Brazil Blue 2019 V Crossgates Yellow",
-    "id": "liga6-104"
+    "raw_fixture": "Beath High School Refurb 12:00 PM Liga 7 Team V Crossgates Yellow",
+    "id": "liga6-95"
   },
   {
     "league": "Liga 6",
     "round": 8,
     "date": "Sat 9th Jan 2027",
     "iso_date": "2027-01-09",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:00 PM",
     "homeTeam": "Swifts Lightening 2018",
     "awayTeam": "Swifts Lightnings 2019",
     "match_id": "273141858",
-    "raw_fixture": "Balwearie High School 12:00 PM Swifts Lightening 2018 V Swifts Lightnings 2019",
-    "id": "liga6-105"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Swifts Lightening 2018 V Swifts Lightnings 2019",
+    "id": "liga6-96"
   },
   {
     "league": "Liga 6",
@@ -9946,20 +9725,20 @@
     "awayTeam": "Kelty Hearts",
     "match_id": "273141854",
     "raw_fixture": "Beath High School Refurb 12:45 PM Rosyth Blacks 2017 V Kelty Hearts",
-    "id": "liga6-106"
+    "id": "liga6-97"
   },
   {
     "league": "Liga 6",
     "round": 8,
     "date": "Sat 9th Jan 2027",
     "iso_date": "2027-01-09",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:45 PM",
     "homeTeam": "Templehall Utd Blacks",
     "awayTeam": "KSQ Lightning",
     "match_id": "273141857",
-    "raw_fixture": "Balwearie High School 12:45 PM Templehall Utd Blacks V KSQ Lightning",
-    "id": "liga6-107"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Templehall Utd Blacks V KSQ Lightning",
+    "id": "liga6-98"
   },
   {
     "league": "Liga 6",
@@ -9972,20 +9751,20 @@
     "awayTeam": "Futsal Escocia White",
     "match_id": "273141852",
     "raw_fixture": "Beath High School Refurb 1:30 PM Kennoway Star Hearts V Futsal Escocia White",
-    "id": "liga6-108"
+    "id": "liga6-99"
   },
   {
     "league": "Liga 6",
     "round": 8,
     "date": "Sat 9th Jan 2027",
     "iso_date": "2027-01-09",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "1:30 PM",
     "homeTeam": "Swifts Thunder 2018",
     "awayTeam": "Bayside Barcas 2017s",
     "match_id": "273141849",
-    "raw_fixture": "Balwearie High School 1:30 PM Swifts Thunder 2018 V Bayside Barcas 2017s",
-    "id": "liga6-109"
+    "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Swifts Thunder 2018 V Bayside Barcas 2017s",
+    "id": "liga6-100"
   },
   {
     "league": "Liga 6",
@@ -9998,20 +9777,20 @@
     "awayTeam": "Rosyth Blacks 2018",
     "match_id": "273141856",
     "raw_fixture": "Beath High School Refurb 2:15 PM Duloch Juniors V Rosyth Blacks 2018",
-    "id": "liga6-110"
+    "id": "liga6-101"
   },
   {
     "league": "Liga 6",
     "round": 8,
     "date": "Sat 9th Jan 2027",
     "iso_date": "2027-01-09",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "2:15 PM",
     "homeTeam": "Greig Park Blues",
     "awayTeam": "DACC Whites",
     "match_id": "273141850",
-    "raw_fixture": "Balwearie High School 2:15 PM Greig Park Blues V DACC Whites",
-    "id": "liga6-111"
+    "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Greig Park Blues V DACC Whites",
+    "id": "liga6-102"
   },
   {
     "league": "Liga 6",
@@ -10024,7 +9803,20 @@
     "awayTeam": "KSQ Thunder",
     "match_id": "273141861",
     "raw_fixture": "Beath High School Refurb 3:00 PM Duloch Juniors Reds V KSQ Thunder",
-    "id": "liga6-112"
+    "id": "liga6-103"
+  },
+  {
+    "league": "Liga 6",
+    "round": 8,
+    "date": "Sat 9th Jan 2027",
+    "iso_date": "2027-01-09",
+    "venue": "Beath High School",
+    "time": "3:45 PM",
+    "homeTeam": "Crossgates Blue",
+    "awayTeam": "Glenrothes Strollers",
+    "match_id": "273141855",
+    "raw_fixture": "Beath High School 3:45 PM Crossgates Blue V Glenrothes Strollers",
+    "id": "liga6-104"
   },
   {
     "league": "Liga 6",
@@ -10037,7 +9829,7 @@
     "awayTeam": "Cairneyhill Ath Blues",
     "match_id": "273141848",
     "raw_fixture": "Beath High School Refurb 3:45 PM Duloch Juniors Blacks V Cairneyhill Ath Blues",
-    "id": "liga6-113"
+    "id": "liga6-105"
   },
   {
     "league": "Liga 6",
@@ -10046,11 +9838,11 @@
     "iso_date": "2027-01-16",
     "venue": "Beath High School",
     "time": "9:00 AM",
-    "homeTeam": "Futsal Escocia Turquoise",
-    "awayTeam": "Templehall Utd Blacks",
-    "match_id": "273141869",
-    "raw_fixture": "Beath High School 9:00 AM Futsal Escocia Turquoise V Templehall Utd Blacks",
-    "id": "liga6-114"
+    "homeTeam": "Futsal Escocia White",
+    "awayTeam": "Swifts Thunder 2018",
+    "match_id": "273141863",
+    "raw_fixture": "Beath High School 9:00 AM Futsal Escocia White V Swifts Thunder 2018",
+    "id": "liga6-106"
   },
   {
     "league": "Liga 6",
@@ -10063,46 +9855,34 @@
     "awayTeam": "Swifts Lightening 2018",
     "match_id": "273141871",
     "raw_fixture": "Beath High School 9:45 AM KSQ Thunder V Swifts Lightening 2018",
-    "id": "liga6-115"
+    "id": "liga6-107"
   },
   {
     "league": "Liga 6",
     "round": 9,
     "date": "Sat 16th Jan 2027",
     "iso_date": "2027-01-16",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "10:30 AM",
-    "homeTeam": "Cairneyhill Ath Blues",
-    "awayTeam": "Crossgates Blue",
-    "match_id": "273141862",
-    "raw_fixture": "Balwearie High School 10:30 AM Cairneyhill Ath Blues V Crossgates Blue",
-    "id": "liga6-116"
-  },
-  {
-    "league": "Liga 6",
-    "round": 9,
-    "date": "Sat 16th Jan 2027",
-    "iso_date": "2027-01-16",
-    "venue": "Beath High School Refurb",
-    "time": "11:15 AM",
     "homeTeam": "Duloch Juniors",
     "awayTeam": "Kennoway Star Hearts",
     "match_id": "273141876",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Duloch Juniors V Kennoway Star Hearts",
-    "id": "liga6-117"
+    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Duloch Juniors V Kennoway Star Hearts",
+    "id": "liga6-108"
   },
   {
     "league": "Liga 6",
     "round": 9,
     "date": "Sat 16th Jan 2027",
     "iso_date": "2027-01-16",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "11:15 AM",
     "homeTeam": "Swifts Lightnings 2019",
     "awayTeam": "Tiki Taka Neranja",
     "match_id": "273141865",
-    "raw_fixture": "Balwearie High School 11:15 AM Swifts Lightnings 2019 V Tiki Taka Neranja",
-    "id": "liga6-118"
+    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Swifts Lightnings 2019 V Tiki Taka Neranja",
+    "id": "liga6-109",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -10111,24 +9891,25 @@
     "iso_date": "2027-01-16",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Futsal Escocia White",
-    "awayTeam": "Swifts Thunder 2018",
-    "match_id": "273141863",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Futsal Escocia White V Swifts Thunder 2018",
-    "id": "liga6-119"
+    "homeTeam": "Tiki Taka Gris",
+    "awayTeam": "Liga 7 Team",
+    "match_id": "273141870",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Tiki Taka Gris V Liga 7 Team",
+    "id": "liga6-110",
+    "updated": "Balwearie High School -> Beath High School Refurb, now Tiki Taka Gris v Liga 7 Team"
   },
   {
     "league": "Liga 6",
     "round": 9,
     "date": "Sat 16th Jan 2027",
     "iso_date": "2027-01-16",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:00 PM",
-    "homeTeam": "Tiki Taka Gris",
-    "awayTeam": "Blue Brazil Blue 2019",
-    "match_id": "273141870",
-    "raw_fixture": "Balwearie High School 12:00 PM Tiki Taka Gris V Blue Brazil Blue 2019",
-    "id": "liga6-120"
+    "homeTeam": "Futsal Escocia Turquoise",
+    "awayTeam": "Templehall Utd Blacks",
+    "match_id": "273141869",
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Futsal Escocia Turquoise V Templehall Utd Blacks",
+    "id": "liga6-111"
   },
   {
     "league": "Liga 6",
@@ -10141,20 +9922,21 @@
     "awayTeam": "Swifts Falcons 2017s",
     "match_id": "273141866",
     "raw_fixture": "Beath High School Refurb 12:45 PM Crossgates Yellow V Swifts Falcons 2017s",
-    "id": "liga6-121"
+    "id": "liga6-112"
   },
   {
     "league": "Liga 6",
     "round": 9,
     "date": "Sat 16th Jan 2027",
     "iso_date": "2027-01-16",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:45 PM",
     "homeTeam": "KSQ Lightning",
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273141868",
-    "raw_fixture": "Balwearie High School 12:45 PM KSQ Lightning V Tiki Taka Blanco",
-    "id": "liga6-122"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM KSQ Lightning V Tiki Taka Blanco",
+    "id": "liga6-113",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -10167,20 +9949,20 @@
     "awayTeam": "Duloch Juniors Reds",
     "match_id": "273141864",
     "raw_fixture": "Beath High School Refurb 1:30 PM KSQ Astros V Duloch Juniors Reds",
-    "id": "liga6-123"
+    "id": "liga6-114"
   },
   {
     "league": "Liga 6",
     "round": 9,
     "date": "Sat 16th Jan 2027",
     "iso_date": "2027-01-16",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "1:30 PM",
     "homeTeam": "Blue Brazil 2018",
     "awayTeam": "Greig Park Blues",
     "match_id": "273141874",
-    "raw_fixture": "Balwearie High School 1:30 PM Blue Brazil 2018 V Greig Park Blues",
-    "id": "liga6-124"
+    "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Blue Brazil 2018 V Greig Park Blues",
+    "id": "liga6-115"
   },
   {
     "league": "Liga 6",
@@ -10189,24 +9971,11 @@
     "iso_date": "2027-01-16",
     "venue": "Beath High School Refurb",
     "time": "2:15 PM",
-    "homeTeam": "Glenrothes Strollers",
-    "awayTeam": "ABC 2018",
-    "match_id": "273141875",
-    "raw_fixture": "Beath High School Refurb 2:15 PM Glenrothes Strollers V ABC 2018",
-    "id": "liga6-125"
-  },
-  {
-    "league": "Liga 6",
-    "round": 9,
-    "date": "Sat 16th Jan 2027",
-    "iso_date": "2027-01-16",
-    "venue": "Balwearie High School",
-    "time": "2:15 PM",
     "homeTeam": "Bayside Barcas 2017s",
     "awayTeam": "Rosyth Blacks 2017",
     "match_id": "273141873",
-    "raw_fixture": "Balwearie High School 2:15 PM Bayside Barcas 2017s V Rosyth Blacks 2017",
-    "id": "liga6-126"
+    "raw_fixture": "Beath High School Refurb 2:15 PM Bayside Barcas 2017s V Rosyth Blacks 2017",
+    "id": "liga6-116"
   },
   {
     "league": "Liga 6",
@@ -10219,7 +9988,20 @@
     "awayTeam": "Duloch Juniors Blacks",
     "match_id": "273141872",
     "raw_fixture": "Beath High School Refurb 3:00 PM Rosyth Blacks 2018 V Duloch Juniors Blacks",
-    "id": "liga6-127"
+    "id": "liga6-117"
+  },
+  {
+    "league": "Liga 6",
+    "round": 9,
+    "date": "Sat 16th Jan 2027",
+    "iso_date": "2027-01-16",
+    "venue": "Beath High School",
+    "time": "3:45 PM",
+    "homeTeam": "Cairneyhill Ath Blues",
+    "awayTeam": "Crossgates Blue",
+    "match_id": "273141862",
+    "raw_fixture": "Beath High School 3:45 PM Cairneyhill Ath Blues V Crossgates Blue",
+    "id": "liga6-118"
   },
   {
     "league": "Liga 6",
@@ -10232,7 +10014,7 @@
     "awayTeam": "Kelty Hearts",
     "match_id": "273141867",
     "raw_fixture": "Beath High School Refurb 3:45 PM DACC Whites V Kelty Hearts",
-    "id": "liga6-128"
+    "id": "liga6-119"
   },
   {
     "league": "Liga 6",
@@ -10241,11 +10023,11 @@
     "iso_date": "2027-01-23",
     "venue": "Beath High School",
     "time": "9:00 AM",
-    "homeTeam": "Bayside Barcas 2017s",
-    "awayTeam": "DACC Whites",
-    "match_id": "273141885",
-    "raw_fixture": "Beath High School 9:00 AM Bayside Barcas 2017s V DACC Whites",
-    "id": "liga6-129"
+    "homeTeam": "Cairneyhill Ath Blues",
+    "awayTeam": "Futsal Escocia White",
+    "match_id": "273141877",
+    "raw_fixture": "Beath High School 9:00 AM Cairneyhill Ath Blues V Futsal Escocia White",
+    "id": "liga6-120"
   },
   {
     "league": "Liga 6",
@@ -10254,51 +10036,24 @@
     "iso_date": "2027-01-23",
     "venue": "Beath High School",
     "time": "9:45 AM",
+    "homeTeam": "Futsal Escocia Turquoise",
+    "awayTeam": "Glenrothes Strollers",
+    "match_id": "273141890",
+    "raw_fixture": "Beath High School 9:45 AM Futsal Escocia Turquoise V Glenrothes Strollers",
+    "id": "liga6-121"
+  },
+  {
+    "league": "Liga 6",
+    "round": 10,
+    "date": "Sat 23rd Jan 2027",
+    "iso_date": "2027-01-23",
+    "venue": "Auchmuty High School, Glenrothes",
+    "time": "11:15 AM",
     "homeTeam": "Kennoway Star Hearts",
     "awayTeam": "Rosyth Blacks 2018",
     "match_id": "273141881",
-    "raw_fixture": "Beath High School 9:45 AM Kennoway Star Hearts V Rosyth Blacks 2018",
-    "id": "liga6-130"
-  },
-  {
-    "league": "Liga 6",
-    "round": 10,
-    "date": "Sat 23rd Jan 2027",
-    "iso_date": "2027-01-23",
-    "venue": "Balwearie High School",
-    "time": "10:30 AM",
-    "homeTeam": "Cairneyhill Ath Blues",
-    "awayTeam": "Futsal Escocia White",
-    "match_id": "273141877",
-    "raw_fixture": "Balwearie High School 10:30 AM Cairneyhill Ath Blues V Futsal Escocia White",
-    "id": "liga6-131"
-  },
-  {
-    "league": "Liga 6",
-    "round": 10,
-    "date": "Sat 23rd Jan 2027",
-    "iso_date": "2027-01-23",
-    "venue": "Beath High School Refurb",
-    "time": "11:15 AM",
-    "homeTeam": "ABC 2018",
-    "awayTeam": "Rosyth Blacks 2017",
-    "match_id": "273141878",
-    "raw_fixture": "Beath High School Refurb 11:15 AM ABC 2018 V Rosyth Blacks 2017",
-    "id": "liga6-132"
-  },
-  {
-    "league": "Liga 6",
-    "round": 10,
-    "date": "Sat 23rd Jan 2027",
-    "iso_date": "2027-01-23",
-    "venue": "Balwearie High School",
-    "time": "11:15 AM",
-    "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "Blue Brazil Blue 2019",
-    "match_id": "273141888",
-    "raw_fixture": "Balwearie High School 11:15 AM Tiki Taka Blanco V Blue Brazil Blue 2019",
-    "id": "liga6-133",
-    "updated": "now Tiki Taka Blanco v Blue Brazil Blue 2019"
+    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Kennoway Star Hearts V Rosyth Blacks 2018",
+    "id": "liga6-122"
   },
   {
     "league": "Liga 6",
@@ -10307,24 +10062,25 @@
     "iso_date": "2027-01-23",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Futsal Escocia Turquoise",
-    "awayTeam": "Glenrothes Strollers",
-    "match_id": "273141890",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Futsal Escocia Turquoise V Glenrothes Strollers",
-    "id": "liga6-134"
+    "homeTeam": "Tiki Taka Blanco",
+    "awayTeam": "Liga 7 Team",
+    "match_id": "273141888",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Tiki Taka Blanco V Liga 7 Team",
+    "id": "liga6-123",
+    "updated": "11:15 AM -> 12:00 PM, Balwearie High School -> Beath High School Refurb, now Tiki Taka Blanco v Liga 7 Team"
   },
   {
     "league": "Liga 6",
     "round": 10,
     "date": "Sat 23rd Jan 2027",
     "iso_date": "2027-01-23",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:00 PM",
     "homeTeam": "Templehall Utd Blacks",
     "awayTeam": "Swifts Lightnings 2019",
     "match_id": "273141879",
-    "raw_fixture": "Balwearie High School 12:00 PM Templehall Utd Blacks V Swifts Lightnings 2019",
-    "id": "liga6-135"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Templehall Utd Blacks V Swifts Lightnings 2019",
+    "id": "liga6-124"
   },
   {
     "league": "Liga 6",
@@ -10337,20 +10093,21 @@
     "awayTeam": "Duloch Juniors Blacks",
     "match_id": "273141880",
     "raw_fixture": "Beath High School Refurb 12:45 PM Crossgates Blue V Duloch Juniors Blacks",
-    "id": "liga6-136"
+    "id": "liga6-125"
   },
   {
     "league": "Liga 6",
     "round": 10,
     "date": "Sat 23rd Jan 2027",
     "iso_date": "2027-01-23",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:45 PM",
     "homeTeam": "Tiki Taka Neranja",
     "awayTeam": "KSQ Thunder",
     "match_id": "273141887",
-    "raw_fixture": "Balwearie High School 12:45 PM Tiki Taka Neranja V KSQ Thunder",
-    "id": "liga6-137"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Tiki Taka Neranja V KSQ Thunder",
+    "id": "liga6-126",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -10363,21 +10120,21 @@
     "awayTeam": "Duloch Juniors",
     "match_id": "273141883",
     "raw_fixture": "Beath High School Refurb 1:30 PM Swifts Thunder 2018 V Duloch Juniors",
-    "id": "liga6-138"
+    "id": "liga6-127"
   },
   {
     "league": "Liga 6",
     "round": 10,
     "date": "Sat 23rd Jan 2027",
     "iso_date": "2027-01-23",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "1:30 PM",
     "homeTeam": "Swifts Falcons 2017s",
     "awayTeam": "Tiki Taka Gris",
     "match_id": "273141884",
-    "raw_fixture": "Balwearie High School 1:30 PM Swifts Falcons 2017s V Tiki Taka Gris",
-    "id": "liga6-139",
-    "updated": "now Swifts Falcons 2017s v Tiki Taka Gris"
+    "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Swifts Falcons 2017s V Tiki Taka Gris",
+    "id": "liga6-128",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -10390,20 +10147,20 @@
     "awayTeam": "KSQ Astros",
     "match_id": "273141882",
     "raw_fixture": "Beath High School Refurb 2:15 PM Swifts Lightening 2018 V KSQ Astros",
-    "id": "liga6-140"
+    "id": "liga6-129"
   },
   {
     "league": "Liga 6",
     "round": 10,
     "date": "Sat 23rd Jan 2027",
     "iso_date": "2027-01-23",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "2:15 PM",
     "homeTeam": "Greig Park Blues",
     "awayTeam": "KSQ Lightning",
     "match_id": "273141891",
-    "raw_fixture": "Balwearie High School 2:15 PM Greig Park Blues V KSQ Lightning",
-    "id": "liga6-141"
+    "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Greig Park Blues V KSQ Lightning",
+    "id": "liga6-130"
   },
   {
     "league": "Liga 6",
@@ -10416,7 +10173,20 @@
     "awayTeam": "Crossgates Yellow",
     "match_id": "273141889",
     "raw_fixture": "Beath High School Refurb 3:00 PM Duloch Juniors Reds V Crossgates Yellow",
-    "id": "liga6-142"
+    "id": "liga6-131"
+  },
+  {
+    "league": "Liga 6",
+    "round": 10,
+    "date": "Sat 23rd Jan 2027",
+    "iso_date": "2027-01-23",
+    "venue": "Beath High School",
+    "time": "3:45 PM",
+    "homeTeam": "Bayside Barcas 2017s",
+    "awayTeam": "DACC Whites",
+    "match_id": "273141885",
+    "raw_fixture": "Beath High School 3:45 PM Bayside Barcas 2017s V DACC Whites",
+    "id": "liga6-132"
   },
   {
     "league": "Liga 6",
@@ -10429,7 +10199,7 @@
     "awayTeam": "Blue Brazil 2018",
     "match_id": "273141886",
     "raw_fixture": "Beath High School Refurb 3:45 PM Kelty Hearts V Blue Brazil 2018",
-    "id": "liga6-143"
+    "id": "liga6-133"
   },
   {
     "league": "Liga 6",
@@ -10438,12 +10208,11 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School",
     "time": "9:00 AM",
-    "homeTeam": "Swifts Lightening 2018",
-    "awayTeam": "Tiki Taka Blanco",
-    "match_id": "273141903",
-    "raw_fixture": "Beath High School 9:00 AM Swifts Lightening 2018 V Tiki Taka Blanco",
-    "id": "liga6-144",
-    "updated": "now Swifts Lightening 2018 v Tiki Taka Blanco"
+    "homeTeam": "DACC Whites",
+    "awayTeam": "Futsal Escocia White",
+    "match_id": "273141900",
+    "raw_fixture": "Beath High School 9:00 AM DACC Whites V Futsal Escocia White",
+    "id": "liga6-134"
   },
   {
     "league": "Liga 6",
@@ -10452,50 +10221,38 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School",
     "time": "9:45 AM",
-    "homeTeam": "Blue Brazil 2018",
-    "awayTeam": "Bayside Barcas 2017s",
-    "match_id": "273141895",
-    "raw_fixture": "Beath High School 9:45 AM Blue Brazil 2018 V Bayside Barcas 2017s",
-    "id": "liga6-145"
+    "homeTeam": "Futsal Escocia Turquoise",
+    "awayTeam": "Greig Park Blues",
+    "match_id": "273141892",
+    "raw_fixture": "Beath High School 9:45 AM Futsal Escocia Turquoise V Greig Park Blues",
+    "id": "liga6-135"
   },
   {
     "league": "Liga 6",
     "round": 11,
     "date": "Sat 30th Jan 2027",
     "iso_date": "2027-01-30",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "10:30 AM",
-    "homeTeam": "DACC Whites",
-    "awayTeam": "Futsal Escocia White",
-    "match_id": "273141900",
-    "raw_fixture": "Balwearie High School 10:30 AM DACC Whites V Futsal Escocia White",
-    "id": "liga6-146"
+    "homeTeam": "Swifts Lightening 2018",
+    "awayTeam": "Tiki Taka Blanco",
+    "match_id": "273141903",
+    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Swifts Lightening 2018 V Tiki Taka Blanco",
+    "id": "liga6-136",
+    "updated": "9:00 AM -> 10:30 AM, Beath High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
     "round": 11,
     "date": "Sat 30th Jan 2027",
     "iso_date": "2027-01-30",
-    "venue": "Beath High School Refurb",
-    "time": "11:15 AM",
-    "homeTeam": "Kennoway Star Hearts",
-    "awayTeam": "Swifts Thunder 2018",
-    "match_id": "273141905",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Kennoway Star Hearts V Swifts Thunder 2018",
-    "id": "liga6-147"
-  },
-  {
-    "league": "Liga 6",
-    "round": 11,
-    "date": "Sat 30th Jan 2027",
-    "iso_date": "2027-01-30",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "11:15 AM",
     "homeTeam": "KSQ Thunder",
     "awayTeam": "Templehall Utd Blacks",
     "match_id": "273141901",
-    "raw_fixture": "Balwearie High School 11:15 AM KSQ Thunder V Templehall Utd Blacks",
-    "id": "liga6-148"
+    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM KSQ Thunder V Templehall Utd Blacks",
+    "id": "liga6-137"
   },
   {
     "league": "Liga 6",
@@ -10505,23 +10262,23 @@
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
     "homeTeam": "Cairneyhill Ath Blues",
-    "awayTeam": "Blue Brazil Blue 2019",
+    "awayTeam": "Liga 7 Team",
     "match_id": "273141899",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Cairneyhill Ath Blues V Blue Brazil Blue 2019",
-    "id": "liga6-149"
+    "raw_fixture": "Beath High School Refurb 12:00 PM Cairneyhill Ath Blues V Liga 7 Team",
+    "id": "liga6-138"
   },
   {
     "league": "Liga 6",
     "round": 11,
     "date": "Sat 30th Jan 2027",
     "iso_date": "2027-01-30",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:00 PM",
-    "homeTeam": "KSQ Lightning",
-    "awayTeam": "Swifts Lightnings 2019",
-    "match_id": "273141894",
-    "raw_fixture": "Balwearie High School 12:00 PM KSQ Lightning V Swifts Lightnings 2019",
-    "id": "liga6-150"
+    "homeTeam": "Kennoway Star Hearts",
+    "awayTeam": "Swifts Thunder 2018",
+    "match_id": "273141905",
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Kennoway Star Hearts V Swifts Thunder 2018",
+    "id": "liga6-139"
   },
   {
     "league": "Liga 6",
@@ -10534,21 +10291,21 @@
     "awayTeam": "Kelty Hearts",
     "match_id": "273141896",
     "raw_fixture": "Beath High School Refurb 12:45 PM Crossgates Yellow V Kelty Hearts",
-    "id": "liga6-151"
+    "id": "liga6-140"
   },
   {
     "league": "Liga 6",
     "round": 11,
     "date": "Sat 30th Jan 2027",
     "iso_date": "2027-01-30",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:45 PM",
     "homeTeam": "Tiki Taka Gris",
     "awayTeam": "Duloch Juniors Reds",
     "match_id": "273141893",
-    "raw_fixture": "Balwearie High School 12:45 PM Tiki Taka Gris V Duloch Juniors Reds",
-    "id": "liga6-152",
-    "updated": "now Tiki Taka Gris v Duloch Juniors Reds"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Tiki Taka Gris V Duloch Juniors Reds",
+    "id": "liga6-141",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -10561,46 +10318,34 @@
     "awayTeam": "Crossgates Blue",
     "match_id": "273141898",
     "raw_fixture": "Beath High School Refurb 1:30 PM Rosyth Blacks 2018 V Crossgates Blue",
-    "id": "liga6-153"
+    "id": "liga6-142"
   },
   {
     "league": "Liga 6",
     "round": 11,
     "date": "Sat 30th Jan 2027",
     "iso_date": "2027-01-30",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "1:30 PM",
     "homeTeam": "KSQ Astros",
     "awayTeam": "Tiki Taka Neranja",
     "match_id": "273141904",
-    "raw_fixture": "Balwearie High School 1:30 PM KSQ Astros V Tiki Taka Neranja",
-    "id": "liga6-154"
+    "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM KSQ Astros V Tiki Taka Neranja",
+    "id": "liga6-143",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
     "round": 11,
     "date": "Sat 30th Jan 2027",
     "iso_date": "2027-01-30",
-    "venue": "Beath High School Refurb",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "2:15 PM",
-    "homeTeam": "Duloch Juniors Blacks",
-    "awayTeam": "ABC 2018",
-    "match_id": "273141902",
-    "raw_fixture": "Beath High School Refurb 2:15 PM Duloch Juniors Blacks V ABC 2018",
-    "id": "liga6-155"
-  },
-  {
-    "league": "Liga 6",
-    "round": 11,
-    "date": "Sat 30th Jan 2027",
-    "iso_date": "2027-01-30",
-    "venue": "Balwearie High School",
-    "time": "2:15 PM",
-    "homeTeam": "Futsal Escocia Turquoise",
-    "awayTeam": "Greig Park Blues",
-    "match_id": "273141892",
-    "raw_fixture": "Balwearie High School 2:15 PM Futsal Escocia Turquoise V Greig Park Blues",
-    "id": "liga6-156"
+    "homeTeam": "Glenrothes Strollers",
+    "awayTeam": "Swifts Falcons 2017s",
+    "match_id": "273141906",
+    "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Glenrothes Strollers V Swifts Falcons 2017s",
+    "id": "liga6-144"
   },
   {
     "league": "Liga 6",
@@ -10609,11 +10354,24 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School Refurb",
     "time": "3:00 PM",
-    "homeTeam": "Glenrothes Strollers",
-    "awayTeam": "Swifts Falcons 2017s",
-    "match_id": "273141906",
-    "raw_fixture": "Beath High School Refurb 3:00 PM Glenrothes Strollers V Swifts Falcons 2017s",
-    "id": "liga6-157"
+    "homeTeam": "Blue Brazil 2018",
+    "awayTeam": "Bayside Barcas 2017s",
+    "match_id": "273141895",
+    "raw_fixture": "Beath High School Refurb 3:00 PM Blue Brazil 2018 V Bayside Barcas 2017s",
+    "id": "liga6-145"
+  },
+  {
+    "league": "Liga 6",
+    "round": 11,
+    "date": "Sat 30th Jan 2027",
+    "iso_date": "2027-01-30",
+    "venue": "Beath High School",
+    "time": "3:45 PM",
+    "homeTeam": "KSQ Lightning",
+    "awayTeam": "Swifts Lightnings 2019",
+    "match_id": "273141894",
+    "raw_fixture": "Beath High School 3:45 PM KSQ Lightning V Swifts Lightnings 2019",
+    "id": "liga6-146"
   },
   {
     "league": "Liga 6",
@@ -10626,7 +10384,7 @@
     "awayTeam": "Rosyth Blacks 2017",
     "match_id": "273141897",
     "raw_fixture": "Beath High School Refurb 3:45 PM Duloch Juniors V Rosyth Blacks 2017",
-    "id": "liga6-158"
+    "id": "liga6-147"
   },
   {
     "league": "Liga 6",
@@ -10635,11 +10393,11 @@
     "iso_date": "2027-02-06",
     "venue": "Beath High School",
     "time": "9:00 AM",
-    "homeTeam": "Bayside Barcas 2017s",
-    "awayTeam": "KSQ Lightning",
-    "match_id": "273141909",
-    "raw_fixture": "Beath High School 9:00 AM Bayside Barcas 2017s V KSQ Lightning",
-    "id": "liga6-159"
+    "homeTeam": "Kelty Hearts",
+    "awayTeam": "Futsal Escocia Turquoise",
+    "match_id": "273141917",
+    "raw_fixture": "Beath High School 9:00 AM Kelty Hearts V Futsal Escocia Turquoise",
+    "id": "liga6-148"
   },
   {
     "league": "Liga 6",
@@ -10648,50 +10406,25 @@
     "iso_date": "2027-02-06",
     "venue": "Beath High School",
     "time": "9:45 AM",
-    "homeTeam": "Greig Park Blues",
-    "awayTeam": "Blue Brazil Blue 2019",
-    "match_id": "273141907",
-    "raw_fixture": "Beath High School 9:45 AM Greig Park Blues V Blue Brazil Blue 2019",
-    "id": "liga6-160"
+    "homeTeam": "Futsal Escocia White",
+    "awayTeam": "Blue Brazil 2018",
+    "match_id": "273141915",
+    "raw_fixture": "Beath High School 9:45 AM Futsal Escocia White V Blue Brazil 2018",
+    "id": "liga6-149"
   },
   {
     "league": "Liga 6",
     "round": 12,
     "date": "Sat 6th Feb 2027",
     "iso_date": "2027-02-06",
-    "venue": "Balwearie High School",
-    "time": "10:30 AM",
-    "homeTeam": "Kelty Hearts",
-    "awayTeam": "Futsal Escocia Turquoise",
-    "match_id": "273141917",
-    "raw_fixture": "Balwearie High School 10:30 AM Kelty Hearts V Futsal Escocia Turquoise",
-    "id": "liga6-161"
-  },
-  {
-    "league": "Liga 6",
-    "round": 12,
-    "date": "Sat 6th Feb 2027",
-    "iso_date": "2027-02-06",
-    "venue": "Beath High School Refurb",
-    "time": "11:15 AM",
-    "homeTeam": "ABC 2018",
-    "awayTeam": "Crossgates Blue",
-    "match_id": "273141914",
-    "raw_fixture": "Beath High School Refurb 11:15 AM ABC 2018 V Crossgates Blue",
-    "id": "liga6-162"
-  },
-  {
-    "league": "Liga 6",
-    "round": 12,
-    "date": "Sat 6th Feb 2027",
-    "iso_date": "2027-02-06",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "11:15 AM",
     "homeTeam": "Swifts Lightening 2018",
     "awayTeam": "Tiki Taka Gris",
     "match_id": "273141912",
-    "raw_fixture": "Balwearie High School 11:15 AM Swifts Lightening 2018 V Tiki Taka Gris",
-    "id": "liga6-163"
+    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Swifts Lightening 2018 V Tiki Taka Gris",
+    "id": "liga6-150",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -10700,24 +10433,24 @@
     "iso_date": "2027-02-06",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Rosyth Blacks 2017",
-    "awayTeam": "Kennoway Star Hearts",
-    "match_id": "273141908",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Rosyth Blacks 2017 V Kennoway Star Hearts",
-    "id": "liga6-164"
+    "homeTeam": "Greig Park Blues",
+    "awayTeam": "Liga 7 Team",
+    "match_id": "273141907",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Greig Park Blues V Liga 7 Team",
+    "id": "liga6-151"
   },
   {
     "league": "Liga 6",
     "round": 12,
     "date": "Sat 6th Feb 2027",
     "iso_date": "2027-02-06",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:00 PM",
     "homeTeam": "Swifts Lightnings 2019",
     "awayTeam": "Glenrothes Strollers",
     "match_id": "273141920",
-    "raw_fixture": "Balwearie High School 12:00 PM Swifts Lightnings 2019 V Glenrothes Strollers",
-    "id": "liga6-165"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Swifts Lightnings 2019 V Glenrothes Strollers",
+    "id": "liga6-152"
   },
   {
     "league": "Liga 6",
@@ -10730,20 +10463,21 @@
     "awayTeam": "DACC Whites",
     "match_id": "273141921",
     "raw_fixture": "Beath High School Refurb 12:45 PM Duloch Juniors Blacks V DACC Whites",
-    "id": "liga6-166"
+    "id": "liga6-153"
   },
   {
     "league": "Liga 6",
     "round": 12,
     "date": "Sat 6th Feb 2027",
     "iso_date": "2027-02-06",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:45 PM",
     "homeTeam": "Tiki Taka Neranja",
     "awayTeam": "Crossgates Yellow",
     "match_id": "273141916",
-    "raw_fixture": "Balwearie High School 12:45 PM Tiki Taka Neranja V Crossgates Yellow",
-    "id": "liga6-167"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Tiki Taka Neranja V Crossgates Yellow",
+    "id": "liga6-154",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -10756,20 +10490,20 @@
     "awayTeam": "Duloch Juniors",
     "match_id": "273141911",
     "raw_fixture": "Beath High School Refurb 1:30 PM Duloch Juniors Reds V Duloch Juniors",
-    "id": "liga6-168"
+    "id": "liga6-155"
   },
   {
     "league": "Liga 6",
     "round": 12,
     "date": "Sat 6th Feb 2027",
     "iso_date": "2027-02-06",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "1:30 PM",
     "homeTeam": "Templehall Utd Blacks",
     "awayTeam": "KSQ Astros",
     "match_id": "273141913",
-    "raw_fixture": "Balwearie High School 1:30 PM Templehall Utd Blacks V KSQ Astros",
-    "id": "liga6-169"
+    "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Templehall Utd Blacks V KSQ Astros",
+    "id": "liga6-156"
   },
   {
     "league": "Liga 6",
@@ -10778,25 +10512,25 @@
     "iso_date": "2027-02-06",
     "venue": "Beath High School Refurb",
     "time": "2:15 PM",
-    "homeTeam": "Futsal Escocia White",
-    "awayTeam": "Blue Brazil 2018",
-    "match_id": "273141915",
-    "raw_fixture": "Beath High School Refurb 2:15 PM Futsal Escocia White V Blue Brazil 2018",
-    "id": "liga6-170"
+    "homeTeam": "Rosyth Blacks 2017",
+    "awayTeam": "Kennoway Star Hearts",
+    "match_id": "273141908",
+    "raw_fixture": "Beath High School Refurb 2:15 PM Rosyth Blacks 2017 V Kennoway Star Hearts",
+    "id": "liga6-157"
   },
   {
     "league": "Liga 6",
     "round": 12,
     "date": "Sat 6th Feb 2027",
     "iso_date": "2027-02-06",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "2:15 PM",
     "homeTeam": "Tiki Taka Blanco",
     "awayTeam": "Rosyth Blacks 2018",
     "match_id": "273141918",
-    "raw_fixture": "Balwearie High School 2:15 PM Tiki Taka Blanco V Rosyth Blacks 2018",
-    "id": "liga6-171",
-    "updated": "now Tiki Taka Blanco v Rosyth Blacks 2018"
+    "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Tiki Taka Blanco V Rosyth Blacks 2018",
+    "id": "liga6-158",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -10809,7 +10543,20 @@
     "awayTeam": "KSQ Thunder",
     "match_id": "273141910",
     "raw_fixture": "Beath High School Refurb 3:00 PM Swifts Thunder 2018 V KSQ Thunder",
-    "id": "liga6-172"
+    "id": "liga6-159"
+  },
+  {
+    "league": "Liga 6",
+    "round": 12,
+    "date": "Sat 6th Feb 2027",
+    "iso_date": "2027-02-06",
+    "venue": "Beath High School",
+    "time": "3:45 PM",
+    "homeTeam": "Bayside Barcas 2017s",
+    "awayTeam": "KSQ Lightning",
+    "match_id": "273141909",
+    "raw_fixture": "Beath High School 3:45 PM Bayside Barcas 2017s V KSQ Lightning",
+    "id": "liga6-160"
   },
   {
     "league": "Liga 6",
@@ -10822,7 +10569,7 @@
     "awayTeam": "Cairneyhill Ath Blues",
     "match_id": "273141919",
     "raw_fixture": "Beath High School Refurb 3:45 PM Swifts Falcons 2017s V Cairneyhill Ath Blues",
-    "id": "liga6-173"
+    "id": "liga6-161"
   },
   {
     "league": "Liga 6",
@@ -10831,11 +10578,11 @@
     "iso_date": "2027-02-13",
     "venue": "Beath High School",
     "time": "9:00 AM",
-    "homeTeam": "Crossgates Yellow",
-    "awayTeam": "KSQ Astros",
-    "match_id": "273141922",
-    "raw_fixture": "Beath High School 9:00 AM Crossgates Yellow V KSQ Astros",
-    "id": "liga6-174"
+    "homeTeam": "KSQ Lightning",
+    "awayTeam": "Futsal Escocia White",
+    "match_id": "273141934",
+    "raw_fixture": "Beath High School 9:00 AM KSQ Lightning V Futsal Escocia White",
+    "id": "liga6-162"
   },
   {
     "league": "Liga 6",
@@ -10844,50 +10591,24 @@
     "iso_date": "2027-02-13",
     "venue": "Beath High School",
     "time": "9:45 AM",
-    "homeTeam": "Rosyth Blacks 2018",
-    "awayTeam": "Templehall Utd Blacks",
-    "match_id": "273141927",
-    "raw_fixture": "Beath High School 9:45 AM Rosyth Blacks 2018 V Templehall Utd Blacks",
-    "id": "liga6-175"
+    "homeTeam": "Futsal Escocia Turquoise",
+    "awayTeam": "Bayside Barcas 2017s",
+    "match_id": "273141933",
+    "raw_fixture": "Beath High School 9:45 AM Futsal Escocia Turquoise V Bayside Barcas 2017s",
+    "id": "liga6-163"
   },
   {
     "league": "Liga 6",
     "round": 13,
     "date": "Sat 13th Feb 2027",
     "iso_date": "2027-02-13",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "10:30 AM",
     "homeTeam": "Glenrothes Strollers",
     "awayTeam": "Swifts Lightening 2018",
     "match_id": "273141936",
-    "raw_fixture": "Balwearie High School 10:30 AM Glenrothes Strollers V Swifts Lightening 2018",
-    "id": "liga6-176"
-  },
-  {
-    "league": "Liga 6",
-    "round": 13,
-    "date": "Sat 13th Feb 2027",
-    "iso_date": "2027-02-13",
-    "venue": "Beath High School Refurb",
-    "time": "11:15 AM",
-    "homeTeam": "KSQ Lightning",
-    "awayTeam": "Futsal Escocia White",
-    "match_id": "273141934",
-    "raw_fixture": "Beath High School Refurb 11:15 AM KSQ Lightning V Futsal Escocia White",
-    "id": "liga6-177"
-  },
-  {
-    "league": "Liga 6",
-    "round": 13,
-    "date": "Sat 13th Feb 2027",
-    "iso_date": "2027-02-13",
-    "venue": "Balwearie High School",
-    "time": "11:15 AM",
-    "homeTeam": "ABC 2018",
-    "awayTeam": "Greig Park Blues",
-    "match_id": "273141928",
-    "raw_fixture": "Balwearie High School 11:15 AM ABC 2018 V Greig Park Blues",
-    "id": "liga6-178"
+    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Glenrothes Strollers V Swifts Lightening 2018",
+    "id": "liga6-164"
   },
   {
     "league": "Liga 6",
@@ -10896,25 +10617,25 @@
     "iso_date": "2027-02-13",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Blue Brazil 2018",
-    "awayTeam": "Duloch Juniors",
-    "match_id": "273141926",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Blue Brazil 2018 V Duloch Juniors",
-    "id": "liga6-179"
+    "homeTeam": "Crossgates Blue",
+    "awayTeam": "Liga 7 Team",
+    "match_id": "273141924",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Crossgates Blue V Liga 7 Team",
+    "id": "liga6-165"
   },
   {
     "league": "Liga 6",
     "round": 13,
     "date": "Sat 13th Feb 2027",
     "iso_date": "2027-02-13",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:00 PM",
     "homeTeam": "KSQ Thunder",
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273141923",
-    "raw_fixture": "Balwearie High School 12:00 PM KSQ Thunder V Tiki Taka Blanco",
-    "id": "liga6-180",
-    "updated": "now KSQ Thunder v Tiki Taka Blanco"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM KSQ Thunder V Tiki Taka Blanco",
+    "id": "liga6-166",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -10927,20 +10648,21 @@
     "awayTeam": "Swifts Falcons 2017s",
     "match_id": "273141935",
     "raw_fixture": "Beath High School Refurb 12:45 PM Duloch Juniors Blacks V Swifts Falcons 2017s",
-    "id": "liga6-181"
+    "id": "liga6-167"
   },
   {
     "league": "Liga 6",
     "round": 13,
     "date": "Sat 13th Feb 2027",
     "iso_date": "2027-02-13",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:45 PM",
     "homeTeam": "Tiki Taka Gris",
     "awayTeam": "Tiki Taka Neranja",
     "match_id": "273141925",
-    "raw_fixture": "Balwearie High School 12:45 PM Tiki Taka Gris V Tiki Taka Neranja",
-    "id": "liga6-182"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Tiki Taka Gris V Tiki Taka Neranja",
+    "id": "liga6-168",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -10953,20 +10675,20 @@
     "awayTeam": "Duloch Juniors Reds",
     "match_id": "273141931",
     "raw_fixture": "Beath High School Refurb 1:30 PM Cairneyhill Ath Blues V Duloch Juniors Reds",
-    "id": "liga6-183"
+    "id": "liga6-169"
   },
   {
     "league": "Liga 6",
     "round": 13,
     "date": "Sat 13th Feb 2027",
     "iso_date": "2027-02-13",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "1:30 PM",
-    "homeTeam": "Futsal Escocia Turquoise",
-    "awayTeam": "Bayside Barcas 2017s",
-    "match_id": "273141933",
-    "raw_fixture": "Balwearie High School 1:30 PM Futsal Escocia Turquoise V Bayside Barcas 2017s",
-    "id": "liga6-184"
+    "homeTeam": "Rosyth Blacks 2018",
+    "awayTeam": "Templehall Utd Blacks",
+    "match_id": "273141927",
+    "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Rosyth Blacks 2018 V Templehall Utd Blacks",
+    "id": "liga6-170"
   },
   {
     "league": "Liga 6",
@@ -10975,24 +10697,24 @@
     "iso_date": "2027-02-13",
     "venue": "Beath High School Refurb",
     "time": "2:15 PM",
-    "homeTeam": "DACC Whites",
-    "awayTeam": "Kennoway Star Hearts",
-    "match_id": "273141929",
-    "raw_fixture": "Beath High School Refurb 2:15 PM DACC Whites V Kennoway Star Hearts",
-    "id": "liga6-185"
+    "homeTeam": "Blue Brazil 2018",
+    "awayTeam": "Duloch Juniors",
+    "match_id": "273141926",
+    "raw_fixture": "Beath High School Refurb 2:15 PM Blue Brazil 2018 V Duloch Juniors",
+    "id": "liga6-171"
   },
   {
     "league": "Liga 6",
     "round": 13,
     "date": "Sat 13th Feb 2027",
     "iso_date": "2027-02-13",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "2:15 PM",
-    "homeTeam": "Crossgates Blue",
-    "awayTeam": "Blue Brazil Blue 2019",
-    "match_id": "273141924",
-    "raw_fixture": "Balwearie High School 2:15 PM Crossgates Blue V Blue Brazil Blue 2019",
-    "id": "liga6-186"
+    "homeTeam": "DACC Whites",
+    "awayTeam": "Kennoway Star Hearts",
+    "match_id": "273141929",
+    "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM DACC Whites V Kennoway Star Hearts",
+    "id": "liga6-172"
   },
   {
     "league": "Liga 6",
@@ -11005,7 +10727,20 @@
     "awayTeam": "Rosyth Blacks 2017",
     "match_id": "273141932",
     "raw_fixture": "Beath High School Refurb 3:00 PM Swifts Thunder 2018 V Rosyth Blacks 2017",
-    "id": "liga6-187"
+    "id": "liga6-173"
+  },
+  {
+    "league": "Liga 6",
+    "round": 13,
+    "date": "Sat 13th Feb 2027",
+    "iso_date": "2027-02-13",
+    "venue": "Beath High School",
+    "time": "3:45 PM",
+    "homeTeam": "Crossgates Yellow",
+    "awayTeam": "KSQ Astros",
+    "match_id": "273141922",
+    "raw_fixture": "Beath High School 3:45 PM Crossgates Yellow V KSQ Astros",
+    "id": "liga6-174"
   },
   {
     "league": "Liga 6",
@@ -11018,7 +10753,7 @@
     "awayTeam": "Kelty Hearts",
     "match_id": "273141930",
     "raw_fixture": "Beath High School Refurb 3:45 PM Swifts Lightnings 2019 V Kelty Hearts",
-    "id": "liga6-188"
+    "id": "liga6-175"
   },
   {
     "league": "Liga 6",
@@ -11027,11 +10762,11 @@
     "iso_date": "2027-02-20",
     "venue": "Beath High School",
     "time": "9:00 AM",
-    "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "Crossgates Yellow",
-    "match_id": "273141946",
-    "raw_fixture": "Beath High School 9:00 AM Tiki Taka Blanco V Crossgates Yellow",
-    "id": "liga6-189"
+    "homeTeam": "Futsal Escocia White",
+    "awayTeam": "Futsal Escocia Turquoise",
+    "match_id": "273141951",
+    "raw_fixture": "Beath High School 9:00 AM Futsal Escocia White V Futsal Escocia Turquoise",
+    "id": "liga6-176"
   },
   {
     "league": "Liga 6",
@@ -11040,76 +10775,51 @@
     "iso_date": "2027-02-20",
     "venue": "Beath High School",
     "time": "9:45 AM",
-    "homeTeam": "Greig Park Blues",
-    "awayTeam": "KSQ Astros",
-    "match_id": "273141941",
-    "raw_fixture": "Beath High School 9:45 AM Greig Park Blues V KSQ Astros",
-    "id": "liga6-190"
+    "homeTeam": "Bayside Barcas 2017s",
+    "awayTeam": "Swifts Lightnings 2019",
+    "match_id": "273141945",
+    "raw_fixture": "Beath High School 9:45 AM Bayside Barcas 2017s V Swifts Lightnings 2019",
+    "id": "liga6-177"
   },
   {
     "league": "Liga 6",
     "round": 14,
     "date": "Sat 20th Feb 2027",
     "iso_date": "2027-02-20",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "10:30 AM",
     "homeTeam": "Tiki Taka Neranja",
     "awayTeam": "Glenrothes Strollers",
     "match_id": "273141950",
-    "raw_fixture": "Balwearie High School 10:30 AM Tiki Taka Neranja V Glenrothes Strollers",
-    "id": "liga6-191"
+    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Tiki Taka Neranja V Glenrothes Strollers",
+    "id": "liga6-178",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
     "round": 14,
     "date": "Sat 20th Feb 2027",
     "iso_date": "2027-02-20",
-    "venue": "Beath High School Refurb",
-    "time": "11:15 AM",
-    "homeTeam": "Futsal Escocia White",
-    "awayTeam": "Futsal Escocia Turquoise",
-    "match_id": "273141951",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Futsal Escocia White V Futsal Escocia Turquoise",
-    "id": "liga6-192"
-  },
-  {
-    "league": "Liga 6",
-    "round": 14,
-    "date": "Sat 20th Feb 2027",
-    "iso_date": "2027-02-20",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "11:15 AM",
     "homeTeam": "Swifts Falcons 2017s",
     "awayTeam": "Crossgates Blue",
     "match_id": "273141948",
-    "raw_fixture": "Balwearie High School 11:15 AM Swifts Falcons 2017s V Crossgates Blue",
-    "id": "liga6-193"
+    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM Swifts Falcons 2017s V Crossgates Blue",
+    "id": "liga6-179"
   },
   {
     "league": "Liga 6",
     "round": 14,
     "date": "Sat 20th Feb 2027",
     "iso_date": "2027-02-20",
-    "venue": "Beath High School Refurb",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:00 PM",
-    "homeTeam": "Rosyth Blacks 2017",
-    "awayTeam": "Rosyth Blacks 2018",
-    "match_id": "273141940",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Rosyth Blacks 2017 V Rosyth Blacks 2018",
-    "id": "liga6-194"
-  },
-  {
-    "league": "Liga 6",
-    "round": 14,
-    "date": "Sat 20th Feb 2027",
-    "iso_date": "2027-02-20",
-    "venue": "Balwearie High School",
-    "time": "12:00 PM",
-    "homeTeam": "Bayside Barcas 2017s",
-    "awayTeam": "Swifts Lightnings 2019",
-    "match_id": "273141945",
-    "raw_fixture": "Balwearie High School 12:00 PM Bayside Barcas 2017s V Swifts Lightnings 2019",
-    "id": "liga6-195"
+    "homeTeam": "Greig Park Blues",
+    "awayTeam": "KSQ Astros",
+    "match_id": "273141941",
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM Greig Park Blues V KSQ Astros",
+    "id": "liga6-180"
   },
   {
     "league": "Liga 6",
@@ -11122,20 +10832,20 @@
     "awayTeam": "DACC Whites",
     "match_id": "273141943",
     "raw_fixture": "Beath High School Refurb 12:45 PM Swifts Thunder 2018 V DACC Whites",
-    "id": "liga6-196"
+    "id": "liga6-181"
   },
   {
     "league": "Liga 6",
     "round": 14,
     "date": "Sat 20th Feb 2027",
     "iso_date": "2027-02-20",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:45 PM",
-    "homeTeam": "Duloch Juniors",
-    "awayTeam": "KSQ Lightning",
-    "match_id": "273141938",
-    "raw_fixture": "Balwearie High School 12:45 PM Duloch Juniors V KSQ Lightning",
-    "id": "liga6-197"
+    "homeTeam": "Kennoway Star Hearts",
+    "awayTeam": "Blue Brazil 2018",
+    "match_id": "273141949",
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Kennoway Star Hearts V Blue Brazil 2018",
+    "id": "liga6-182"
   },
   {
     "league": "Liga 6",
@@ -11144,24 +10854,25 @@
     "iso_date": "2027-02-20",
     "venue": "Beath High School Refurb",
     "time": "1:30 PM",
-    "homeTeam": "Kennoway Star Hearts",
-    "awayTeam": "Blue Brazil 2018",
-    "match_id": "273141949",
-    "raw_fixture": "Beath High School Refurb 1:30 PM Kennoway Star Hearts V Blue Brazil 2018",
-    "id": "liga6-198"
+    "homeTeam": "Duloch Juniors Reds",
+    "awayTeam": "Duloch Juniors Blacks",
+    "match_id": "273141947",
+    "raw_fixture": "Beath High School Refurb 1:30 PM Duloch Juniors Reds V Duloch Juniors Blacks",
+    "id": "liga6-183"
   },
   {
     "league": "Liga 6",
     "round": 14,
     "date": "Sat 20th Feb 2027",
     "iso_date": "2027-02-20",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "1:30 PM",
     "homeTeam": "Templehall Utd Blacks",
     "awayTeam": "Tiki Taka Gris",
     "match_id": "273141944",
-    "raw_fixture": "Balwearie High School 1:30 PM Templehall Utd Blacks V Tiki Taka Gris",
-    "id": "liga6-199"
+    "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Templehall Utd Blacks V Tiki Taka Gris",
+    "id": "liga6-184",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -11174,20 +10885,21 @@
     "awayTeam": "KSQ Thunder",
     "match_id": "273141942",
     "raw_fixture": "Beath High School Refurb 2:15 PM Kelty Hearts V KSQ Thunder",
-    "id": "liga6-200"
+    "id": "liga6-185"
   },
   {
     "league": "Liga 6",
     "round": 14,
     "date": "Sat 20th Feb 2027",
     "iso_date": "2027-02-20",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "2:15 PM",
-    "homeTeam": "Duloch Juniors Reds",
-    "awayTeam": "Duloch Juniors Blacks",
-    "match_id": "273141947",
-    "raw_fixture": "Balwearie High School 2:15 PM Duloch Juniors Reds V Duloch Juniors Blacks",
-    "id": "liga6-201"
+    "homeTeam": "Tiki Taka Blanco",
+    "awayTeam": "Crossgates Yellow",
+    "match_id": "273141946",
+    "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Tiki Taka Blanco V Crossgates Yellow",
+    "id": "liga6-186",
+    "updated": "9:00 AM -> 2:15 PM, Beath High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -11200,7 +10912,20 @@
     "awayTeam": "Cairneyhill Ath Blues",
     "match_id": "273141937",
     "raw_fixture": "Beath High School Refurb 3:00 PM Swifts Lightening 2018 V Cairneyhill Ath Blues",
-    "id": "liga6-202"
+    "id": "liga6-187"
+  },
+  {
+    "league": "Liga 6",
+    "round": 14,
+    "date": "Sat 20th Feb 2027",
+    "iso_date": "2027-02-20",
+    "venue": "Beath High School",
+    "time": "3:45 PM",
+    "homeTeam": "Duloch Juniors",
+    "awayTeam": "KSQ Lightning",
+    "match_id": "273141938",
+    "raw_fixture": "Beath High School 3:45 PM Duloch Juniors V KSQ Lightning",
+    "id": "liga6-188"
   },
   {
     "league": "Liga 6",
@@ -11209,11 +10934,11 @@
     "iso_date": "2027-02-20",
     "venue": "Beath High School Refurb",
     "time": "3:45 PM",
-    "homeTeam": "Blue Brazil Blue 2019",
-    "awayTeam": "ABC 2018",
-    "match_id": "273141939",
-    "raw_fixture": "Beath High School Refurb 3:45 PM Blue Brazil Blue 2019 V ABC 2018",
-    "id": "liga6-203"
+    "homeTeam": "Rosyth Blacks 2017",
+    "awayTeam": "Rosyth Blacks 2018",
+    "match_id": "273141940",
+    "raw_fixture": "Beath High School Refurb 3:45 PM Rosyth Blacks 2017 V Rosyth Blacks 2018",
+    "id": "liga6-189"
   },
   {
     "league": "Liga 6",
@@ -11222,11 +10947,11 @@
     "iso_date": "2027-02-27",
     "venue": "Beath High School",
     "time": "9:00 AM",
-    "homeTeam": "Rosyth Blacks 2018",
-    "awayTeam": "Blue Brazil Blue 2019",
-    "match_id": "273141959",
-    "raw_fixture": "Beath High School 9:00 AM Rosyth Blacks 2018 V Blue Brazil Blue 2019",
-    "id": "liga6-204"
+    "homeTeam": "Futsal Escocia Turquoise",
+    "awayTeam": "Duloch Juniors",
+    "match_id": "273141953",
+    "raw_fixture": "Beath High School 9:00 AM Futsal Escocia Turquoise V Duloch Juniors",
+    "id": "liga6-190"
   },
   {
     "league": "Liga 6",
@@ -11235,102 +10960,77 @@
     "iso_date": "2027-02-27",
     "venue": "Beath High School",
     "time": "9:45 AM",
-    "homeTeam": "ABC 2018",
-    "awayTeam": "Swifts Falcons 2017s",
-    "match_id": "273141956",
-    "raw_fixture": "Beath High School 9:45 AM ABC 2018 V Swifts Falcons 2017s",
-    "id": "liga6-205"
-  },
-  {
-    "league": "Liga 6",
-    "round": 15,
-    "date": "Sat 27th Feb 2027",
-    "iso_date": "2027-02-27",
-    "venue": "Balwearie High School",
-    "time": "10:30 AM",
-    "homeTeam": "KSQ Thunder",
-    "awayTeam": "Bayside Barcas 2017s",
-    "match_id": "273141952",
-    "raw_fixture": "Balwearie High School 10:30 AM KSQ Thunder V Bayside Barcas 2017s",
-    "id": "liga6-206"
-  },
-  {
-    "league": "Liga 6",
-    "round": 15,
-    "date": "Sat 27th Feb 2027",
-    "iso_date": "2027-02-27",
-    "venue": "Beath High School Refurb",
-    "time": "11:15 AM",
-    "homeTeam": "Futsal Escocia Turquoise",
-    "awayTeam": "Duloch Juniors",
-    "match_id": "273141953",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Futsal Escocia Turquoise V Duloch Juniors",
-    "id": "liga6-207"
-  },
-  {
-    "league": "Liga 6",
-    "round": 15,
-    "date": "Sat 27th Feb 2027",
-    "iso_date": "2027-02-27",
-    "venue": "Balwearie High School",
-    "time": "11:15 AM",
-    "homeTeam": "Glenrothes Strollers",
-    "awayTeam": "Templehall Utd Blacks",
-    "match_id": "273141966",
-    "raw_fixture": "Balwearie High School 11:15 AM Glenrothes Strollers V Templehall Utd Blacks",
-    "id": "liga6-208"
-  },
-  {
-    "league": "Liga 6",
-    "round": 15,
-    "date": "Sat 27th Feb 2027",
-    "iso_date": "2027-02-27",
-    "venue": "Beath High School Refurb",
-    "time": "12:00 PM",
-    "homeTeam": "DACC Whites",
-    "awayTeam": "Rosyth Blacks 2017",
-    "match_id": "273141954",
-    "raw_fixture": "Beath High School Refurb 12:00 PM DACC Whites V Rosyth Blacks 2017",
-    "id": "liga6-209"
-  },
-  {
-    "league": "Liga 6",
-    "round": 15,
-    "date": "Sat 27th Feb 2027",
-    "iso_date": "2027-02-27",
-    "venue": "Balwearie High School",
-    "time": "12:00 PM",
-    "homeTeam": "KSQ Astros",
-    "awayTeam": "Kelty Hearts",
-    "match_id": "273141964",
-    "raw_fixture": "Balwearie High School 12:00 PM KSQ Astros V Kelty Hearts",
-    "id": "liga6-210"
-  },
-  {
-    "league": "Liga 6",
-    "round": 15,
-    "date": "Sat 27th Feb 2027",
-    "iso_date": "2027-02-27",
-    "venue": "Beath High School Refurb",
-    "time": "12:45 PM",
     "homeTeam": "Swifts Lightnings 2019",
     "awayTeam": "Futsal Escocia White",
     "match_id": "273141955",
-    "raw_fixture": "Beath High School Refurb 12:45 PM Swifts Lightnings 2019 V Futsal Escocia White",
-    "id": "liga6-211"
+    "raw_fixture": "Beath High School 9:45 AM Swifts Lightnings 2019 V Futsal Escocia White",
+    "id": "liga6-191"
   },
   {
     "league": "Liga 6",
     "round": 15,
     "date": "Sat 27th Feb 2027",
     "iso_date": "2027-02-27",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
+    "time": "10:30 AM",
+    "homeTeam": "Glenrothes Strollers",
+    "awayTeam": "Templehall Utd Blacks",
+    "match_id": "273141966",
+    "raw_fixture": "Auchmuty High School, Glenrothes 10:30 AM Glenrothes Strollers V Templehall Utd Blacks",
+    "id": "liga6-192"
+  },
+  {
+    "league": "Liga 6",
+    "round": 15,
+    "date": "Sat 27th Feb 2027",
+    "iso_date": "2027-02-27",
+    "venue": "Auchmuty High School, Glenrothes",
+    "time": "11:15 AM",
+    "homeTeam": "KSQ Thunder",
+    "awayTeam": "Bayside Barcas 2017s",
+    "match_id": "273141952",
+    "raw_fixture": "Auchmuty High School, Glenrothes 11:15 AM KSQ Thunder V Bayside Barcas 2017s",
+    "id": "liga6-193"
+  },
+  {
+    "league": "Liga 6",
+    "round": 15,
+    "date": "Sat 27th Feb 2027",
+    "iso_date": "2027-02-27",
+    "venue": "Beath High School Refurb",
+    "time": "12:00 PM",
+    "homeTeam": "Rosyth Blacks 2018",
+    "awayTeam": "Liga 7 Team",
+    "match_id": "273141959",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Rosyth Blacks 2018 V Liga 7 Team",
+    "id": "liga6-194"
+  },
+  {
+    "league": "Liga 6",
+    "round": 15,
+    "date": "Sat 27th Feb 2027",
+    "iso_date": "2027-02-27",
+    "venue": "Auchmuty High School, Glenrothes",
+    "time": "12:00 PM",
+    "homeTeam": "KSQ Lightning",
+    "awayTeam": "Kennoway Star Hearts",
+    "match_id": "273141963",
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:00 PM KSQ Lightning V Kennoway Star Hearts",
+    "id": "liga6-195"
+  },
+  {
+    "league": "Liga 6",
+    "round": 15,
+    "date": "Sat 27th Feb 2027",
+    "iso_date": "2027-02-27",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "12:45 PM",
     "homeTeam": "Cairneyhill Ath Blues",
     "awayTeam": "Tiki Taka Neranja",
     "match_id": "273141962",
-    "raw_fixture": "Balwearie High School 12:45 PM Cairneyhill Ath Blues V Tiki Taka Neranja",
-    "id": "liga6-212"
+    "raw_fixture": "Auchmuty High School, Glenrothes 12:45 PM Cairneyhill Ath Blues V Tiki Taka Neranja",
+    "id": "liga6-196",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -11343,20 +11043,21 @@
     "awayTeam": "Duloch Juniors Reds",
     "match_id": "273141960",
     "raw_fixture": "Beath High School Refurb 1:30 PM Crossgates Blue V Duloch Juniors Reds",
-    "id": "liga6-213"
+    "id": "liga6-197"
   },
   {
     "league": "Liga 6",
     "round": 15,
     "date": "Sat 27th Feb 2027",
     "iso_date": "2027-02-27",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "1:30 PM",
     "homeTeam": "Tiki Taka Gris",
     "awayTeam": "Tiki Taka Blanco",
     "match_id": "273141961",
-    "raw_fixture": "Balwearie High School 1:30 PM Tiki Taka Gris V Tiki Taka Blanco",
-    "id": "liga6-214"
+    "raw_fixture": "Auchmuty High School, Glenrothes 1:30 PM Tiki Taka Gris V Tiki Taka Blanco",
+    "id": "liga6-198",
+    "updated": "Balwearie High School -> Auchmuty High School, Glenrothes"
   },
   {
     "league": "Liga 6",
@@ -11369,20 +11070,20 @@
     "awayTeam": "Swifts Thunder 2018",
     "match_id": "273141965",
     "raw_fixture": "Beath High School Refurb 2:15 PM Blue Brazil 2018 V Swifts Thunder 2018",
-    "id": "liga6-215"
+    "id": "liga6-199"
   },
   {
     "league": "Liga 6",
     "round": 15,
     "date": "Sat 27th Feb 2027",
     "iso_date": "2027-02-27",
-    "venue": "Balwearie High School",
+    "venue": "Auchmuty High School, Glenrothes",
     "time": "2:15 PM",
     "homeTeam": "Crossgates Yellow",
     "awayTeam": "Greig Park Blues",
     "match_id": "273141958",
-    "raw_fixture": "Balwearie High School 2:15 PM Crossgates Yellow V Greig Park Blues",
-    "id": "liga6-216"
+    "raw_fixture": "Auchmuty High School, Glenrothes 2:15 PM Crossgates Yellow V Greig Park Blues",
+    "id": "liga6-200"
   },
   {
     "league": "Liga 6",
@@ -11391,11 +11092,24 @@
     "iso_date": "2027-02-27",
     "venue": "Beath High School Refurb",
     "time": "3:00 PM",
-    "homeTeam": "KSQ Lightning",
-    "awayTeam": "Kennoway Star Hearts",
-    "match_id": "273141963",
-    "raw_fixture": "Beath High School Refurb 3:00 PM KSQ Lightning V Kennoway Star Hearts",
-    "id": "liga6-217"
+    "homeTeam": "KSQ Astros",
+    "awayTeam": "Kelty Hearts",
+    "match_id": "273141964",
+    "raw_fixture": "Beath High School Refurb 3:00 PM KSQ Astros V Kelty Hearts",
+    "id": "liga6-201"
+  },
+  {
+    "league": "Liga 6",
+    "round": 15,
+    "date": "Sat 27th Feb 2027",
+    "iso_date": "2027-02-27",
+    "venue": "Beath High School",
+    "time": "3:45 PM",
+    "homeTeam": "DACC Whites",
+    "awayTeam": "Rosyth Blacks 2017",
+    "match_id": "273141954",
+    "raw_fixture": "Beath High School 3:45 PM DACC Whites V Rosyth Blacks 2017",
+    "id": "liga6-202"
   },
   {
     "league": "Liga 6",
@@ -11408,7 +11122,7 @@
     "awayTeam": "Swifts Lightening 2018",
     "match_id": "273141957",
     "raw_fixture": "Beath High School Refurb 3:45 PM Duloch Juniors Blacks V Swifts Lightening 2018",
-    "id": "liga6-218"
+    "id": "liga6-203"
   },
   {
     "league": "Liga 7",
@@ -11417,10 +11131,10 @@
     "iso_date": "2027-01-09",
     "venue": "Beath High School Refurb",
     "time": "9:00 AM",
-    "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "Swifts Tornadoes",
-    "match_id": "276493374",
-    "raw_fixture": "Beath High School Refurb 9:00 AM Tiki Taka Blanco V Swifts Tornadoes",
+    "homeTeam": "KSQ 2018 Rapids",
+    "awayTeam": "Futsal Escocia",
+    "match_id": "276493372",
+    "raw_fixture": "Beath High School Refurb 9:00 AM KSQ 2018 Rapids V Futsal Escocia",
     "id": "liga7-1"
   },
   {
@@ -11430,10 +11144,10 @@
     "iso_date": "2027-01-09",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:00 AM",
-    "homeTeam": "KSQ 2018 Rapids",
-    "awayTeam": "Futsal Escocia",
-    "match_id": "276493372",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM KSQ 2018 Rapids V Futsal Escocia",
+    "homeTeam": "Tiki Taka Blanco",
+    "awayTeam": "Swifts Tornadoes",
+    "match_id": "276493374",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Tiki Taka Blanco V Swifts Tornadoes",
     "id": "liga7-2"
   },
   {
@@ -11456,10 +11170,10 @@
     "iso_date": "2027-01-09",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:45 AM",
-    "homeTeam": "Duloch Juniors United",
-    "awayTeam": "Spare",
-    "match_id": "276493369",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Duloch Juniors United V Spare",
+    "homeTeam": "Raith Rovers CC",
+    "awayTeam": "Duloch Juniors City",
+    "match_id": "276493373",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Raith Rovers CC V Duloch Juniors City",
     "id": "liga7-4"
   },
   {
@@ -11495,10 +11209,10 @@
     "iso_date": "2027-01-09",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Raith Rovers CC",
-    "awayTeam": "Duloch Juniors City",
-    "match_id": "276493373",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Raith Rovers CC V Duloch Juniors City",
+    "homeTeam": "Duloch Juniors United",
+    "awayTeam": "Liga 6 Team",
+    "match_id": "276493369",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Duloch Juniors United V Liga 6 Team",
     "id": "liga7-7"
   },
   {
@@ -11508,10 +11222,10 @@
     "iso_date": "2027-01-16",
     "venue": "Beath High School Refurb",
     "time": "9:00 AM",
-    "homeTeam": "Kennoway Star Hearts 2019's B",
-    "awayTeam": "Raith Rovers CC",
-    "match_id": "276493377",
-    "raw_fixture": "Beath High School Refurb 9:00 AM Kennoway Star Hearts 2019's B V Raith Rovers CC",
+    "homeTeam": "Tiki Taka Blanco",
+    "awayTeam": "Futsal Escocia",
+    "match_id": "276493380",
+    "raw_fixture": "Beath High School Refurb 9:00 AM Tiki Taka Blanco V Futsal Escocia",
     "id": "liga7-8"
   },
   {
@@ -11521,10 +11235,10 @@
     "iso_date": "2027-01-16",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:00 AM",
-    "homeTeam": "Spare",
-    "awayTeam": "Tiki Taka Negra",
-    "match_id": "276493381",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Spare V Tiki Taka Negra",
+    "homeTeam": "Bayside Girls 2018s",
+    "awayTeam": "KSQ Knights",
+    "match_id": "276493378",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Bayside Girls 2018s V KSQ Knights",
     "id": "liga7-9"
   },
   {
@@ -11534,10 +11248,10 @@
     "iso_date": "2027-01-16",
     "venue": "Beath High School Refurb",
     "time": "9:45 AM",
-    "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "Futsal Escocia",
-    "match_id": "276493380",
-    "raw_fixture": "Beath High School Refurb 9:45 AM Tiki Taka Blanco V Futsal Escocia",
+    "homeTeam": "Kennoway Star Hearts 2019's B",
+    "awayTeam": "Raith Rovers CC",
+    "match_id": "276493377",
+    "raw_fixture": "Beath High School Refurb 9:45 AM Kennoway Star Hearts 2019's B V Raith Rovers CC",
     "id": "liga7-10"
   },
   {
@@ -11586,10 +11300,10 @@
     "iso_date": "2027-01-16",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Bayside Girls 2018s",
-    "awayTeam": "KSQ Knights",
-    "match_id": "276493378",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Bayside Girls 2018s V KSQ Knights",
+    "homeTeam": "Liga 6 Team",
+    "awayTeam": "Tiki Taka Negra",
+    "match_id": "276493381",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Liga 6 Team V Tiki Taka Negra",
     "id": "liga7-14"
   },
   {
@@ -11599,10 +11313,10 @@
     "iso_date": "2027-01-23",
     "venue": "Beath High School Refurb",
     "time": "9:00 AM",
-    "homeTeam": "Spare",
-    "awayTeam": "Kennoway Star Hearts 2019's B",
-    "match_id": "276493383",
-    "raw_fixture": "Beath High School Refurb 9:00 AM Spare V Kennoway Star Hearts 2019's B",
+    "homeTeam": "Rosyth Reds 2018s",
+    "awayTeam": "Futsal Escocia",
+    "match_id": "276493385",
+    "raw_fixture": "Beath High School Refurb 9:00 AM Rosyth Reds 2018s V Futsal Escocia",
     "id": "liga7-15"
   },
   {
@@ -11612,10 +11326,10 @@
     "iso_date": "2027-01-23",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:00 AM",
-    "homeTeam": "Swifts Typhoons",
-    "awayTeam": "KSQ 2018 Rapids",
-    "match_id": "276493387",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Swifts Typhoons V KSQ 2018 Rapids",
+    "homeTeam": "Tiki Taka Negra",
+    "awayTeam": "KSQ Knights",
+    "match_id": "276493389",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Tiki Taka Negra V KSQ Knights",
     "id": "liga7-16"
   },
   {
@@ -11625,10 +11339,10 @@
     "iso_date": "2027-01-23",
     "venue": "Beath High School Refurb",
     "time": "9:45 AM",
-    "homeTeam": "Duloch Juniors United",
-    "awayTeam": "Tiki Taka Blanco",
-    "match_id": "276493384",
-    "raw_fixture": "Beath High School Refurb 9:45 AM Duloch Juniors United V Tiki Taka Blanco",
+    "homeTeam": "Duloch Juniors City",
+    "awayTeam": "Bayside Girls 2018s",
+    "match_id": "276493386",
+    "raw_fixture": "Beath High School Refurb 9:45 AM Duloch Juniors City V Bayside Girls 2018s",
     "id": "liga7-17"
   },
   {
@@ -11638,10 +11352,10 @@
     "iso_date": "2027-01-23",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:45 AM",
-    "homeTeam": "Duloch Juniors City",
-    "awayTeam": "Bayside Girls 2018s",
-    "match_id": "276493386",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Duloch Juniors City V Bayside Girls 2018s",
+    "homeTeam": "Duloch Juniors United",
+    "awayTeam": "Tiki Taka Blanco",
+    "match_id": "276493384",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Duloch Juniors United V Tiki Taka Blanco",
     "id": "liga7-18"
   },
   {
@@ -11664,10 +11378,10 @@
     "iso_date": "2027-01-23",
     "venue": "Beath High School Refurb",
     "time": "11:15 AM",
-    "homeTeam": "Tiki Taka Negra",
-    "awayTeam": "KSQ Knights",
-    "match_id": "276493389",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Tiki Taka Negra V KSQ Knights",
+    "homeTeam": "Swifts Typhoons",
+    "awayTeam": "KSQ 2018 Rapids",
+    "match_id": "276493387",
+    "raw_fixture": "Beath High School Refurb 11:15 AM Swifts Typhoons V KSQ 2018 Rapids",
     "id": "liga7-20"
   },
   {
@@ -11677,10 +11391,10 @@
     "iso_date": "2027-01-23",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Rosyth Reds 2018s",
-    "awayTeam": "Futsal Escocia",
-    "match_id": "276493385",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Rosyth Reds 2018s V Futsal Escocia",
+    "homeTeam": "Liga 6 Team",
+    "awayTeam": "Kennoway Star Hearts 2019's B",
+    "match_id": "276493383",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Liga 6 Team V Kennoway Star Hearts 2019's B",
     "id": "liga7-21"
   },
   {
@@ -11690,10 +11404,10 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School Refurb",
     "time": "9:00 AM",
-    "homeTeam": "Rosyth Reds 2018s",
-    "awayTeam": "Duloch Juniors United",
-    "match_id": "276493391",
-    "raw_fixture": "Beath High School Refurb 9:00 AM Rosyth Reds 2018s V Duloch Juniors United",
+    "homeTeam": "Futsal Escocia",
+    "awayTeam": "Raith Rovers CC",
+    "match_id": "276493390",
+    "raw_fixture": "Beath High School Refurb 9:00 AM Futsal Escocia V Raith Rovers CC",
     "id": "liga7-22"
   },
   {
@@ -11703,10 +11417,10 @@
     "iso_date": "2027-01-30",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:00 AM",
-    "homeTeam": "KSQ Knights",
-    "awayTeam": "Duloch Juniors City",
-    "match_id": "276493393",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM KSQ Knights V Duloch Juniors City",
+    "homeTeam": "Tiki Taka Blanco",
+    "awayTeam": "Swifts Typhoons",
+    "match_id": "276493396",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Tiki Taka Blanco V Swifts Typhoons",
     "id": "liga7-23"
   },
   {
@@ -11716,10 +11430,10 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School Refurb",
     "time": "9:45 AM",
-    "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "Swifts Typhoons",
-    "match_id": "276493396",
-    "raw_fixture": "Beath High School Refurb 9:45 AM Tiki Taka Blanco V Swifts Typhoons",
+    "homeTeam": "KSQ Knights",
+    "awayTeam": "Duloch Juniors City",
+    "match_id": "276493393",
+    "raw_fixture": "Beath High School Refurb 9:45 AM KSQ Knights V Duloch Juniors City",
     "id": "liga7-24"
   },
   {
@@ -11729,10 +11443,10 @@
     "iso_date": "2027-01-30",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:45 AM",
-    "homeTeam": "Swifts Tornadoes",
-    "awayTeam": "Spare",
-    "match_id": "276493395",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Swifts Tornadoes V Spare",
+    "homeTeam": "Kennoway Star Hearts 2019's B",
+    "awayTeam": "Tiki Taka Negra",
+    "match_id": "276493392",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Kennoway Star Hearts 2019's B V Tiki Taka Negra",
     "id": "liga7-25"
   },
   {
@@ -11742,10 +11456,10 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School Refurb",
     "time": "10:30 AM",
-    "homeTeam": "Futsal Escocia",
-    "awayTeam": "Raith Rovers CC",
-    "match_id": "276493390",
-    "raw_fixture": "Beath High School Refurb 10:30 AM Futsal Escocia V Raith Rovers CC",
+    "homeTeam": "Rosyth Reds 2018s",
+    "awayTeam": "Duloch Juniors United",
+    "match_id": "276493391",
+    "raw_fixture": "Beath High School Refurb 10:30 AM Rosyth Reds 2018s V Duloch Juniors United",
     "id": "liga7-26"
   },
   {
@@ -11755,10 +11469,10 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School Refurb",
     "time": "11:15 AM",
-    "homeTeam": "Kennoway Star Hearts 2019's B",
-    "awayTeam": "Tiki Taka Negra",
-    "match_id": "276493392",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Kennoway Star Hearts 2019's B V Tiki Taka Negra",
+    "homeTeam": "KSQ 2018 Rapids",
+    "awayTeam": "Bayside Girls 2018s",
+    "match_id": "276493394",
+    "raw_fixture": "Beath High School Refurb 11:15 AM KSQ 2018 Rapids V Bayside Girls 2018s",
     "id": "liga7-27"
   },
   {
@@ -11768,10 +11482,10 @@
     "iso_date": "2027-01-30",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "KSQ 2018 Rapids",
-    "awayTeam": "Bayside Girls 2018s",
-    "match_id": "276493394",
-    "raw_fixture": "Beath High School Refurb 12:00 PM KSQ 2018 Rapids V Bayside Girls 2018s",
+    "homeTeam": "Swifts Tornadoes",
+    "awayTeam": "Liga 6 Team",
+    "match_id": "276493395",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Swifts Tornadoes V Liga 6 Team",
     "id": "liga7-28"
   },
   {
@@ -11781,10 +11495,10 @@
     "iso_date": "2027-02-06",
     "venue": "Beath High School Refurb",
     "time": "9:00 AM",
-    "homeTeam": "Swifts Typhoons",
-    "awayTeam": "Rosyth Reds 2018s",
-    "match_id": "276493397",
-    "raw_fixture": "Beath High School Refurb 9:00 AM Swifts Typhoons V Rosyth Reds 2018s",
+    "homeTeam": "KSQ Knights",
+    "awayTeam": "KSQ 2018 Rapids",
+    "match_id": "276493398",
+    "raw_fixture": "Beath High School Refurb 9:00 AM KSQ Knights V KSQ 2018 Rapids",
     "id": "liga7-29"
   },
   {
@@ -11794,10 +11508,10 @@
     "iso_date": "2027-02-06",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:00 AM",
-    "homeTeam": "KSQ Knights",
-    "awayTeam": "KSQ 2018 Rapids",
-    "match_id": "276493398",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM KSQ Knights V KSQ 2018 Rapids",
+    "homeTeam": "Tiki Taka Negra",
+    "awayTeam": "Duloch Juniors City",
+    "match_id": "276493399",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Tiki Taka Negra V Duloch Juniors City",
     "id": "liga7-30"
   },
   {
@@ -11807,10 +11521,10 @@
     "iso_date": "2027-02-06",
     "venue": "Beath High School Refurb",
     "time": "9:45 AM",
-    "homeTeam": "Bayside Girls 2018s",
-    "awayTeam": "Tiki Taka Blanco",
-    "match_id": "276493400",
-    "raw_fixture": "Beath High School Refurb 9:45 AM Bayside Girls 2018s V Tiki Taka Blanco",
+    "homeTeam": "Duloch Juniors United",
+    "awayTeam": "Raith Rovers CC",
+    "match_id": "276493401",
+    "raw_fixture": "Beath High School Refurb 9:45 AM Duloch Juniors United V Raith Rovers CC",
     "id": "liga7-31"
   },
   {
@@ -11820,10 +11534,10 @@
     "iso_date": "2027-02-06",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:45 AM",
-    "homeTeam": "Duloch Juniors United",
-    "awayTeam": "Raith Rovers CC",
-    "match_id": "276493401",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Duloch Juniors United V Raith Rovers CC",
+    "homeTeam": "Bayside Girls 2018s",
+    "awayTeam": "Tiki Taka Blanco",
+    "match_id": "276493400",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Bayside Girls 2018s V Tiki Taka Blanco",
     "id": "liga7-32"
   },
   {
@@ -11833,10 +11547,10 @@
     "iso_date": "2027-02-06",
     "venue": "Beath High School Refurb",
     "time": "10:30 AM",
-    "homeTeam": "Futsal Escocia",
-    "awayTeam": "Spare",
-    "match_id": "276493402",
-    "raw_fixture": "Beath High School Refurb 10:30 AM Futsal Escocia V Spare",
+    "homeTeam": "Swifts Tornadoes",
+    "awayTeam": "Kennoway Star Hearts 2019's B",
+    "match_id": "276493403",
+    "raw_fixture": "Beath High School Refurb 10:30 AM Swifts Tornadoes V Kennoway Star Hearts 2019's B",
     "id": "liga7-33"
   },
   {
@@ -11846,10 +11560,10 @@
     "iso_date": "2027-02-06",
     "venue": "Beath High School Refurb",
     "time": "11:15 AM",
-    "homeTeam": "Tiki Taka Negra",
-    "awayTeam": "Duloch Juniors City",
-    "match_id": "276493399",
-    "raw_fixture": "Beath High School Refurb 11:15 AM Tiki Taka Negra V Duloch Juniors City",
+    "homeTeam": "Swifts Typhoons",
+    "awayTeam": "Rosyth Reds 2018s",
+    "match_id": "276493397",
+    "raw_fixture": "Beath High School Refurb 11:15 AM Swifts Typhoons V Rosyth Reds 2018s",
     "id": "liga7-34"
   },
   {
@@ -11859,10 +11573,10 @@
     "iso_date": "2027-02-06",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Swifts Tornadoes",
-    "awayTeam": "Kennoway Star Hearts 2019's B",
-    "match_id": "276493403",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Swifts Tornadoes V Kennoway Star Hearts 2019's B",
+    "homeTeam": "Futsal Escocia",
+    "awayTeam": "Liga 6 Team",
+    "match_id": "276493402",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Futsal Escocia V Liga 6 Team",
     "id": "liga7-35"
   },
   {
@@ -11872,10 +11586,10 @@
     "iso_date": "2027-02-13",
     "venue": "Beath High School Refurb",
     "time": "9:00 AM",
-    "homeTeam": "KSQ 2018 Rapids",
-    "awayTeam": "Duloch Juniors City",
-    "match_id": "276493404",
-    "raw_fixture": "Beath High School Refurb 9:00 AM KSQ 2018 Rapids V Duloch Juniors City",
+    "homeTeam": "Kennoway Star Hearts 2019's B",
+    "awayTeam": "Futsal Escocia",
+    "match_id": "276493410",
+    "raw_fixture": "Beath High School Refurb 9:00 AM Kennoway Star Hearts 2019's B V Futsal Escocia",
     "id": "liga7-36"
   },
   {
@@ -11885,10 +11599,10 @@
     "iso_date": "2027-02-13",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:00 AM",
-    "homeTeam": "KSQ Knights",
-    "awayTeam": "Tiki Taka Blanco",
-    "match_id": "276493405",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM KSQ Knights V Tiki Taka Blanco",
+    "homeTeam": "Swifts Tornadoes",
+    "awayTeam": "Tiki Taka Negra",
+    "match_id": "276493407",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Swifts Tornadoes V Tiki Taka Negra",
     "id": "liga7-37"
   },
   {
@@ -11898,10 +11612,10 @@
     "iso_date": "2027-02-13",
     "venue": "Beath High School Refurb",
     "time": "9:45 AM",
-    "homeTeam": "Swifts Tornadoes",
-    "awayTeam": "Tiki Taka Negra",
-    "match_id": "276493407",
-    "raw_fixture": "Beath High School Refurb 9:45 AM Swifts Tornadoes V Tiki Taka Negra",
+    "homeTeam": "KSQ 2018 Rapids",
+    "awayTeam": "Duloch Juniors City",
+    "match_id": "276493404",
+    "raw_fixture": "Beath High School Refurb 9:45 AM KSQ 2018 Rapids V Duloch Juniors City",
     "id": "liga7-38"
   },
   {
@@ -11911,10 +11625,10 @@
     "iso_date": "2027-02-13",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:45 AM",
-    "homeTeam": "Kennoway Star Hearts 2019's B",
-    "awayTeam": "Futsal Escocia",
-    "match_id": "276493410",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Kennoway Star Hearts 2019's B V Futsal Escocia",
+    "homeTeam": "KSQ Knights",
+    "awayTeam": "Tiki Taka Blanco",
+    "match_id": "276493405",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM KSQ Knights V Tiki Taka Blanco",
     "id": "liga7-39"
   },
   {
@@ -11924,10 +11638,10 @@
     "iso_date": "2027-02-13",
     "venue": "Beath High School Refurb",
     "time": "10:30 AM",
-    "homeTeam": "Spare",
-    "awayTeam": "Duloch Juniors United",
-    "match_id": "276493408",
-    "raw_fixture": "Beath High School Refurb 10:30 AM Spare V Duloch Juniors United",
+    "homeTeam": "Raith Rovers CC",
+    "awayTeam": "Swifts Typhoons",
+    "match_id": "276493406",
+    "raw_fixture": "Beath High School Refurb 10:30 AM Raith Rovers CC V Swifts Typhoons",
     "id": "liga7-40"
   },
   {
@@ -11950,10 +11664,10 @@
     "iso_date": "2027-02-13",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Raith Rovers CC",
-    "awayTeam": "Swifts Typhoons",
-    "match_id": "276493406",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Raith Rovers CC V Swifts Typhoons",
+    "homeTeam": "Liga 6 Team",
+    "awayTeam": "Duloch Juniors United",
+    "match_id": "276493408",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Liga 6 Team V Duloch Juniors United",
     "id": "liga7-42"
   },
   {
@@ -11963,10 +11677,10 @@
     "iso_date": "2027-02-20",
     "venue": "Beath High School Refurb",
     "time": "9:00 AM",
-    "homeTeam": "Swifts Typhoons",
-    "awayTeam": "Spare",
-    "match_id": "276493414",
-    "raw_fixture": "Beath High School Refurb 9:00 AM Swifts Typhoons V Spare",
+    "homeTeam": "Futsal Escocia",
+    "awayTeam": "Swifts Tornadoes",
+    "match_id": "276493413",
+    "raw_fixture": "Beath High School Refurb 9:00 AM Futsal Escocia V Swifts Tornadoes",
     "id": "liga7-43"
   },
   {
@@ -12015,10 +11729,10 @@
     "iso_date": "2027-02-20",
     "venue": "Beath High School Refurb",
     "time": "10:30 AM",
-    "homeTeam": "Futsal Escocia",
-    "awayTeam": "Swifts Tornadoes",
-    "match_id": "276493413",
-    "raw_fixture": "Beath High School Refurb 10:30 AM Futsal Escocia V Swifts Tornadoes",
+    "homeTeam": "Duloch Juniors United",
+    "awayTeam": "Kennoway Star Hearts 2019's B",
+    "match_id": "276493412",
+    "raw_fixture": "Beath High School Refurb 10:30 AM Duloch Juniors United V Kennoway Star Hearts 2019's B",
     "id": "liga7-47"
   },
   {
@@ -12041,10 +11755,10 @@
     "iso_date": "2027-02-20",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Duloch Juniors United",
-    "awayTeam": "Kennoway Star Hearts 2019's B",
-    "match_id": "276493412",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Duloch Juniors United V Kennoway Star Hearts 2019's B",
+    "homeTeam": "Swifts Typhoons",
+    "awayTeam": "Liga 6 Team",
+    "match_id": "276493414",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Swifts Typhoons V Liga 6 Team",
     "id": "liga7-49"
   },
   {
@@ -12054,10 +11768,10 @@
     "iso_date": "2027-02-27",
     "venue": "Beath High School Refurb",
     "time": "9:00 AM",
-    "homeTeam": "Tiki Taka Blanco",
-    "awayTeam": "KSQ 2018 Rapids",
-    "match_id": "276493419",
-    "raw_fixture": "Beath High School Refurb 9:00 AM Tiki Taka Blanco V KSQ 2018 Rapids",
+    "homeTeam": "Futsal Escocia",
+    "awayTeam": "Tiki Taka Negra",
+    "match_id": "276493423",
+    "raw_fixture": "Beath High School Refurb 9:00 AM Futsal Escocia V Tiki Taka Negra",
     "id": "liga7-50"
   },
   {
@@ -12067,10 +11781,10 @@
     "iso_date": "2027-02-27",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:00 AM",
-    "homeTeam": "Raith Rovers CC",
-    "awayTeam": "KSQ Knights",
-    "match_id": "276493424",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Raith Rovers CC V KSQ Knights",
+    "homeTeam": "Kennoway Star Hearts 2019's B",
+    "awayTeam": "Swifts Typhoons",
+    "match_id": "276493421",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:00 AM Kennoway Star Hearts 2019's B V Swifts Typhoons",
     "id": "liga7-51"
   },
   {
@@ -12080,10 +11794,10 @@
     "iso_date": "2027-02-27",
     "venue": "Beath High School Refurb",
     "time": "9:45 AM",
-    "homeTeam": "Futsal Escocia",
-    "awayTeam": "Tiki Taka Negra",
-    "match_id": "276493423",
-    "raw_fixture": "Beath High School Refurb 9:45 AM Futsal Escocia V Tiki Taka Negra",
+    "homeTeam": "Raith Rovers CC",
+    "awayTeam": "KSQ Knights",
+    "match_id": "276493424",
+    "raw_fixture": "Beath High School Refurb 9:45 AM Raith Rovers CC V KSQ Knights",
     "id": "liga7-52"
   },
   {
@@ -12093,10 +11807,10 @@
     "iso_date": "2027-02-27",
     "venue": "Auchmuty High School, Glenrothes",
     "time": "9:45 AM",
-    "homeTeam": "Spare",
-    "awayTeam": "Bayside Girls 2018s",
-    "match_id": "276493418",
-    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Spare V Bayside Girls 2018s",
+    "homeTeam": "Tiki Taka Blanco",
+    "awayTeam": "KSQ 2018 Rapids",
+    "match_id": "276493419",
+    "raw_fixture": "Auchmuty High School, Glenrothes 9:45 AM Tiki Taka Blanco V KSQ 2018 Rapids",
     "id": "liga7-53"
   },
   {
@@ -12132,10 +11846,10 @@
     "iso_date": "2027-02-27",
     "venue": "Beath High School Refurb",
     "time": "12:00 PM",
-    "homeTeam": "Kennoway Star Hearts 2019's B",
-    "awayTeam": "Swifts Typhoons",
-    "match_id": "276493421",
-    "raw_fixture": "Beath High School Refurb 12:00 PM Kennoway Star Hearts 2019's B V Swifts Typhoons",
+    "homeTeam": "Liga 6 Team",
+    "awayTeam": "Bayside Girls 2018s",
+    "match_id": "276493418",
+    "raw_fixture": "Beath High School Refurb 12:00 PM Liga 6 Team V Bayside Girls 2018s",
     "id": "liga7-56"
   }
 ]
